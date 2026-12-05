@@ -6,3 +6,4 @@ data/derived/osm_core_roads.parquet
 *.secret
 __pycache__/
 data/raw/colombia/municipios/
+data/raw/gadm/

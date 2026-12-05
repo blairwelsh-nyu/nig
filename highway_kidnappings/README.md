@@ -43,6 +43,8 @@ The raw ACLED file is `../nigeria_acled.csv` at the repo root.
 | alt | `12_coverage_request.py` (no API calls) | `output/coverage_request/` (68 corridor shapes and the counts to ask a data provider for) |
 | other | `20_colombia_download.py` (free public downloads, no key) | `data/raw/colombia/` (ANI monthly toll traffic, Ministry of Defence events, municipality boundaries) |
 | other | `21_colombia_event_study.py` | `colombia_toll_locations.csv`, `colombia_toll_month.csv`, `colombia_event_study_coefs.csv`, `output/colombia_event_study.{txt,png}` |
+| other | `30_sitathome_download.py` (free public downloads, no key) | `data/raw/ucdp/ged261_nigeria.csv.gz`, `data/raw/gadm/` (LGA boundaries, not committed) |
+| other | `31_sitathome_compliance.py` | Monday sit-at-home compliance in the South-East: `sitathome_lga_week.csv`, `sitathome_lga_summary.csv`, `sitathome_lga_summary_2026.csv`, `output/sitathome_compliance.txt`, `output/sitathome_{weekly,border,tests}.png` |
 
 Python packages: pandas, numpy, pyarrow, shapely 2, scipy, rapidfuzz, unidecode, openpyxl, requests, pyfixest, matplotlib, pyproj, geopandas.
 

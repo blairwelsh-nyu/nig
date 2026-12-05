@@ -1,0 +1,51 @@
+SIT-AT-HOME COMPLIANCE, Meta mobility data
+2020-22 data: 216 LGAs; South-East 33, neighbouring states 46, rest 137
+
+A. Monday minus median of Tue-Fri, movement (percentage points), averages over LGAs
+  Jan - mid-May 2021     South-East    2.1   neighbours   1.7   rest   2.3
+  Mon 31 May 2021        South-East  -60.1   neighbours  -2.4   rest   2.6
+  June - 2 Aug 2021      South-East   -1.2   neighbours   1.2   rest   2.3
+  9 Aug - Nov 2021       South-East  -39.7   neighbours  -0.6   rest   1.3
+  Dec 2021 - Feb 2022    South-East  -25.3   neighbours  -1.5   rest  -0.3
+  Mar - May 2022         South-East  -29.4   neighbours  -1.2   rest  -0.9
+  trend inside the South-East after 9 Aug 2021: +0.53 pp per week (SE 0.04), 41 Mondays
+  weakest Mondays: 2021-12-27 (-19), 2022-05-16 (-18), 2021-11-29 (-16), 2022-01-17 (-5)
+
+B. Days other than Mondays when South-East movement fell 12+ pp relative to the rest of Nigeria
+   Sat 29 May 2021 (-20); Sun 30 May 2021 (-26); Tue 01 Jun 2021 (-12); Sat 05 Jun 2021 (-12); Sun 06 Jun 2021 (-13); Thu 09 Sep 2021 (-43); Tue 14 Sep 2021 (-51); Fri 01 Oct 2021 (-45); Thu 21 Oct 2021 (-58); Fri 05 Nov 2021 (-41); Sat 06 Nov 2021 (-41); Sun 07 Nov 2021 (-14); Wed 10 Nov 2021 (-46); Tue 18 Jan 2022 (-50); Wed 19 Jan 2022 (-42); Thu 20 Jan 2022 (-17); Wed 16 Feb 2022 (-38); Fri 08 Apr 2022 (-39); Tue 17 May 2022 (-32); Wed 18 May 2022 (-47)
+   Mondays from 9 Aug 2021: 41, of which below -12 pp: 39
+
+C. Average Monday gap, 9 Aug 2021 - 16 May 2022, LGAs with 10+ Mondays
+  South-East                             n= 18  movement  -33.0  staying put +11.2
+  outside, within 50 km of the boundary  n=  8  movement   -2.0  staying put  +0.4
+  outside, 50-150 km                     n= 15  movement   -0.3  staying put  -0.3
+  outside, beyond 150 km                 n= 88  movement    0.4  staying put  -0.0
+  by South-East state: Abia -35 (n=5); Anambra -36 (n=5); Ebonyi -15 (n=1); Enugu -36 (n=4); Imo -26 (n=3)
+  nearest outside LGAs: OshimiliSouth (Delta, 3 km) -5; OshimiliNorth (Delta, 8 km) -3; Ikwerre (Rivers, 18 km) -2; Obio/Akpor (Rivers, 18 km) -2; PortHarcourt (Rivers, 24 km) -3; Yenagoa (Bayelsa, 41 km) -2; Uyo (AkwaIbom, 41 km) -0; Bonny (Rivers, 47 km) 2
+  Igbo-speaking LGAs outside the five states: OshimiliNorth -3; OshimiliSouth -5
+
+D. South-East x after 9 Aug 2021, by day of week (LGA-by-weekday and date fixed effects, clustered by LGA)
+  movement     Mon -33.2 (2.3)  Tue +0.3 (0.7)  Wed -1.3 (0.6)  Thu -2.2 (0.7)  Fri -2.7 (0.6)  Sat -0.1 (0.8)  Sun +2.1 (0.8)
+  staying put  Mon +11.6 (1.3)  Tue +0.4 (0.2)  Wed +1.0 (0.2)  Thu +1.0 (0.2)  Fri +1.2 (0.2)  Sat +0.5 (0.2)  Sun +0.0 (0.2)
+  movement: weekly sum -37.2 pp-days; Monday alone -33.2; other six days -4.0
+
+E. Deadly violence in the South-East (UCDP, located to LGA or better, 1 Jun 2021 - 22 May 2022)
+   Government of Nigeria - IPOB: 47; IPOB - Civilians: 16; Government of Nigeria - Civilians: 3; Bakassi boys - Civilians: 1; Ezza - Korri: 1; Igbo - Fulani: 1; Deebam - Deewell: 1
+  IPOB attacks on civilians: 23 LGA-weeks with an event within 25 km, in 10 of 18 LGAs
+     Monday gap in movement (pp): 1-3 weeks before +0.5 (SE 0.7); same week +0.1 (SE 1.8); 1-4 weeks after -0.5 (SE 1.5)
+  state-IPOB clashes: 36 LGA-weeks with an event within 25 km, in 16 of 18 LGAs
+     Monday gap in movement (pp): 1-3 weeks before +0.5 (SE 0.9); same week +1.8 (SE 2.1); 1-4 weeks after -3.4 (SE 1.1)
+  either: 57 LGA-weeks with an event within 25 km, in 17 of 18 LGAs
+     Monday gap in movement (pp): 1-3 weeks before +0.7 (SE 0.7); same week +1.4 (SE 1.4); 1-4 weeks after -2.7 (SE 1.2)
+   (negative = stronger compliance; LGA and week fixed effects; clustered by LGA, only 18 clusters, so treat the standard errors as rough)
+
+F. 2026 (2026-08-18 to 2026-11-16; order cancelled 9 Feb 2026): 770 LGAs, South-East 95; weekdays only; LGA and date fixed effects, clustered by LGA
+  share of users at home (0 km): Monday x South-East +1.26 pp (SE 0.19); Monday x neighbours +0.24 (0.14); weekday mean 38.7
+  share 10+ km from home: Monday x South-East -1.48 pp (SE 0.13); Monday x neighbours -0.37 (0.12); weekday mean 4.0
+  at home, by state: Abia +1.29 (0.46); Anambra +2.00 (0.26); Ebonyi +0.15 (0.43); Enugu +0.99 (0.17); Imo +1.34 (0.40)
+  at home, Igbo-speaking LGAs outside the five states: Anioma (Delta, 9 LGAs) -0.11 (0.18); Rivers (4 LGAs) -1.11 (0.89); other neighbouring LGAs +0.29 (0.15)
+  at home, Monday x South-East by month: Aug +1.06 (0.50); Sep +1.39 (0.25); Oct +1.09 (0.30); Nov +1.37 (0.27)
+  raw Monday minus Tue-Fri at-home share: South-East               n= 95  +1.23
+  raw Monday minus Tue-Fri at-home share: outside, within 50 km    n= 76  +0.21
+  raw Monday minus Tue-Fri at-home share: outside, 50-150 km       n= 88  +0.16
+  raw Monday minus Tue-Fri at-home share: outside, beyond 150 km   n=511  -0.05

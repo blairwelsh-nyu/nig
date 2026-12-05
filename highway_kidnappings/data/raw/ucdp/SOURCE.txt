@@ -1,0 +1,4 @@
+UCDP Georeferenced Event Dataset (GED) Global version 26.1, Nigeria rows only, columns unchanged.
+Source: https://ucdp.uu.se/downloads/ged/ged261-csv.zip
+Rows: 8255  Dates: 1990-09-25 to 2025-12-31
+Cite: Davies, Pettersson, Sollenberg & Oberg (2026) and Sundberg & Melander (2013).
