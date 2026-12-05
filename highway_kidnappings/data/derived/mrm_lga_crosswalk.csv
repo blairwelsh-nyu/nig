@@ -1,0 +1,621 @@
+admin1,admin2,polygon_id,polygon_name,match
+Abia,Arochukwu,,,
+Lagos,Lagos Island,NGA.25.14_1,LagosIsland,exact
+Rivers,Oyigbo,NGA.33.21_1,Oyigbo,exact
+Delta,Ndokwa East,,,
+Rivers,Ikwerre,NGA.33.13_1,Ikwerre,exact
+Rivers,Emohua,,,
+Taraba,Jalingo,NGA.35.7_1,Jalingo,exact
+Delta,Patani,,,
+Abia,Umuahia North,NGA.1.16_1,Umuahia North,exact
+Delta,Ethiope East,NGA.10.6_1,EthiopeE,prefix
+Edo,Esan South East,,,
+Kaduna,Birnin Gwari,,,
+Imo,Owerri Municipal,NGA.17.24_1,Owerri Municipal,exact
+Lagos,Oshodi,NGA.25.18_1,Oshodi/Isolo,prefix
+Edo,Orhionwon,,,
+Ogun,Ado-Odo,NGA.28.3_1,AdoOdo/Ota,prefix
+Rivers,Port Harcourt,NGA.33.22_1,Port Harcourt,exact
+Anambra,Ihiala,,,
+Kaduna,Kaduna North,NGA.19.9_1,Kaduna North,exact
+Delta,Warri South,NGA.10.24_1,Warri South,exact
+Kogi,Ijumu,,,
+Bayelsa,Yenagoa,,,
+Delta,Aniocha North,,,
+Federal Capital Territory,Kwali,,,
+Edo,Ovia North East,NGA.12.14_1,OviaNort,prefix
+Enugu,Ezeagu,,,
+Kaduna,Kachia,,,
+Ogun,Shagamu,NGA.28.20_1,Shagamu,exact
+Kogi,Lokoja,NGA.23.12_1,Lokoja,exact
+Ondo,Akoko South West,NGA.29.3_1,Akoko South-West,exact
+Ondo,Akure South,NGA.29.6_1,Akure South,exact
+Taraba,Ibi,,,
+Oyo,Ibarapa Central,,,
+Akwa Ibom,Etim Ekpo,,,
+Kaduna,Kagarko,,,
+Delta,Ika North East,,,
+Kaduna,Igabi,NGA.19.4_1,Igabi,exact
+Niger,Mariga,,,
+Lagos,Epe,NGA.25.7_1,Epe,exact
+Kogi,Ofu,,,
+Kogi,Dekina,NGA.23.5_1,Dekina,exact
+Federal Capital Territory,Abaji,,,
+Rivers,Bonny,NGA.33.7_1,Bonny,exact
+Ondo,Ose,,,
+Adamawa,Mubi South,,,
+Imo,Mbaitoli,NGA.17.11_1,Mbaitoli,exact
+Enugu,Agwu,,,
+Enugu,Nkanu West,NGA.14.12_1,Nkanu West,exact
+Nassarawa,Kokona,NGA.26.7_1,Kokona,exact
+Abia,Isiala Ngwa North,,,
+Rivers,Obio,,,
+Osun,Obokun,,,
+Rivers,Ahoada,,,
+Delta,Oshimili South,NGA.10.15_1,Oshimili South,exact
+Kebbi,Danko,,,
+Ebonyi,Abakaliki,NGA.11.1_1,Abakalik,prefix
+Bayelsa,Southern Ijaw,NGA.6.7_1,Southern Ijaw,exact
+Adamawa,Mubi North,NGA.2.14_1,Mubi North,exact
+Taraba,Ardo Kola,NGA.35.1_1,Ardo-Kola,exact
+Benue,Ukum,,,
+Akwa Ibom,Eket,NGA.3.3_1,Eket,exact
+Adamawa,Jada,,,
+Bayelsa,Brass,,,
+Adamawa,Madagali,,,
+Kaduna,Kaduna South,NGA.19.10_1,Kaduna South,exact
+Edo,Uhunmwode,NGA.12.18_1,Uhunmwonde,fuzzy94
+Borno,Maiduguri Metro,NGA.8.22_1,Maidugur,prefix
+Benue,Ogbadibo,,,
+Rivers,Degema,NGA.33.8_1,Degema,exact
+Sokoto,Kware,,,
+Rivers,Akukutoru,,,
+Osun,Ilesha East,,,
+Kogi,Ajaokuta,,,
+Ogun,Egbado North,,,
+Borno,Magumeri,,,
+Borno,Askira Uba,,,
+Borno,Gwoza,,,
+Borno,Abadan,,,
+Yobe,Gujba,,,
+Borno,Ngala,,,
+Borno,Biu,,,
+Borno,Monguno,,,
+Cross River,Calabar Municipal,NGA.9.8_1,Calabar,prefix
+Kogi,Ankpa,,,
+Kogi,Kabba,NGA.23.10_1,Kabba/Bu,prefix
+Taraba,Donga,,,
+Nassarawa,Akwanga,NGA.26.1_1,Akwanga,exact
+Taraba,Karim Lamidu,,,
+Rivers,Okrika,NGA.33.18_1,Okrika,exact
+Taraba,Lau,,,
+Sokoto,Sokoto North,NGA.34.16_1,Sokoto North,exact
+Taraba,Wukari,NGA.35.14_1,Wukari,exact
+Borno,Bama,,,
+Zamfara,Gusau,NGA.37.7_1,Gusau,exact
+Enugu,Isi Uzo,,,
+Taraba,Sardauna,,,
+Jigawa,Gwiwa,,,
+Borno,Nganzai,,,
+Federal Capital Territory,Abuja Municipal,NGA.15.2_1,AbujaMun,exact
+Borno,Konduga,NGA.8.16_1,Konduga,exact
+Borno,Mafa,,,
+Abia,Osisioma,NGA.1.11_1,Osisioma Ngwa,prefix
+Borno,Kaga,,,
+Edo,Oredo,NGA.12.12_1,Oredo Edo,prefix
+Sokoto,Sabon Birni,,,
+Delta,Sapele,NGA.10.17_1,Sapele,exact
+Kaduna,Chikun,NGA.19.2_1,Chikun,exact
+Ekiti,Ado Ekiti,NGA.13.1_1,Ado-Ekiti,exact
+Enugu,Uzo Uwani,,,
+Kaduna,Jema'a,,,
+Kaduna,Sabon Gari,NGA.19.19_1,Sabon-Ga,prefix
+Bayelsa,Sagbama,,,
+Niger,Gurara,,,
+Ekiti,Oye,,,
+Ogun,Abeokuta South,NGA.28.1_1,Abeokuta South,exact
+Nassarawa,Lafia,NGA.26.8_1,Lafia,exact
+Nassarawa,Keffi,NGA.26.6_1,Keffi,exact
+Katsina,Batsari,,,
+Delta,Ughelli North,NGA.10.19_1,Ughelli North,exact
+Niger,Shiroro,,,
+Jigawa,Kiri-Kasamma,,,
+Anambra,Njikoka,NGA.4.13_1,Njikoka,exact
+Delta,Okpe,NGA.10.13_1,Okpe,exact
+Osun,Irewole,,,
+Abia,Nneochi,,,
+Delta,Isoko North,,,
+Niger,Muya,,,
+Jigawa,Taura,,,
+Ebonyi,Ebonyi,NGA.11.4_1,Ebonyi,exact
+Katsina,Jibia,,,
+Delta,Udu,NGA.10.18_1,Udu,exact
+Enugu,Enugu North,NGA.14.4_1,Enugu North,exact
+Ogun,Ewekoro,NGA.28.6_1,Ewekoro,exact
+Anambra,Ogbaru,,,
+Nassarawa,Nasarawa,NGA.26.9_1,Nasarawa,exact
+Niger,Wushishi,,,
+Yobe,Tarmua,,,
+Nassarawa,Toto,,,
+Borno,Guzamala,,,
+Sokoto,Isa,,,
+Edo,Ovia South West,,,
+Ogun,Ikenne,NGA.28.12_1,Ikenne,exact
+Ogun,Obafemi,NGA.28.15_1,Obafemi-Owode,prefix
+Enugu,Nsukka,NGA.14.13_1,Nsukka,exact
+Taraba,Zing,,,
+Rivers,Obua,,,
+Edo,Esan West,NGA.12.6_1,EsanWest,exact
+Benue,Katsina Ala,,,
+Zamfara,Maru,,,
+Anambra,Orumba North,NGA.4.19_1,OrumbaNo,prefix
+Niger,Rafi,,,
+Zamfara,Tsafe,,,
+Kogi,Igalamela,,,
+Niger,Kontagora,,,
+Ogun,Odedah,NGA.28.16_1,Odeda,prefix
+Ondo,Akure North,NGA.29.5_1,Akure North,exact
+Benue,Ado,,,
+Federal Capital Territory,Kuje,,,
+Ogun,Remo North,,,
+Nassarawa,Awe,,,
+Zamfara,Zurmi,,,
+Abia,Isuikwuato,NGA.1.8_1,Isuikwua,prefix
+Niger,Lapai,,,
+Cross River,Odukpani,,,
+Ekiti,Ido-Osi,,,
+Zamfara,Gummi,,,
+Ondo,Akoko North East,,,
+Oyo,Ogbomosho North,NGA.31.21_1,Ogbomosho North,exact
+Anambra,Nnewi North,NGA.4.14_1,NnewiNort,prefix
+Bauchi,Toro,,,
+Taraba,Gassol,,,
+Akwa Ibom,Uyo,NGA.3.31_1,Uyo,exact
+Imo,Orlu,NGA.17.20_1,Orlu,exact
+Anambra,Idemili South,NGA.4.11_1,Idemili South,exact
+Plateau,Wase,,,
+Kwara,Ilorin West,NGA.24.8_1,IlorinWe,prefix
+Ekiti,Ikole,,,
+Ekiti,Moba,,,
+Ogun,Abeokuta North,NGA.28.2_1,AbeokutaNorth,exact
+Osun,Ola-Oluwa,,,
+Anambra,Awka South,NGA.4.6_1,AwkaSout,prefix
+Borno,Shani,,,
+Osun,Ifedayo,,,
+Katsina,Faskari,,,
+Oyo,Ibadan North West,NGA.31.8_1,IbadanNorth-West,exact
+Kwara,Ifelodun,,,
+Anambra,Awka North,NGA.4.5_1,AwkaNort,prefix
+Katsina,Safana,,,
+Kwara,Offa,NGA.24.13_1,Offa,exact
+Kaduna,Kauru,,,
+Jigawa,Dutse,NGA.18.6_1,Dutse,exact
+Imo,Ideato North,,,
+Ogun,Ijebu North,NGA.28.10_1,IjebuNorth,exact
+Nassarawa,Keana,,,
+Kaduna,Sanga,,,
+Lagos,Ikeja,NGA.25.11_1,Ikeja,exact
+Benue,Okpokwu,,,
+Akwa Ibom,Abak,,,
+Zamfara,Bukkuyum,,,
+Abia,Ohafia,,,
+Benue,Otukpo,NGA.7.19_1,Oturkpo,fuzzy92
+Akwa Ibom,Okobo,,,
+Ondo,Owo,NGA.29.18_1,Owo,exact
+Imo,Owerri North,NGA.17.25_1,Owerri North,exact
+Cross River,Ikom,NGA.9.11_1,Ikom,exact
+Edo,Akoko Edo,,,
+Edo,Egor,NGA.12.2_1,Egor,exact
+Imo,Ahiazu Mbaise,,,
+Oyo,Ibarapa East,,,
+Ekiti,Ekiti West,,,
+Anambra,Dunukofia,,,
+Kaduna,Zaria,NGA.19.23_1,Zaria,exact
+Akwa Ibom,Ukanafun,,,
+Anambra,Ekwusigwo,,,
+Benue,Ohimini,,,
+Ondo,Akoko North West,,,
+Oyo,Oluyole,NGA.31.25_1,Oluyole,exact
+Abia,Aba South,NGA.1.2_1,Aba South,exact
+Cross River,Akamkpa,,,
+Ekiti,Ikere,,,
+Sokoto,Illela,,,
+Osun,Atakumosa West,,,
+Kwara,Asa,NGA.24.1_1,Asa,exact
+Kwara,Ekiti,,,
+Delta,Isoko South,,,
+Plateau,Jos South,NGA.32.6_1,Jos South,exact
+Anambra,Ayamelum,,,
+Ogun,Ijebu Ode,NGA.28.11_1,IjebuOde,exact
+Ondo,Akoko South East,,,
+Oyo,Akinyele,NGA.31.2_1,Akinyele,exact
+Kwara,Osin,,,
+Niger,Paikoro,,,
+Plateau,Jos North,NGA.32.5_1,Jos North,exact
+Kogi,Adavi,NGA.23.1_1,Adavi,exact
+Plateau,Quan-Pan,,,
+Borno,Damboa,,,
+Rivers,Tai,,,
+Anambra,Nnewi South,NGA.4.15_1,NnewiSou,prefix
+Delta,Aniocha South,,,
+Ekiti,Ilejemeji,,,
+Osun,Oriade,,,
+Kaduna,Kajuru,,,
+Abia,Umuahia South,,,
+Ondo,Ondo West,NGA.29.16_1,Ondo West,exact
+Rivers,Opobo,,,
+Cross River,Biase,,,
+Niger,Agaie,,,
+Anambra,Anambra East,NGA.4.2_1,Anambra East,exact
+Delta,Uvwie,NGA.10.22_1,Uvwie,exact
+Sokoto,Goronyo,,,
+Oyo,Oyo West,NGA.31.30_1,Oyo West,exact
+Taraba,Bali,,,
+Federal Capital Territory,Bwari,NGA.15.3_1,Bwari,exact
+Rivers,Ahoada West,,,
+Imo,Ohaji,,,
+Cross River,Ogaja,,,
+Zamfara,Maradun,,,
+Imo,Ideato South,,,
+Anambra,Aguata,NGA.4.1_1,Aguata,exact
+Yobe,Damaturu,NGA.36.3_1,Damaturu,exact
+Osun,Ifelodun,,,
+Delta,Ndokwa West,NGA.10.12_1,Ndokwa West,exact
+Imo,Obowo,,,
+Ekiti,Irepodun,NGA.13.13_1,Irepodun/Ifelodun,prefix
+Nassarawa,Karu,NGA.26.4_1,Karu,exact
+Ekiti,Aiyekire,,,
+Edo,Owan East,,,
+Ekiti,Emure,,,
+Kaduna,Zangon Kataf,,,
+Kano,Doguwa,,,
+Oyo,Itesiwaju,,,
+Adamawa,Numan,,,
+Ebonyi,Ishielu,,,
+Benue,Makurdi,NGA.7.13_1,Makurdi,exact
+Rivers,Etche,NGA.33.11_1,Etche,exact
+Sokoto,Rabah,,,
+Zamfara,Talata Mafara,,,
+Enugu,Igbo Eze North,,,
+Taraba,Kurmi,,,
+Ebonyi,Ohaukwu,,,
+Sokoto,Wamakko,NGA.34.21_1,Wamakko,exact
+Katsina,Dutsinma,NGA.21.12_1,Dutsin-M,prefix
+Cross River,Akpabuyo,NGA.9.3_1,Akpabuyo,exact
+Ogun,Imeko-Afon,,,
+Katsina,Dandume,,,
+Ogun,Odogbolu,NGA.28.17_1,Odogbolu,exact
+Borno,Gubio,,,
+Nassarawa,Obi,,,
+Zamfara,Bakura,,,
+Niger,Tafa,NGA.27.24_1,Tafa,exact
+Rivers,Eleme,NGA.33.9_1,Eleme,exact
+Enugu,Igbo Etiti,,,
+Niger,Borgu,NGA.27.4_1,Borgu,exact
+Ondo,Idanre,,,
+Kogi,Olamaboro,,,
+Taraba,Yorro,,,
+Edo,Etsako Central,,,
+Enugu,Udi,NGA.14.16_1,Udi,exact
+Imo,Owerri West,NGA.17.26_1,Owerri West,exact
+Oyo,Saki West,,,
+Katsina,Katsina,NGA.21.21_1,Katsina (K),prefix
+Lagos,Alimosho,NGA.25.3_1,Alimosho,exact
+Imo,Isiala Mbano,,,
+Enugu,Oji River,,,
+Imo,Ngor Okpala,,,
+Imo,Ezinihitte Mbaise,,,
+Ogun,Ijebu East,,,
+Borno,Hawul,,,
+Bauchi,Ningi,,,
+Oyo,Iwajowa,,,
+Osun,Ede South,,,
+Lagos,Apapa,NGA.25.5_1,Apapa,exact
+Anambra,Oyi,NGA.4.21_1,Oyi,exact
+Enugu,Nkanu East,,,
+Abia,Ukwa East,,,
+Kogi,Yagba East,,,
+Kano,Kano Municipal,NGA.20.21_1,Kano,exact
+Anambra,Orumba South,,,
+Kaduna,Giwa,,,
+Plateau,Riyom,,,
+Oyo,Atiba,,,
+Borno,Kwaya Kusar,,,
+Katsina,Malumfashi,,,
+Anambra,Onisha North,NGA.4.17_1,Onitsha North,fuzzy95
+Kogi,Mopa-Muro,,,
+Benue,Apa,,,
+Bauchi,Alkaleri,,,
+Edo,Etsako East,,,
+Ebonyi,Ivo,,,
+Anambra,Idemili North,NGA.4.10_1,Idemili North,exact
+Zamfara,Shinkafi,,,
+Sokoto,Wurno,,,
+Taraba,Takum,,,
+Yobe,Bade,,,
+Federal Capital Territory,Gwagwalada,NGA.15.4_1,Gwagwala,prefix
+Delta,Ughelli South,,,
+Kwara,Irepodun,,,
+Imo,Okigwe,,,
+Katsina,Funtua,NGA.21.14_1,Funtua,exact
+Kogi,Okene,,,
+Katsina,Dan-Musa,,,
+Sokoto,Tureta,,,
+Kogi,Yagba West,,,
+Kogi,Kogi,,,
+Kogi,Ogori,,,
+Akwa Ibom,Oron,,,
+Katsina,Kurfi,,,
+Zamfara,Bungudu,,,
+Lagos,Ikorodu,NGA.25.12_1,Ikorodu,exact
+Zamfara,Anka,,,
+Katsina,Musawa,,,
+Kwara,Oke-Ero,,,
+Katsina,Sabuwa,,,
+Osun,Osogbo,NGA.30.30_1,Osogbo,exact
+Edo,Etsako West,NGA.12.9_1,EtsakoWe,prefix
+Osun,Ife North,NGA.30.12_1,Ife North,exact
+Plateau,Barkin Ladi,,,
+Sokoto,Tangaza,,,
+Bayelsa,Ogbia,,,
+Imo,Oguta,,,
+Kwara,Ilorin South,NGA.24.7_1,Ilorin South,exact
+Delta,Ukwuani,,,
+Osun,Aiyedade,,,
+Osun,Iwo,NGA.30.23_1,Iwo,exact
+Ondo,Odigbo,NGA.29.13_1,Odigbo,exact
+Kebbi,Kalgo,,,
+Imo,Aboh Mbaise,,,
+Kwara,Edu,,,
+Plateau,Mangu,,,
+Zamfara,Kaura Namoda,,,
+Enugu,Enugu East,NGA.14.3_1,Enugu East,exact
+Katsina,Kankara,,,
+Benue,Gwer West,,,
+Anambra,Aniocha,,,
+Imo,Ehime Mbano,,,
+Borno,Mobbar,,,
+Borno,Dikwa,,,
+Borno,Marte,,,
+Edo,Igueben,,,
+Zamfara,Kiyawa,,,
+Osun,Boripe,,,
+Enugu,Uzo-Uwani,,,
+Cross River,Calabar Municipality,NGA.9.8_1,Calabar,prefix
+Gombe,Akko,NGA.16.1_1,Akko,exact
+Bayelsa,Nembe,,,
+Delta,Ethiope West,NGA.10.5_1,Ethiope West,exact
+Rivers,Port-Harcourt,NGA.33.22_1,Port Harcourt,exact
+Abia,Aba North,NGA.1.1_1,Aba North,exact
+FCT (Abuja),Kwali,,,
+Benue,Ushongo,,,
+Benue,Guma,,,
+Kogi,Okehi,,,
+policeman killed in Edo,Oredo,,,
+Imo,Ohaji/Egbema,,,
+Imo,Aboh-Mbaise,,,
+Enugu,Enugu South,NGA.14.5_1,EnuguSou,prefix
+Delta,Oshimili North,NGA.10.14_1,Oshimili North,exact
+Akwa Ibom,"Eket, Ibeno",,,
+Delta,Warri south west,NGA.10.25_1,Warri South-West,exact
+Imo,"Oru East, Oru West",,,
+Anambra,"Onitsha North, Onitsha South",NGA.4.17_1,Onitsha North,prefix
+Abia,Obingwa,,,
+Rivers,Emuoha,,,
+sister killed in Rivers,Port-Harcourt,,,
+Osun,Ejigbo,,,
+Akwa Ibom,Ibeno,,,
+Enugu,Udenu,,,
+Delta,Warri North,,,
+Akwa Ibom,Ikot Abasi,,,
+Ekiti,Ekiti East,,,
+Delta,Bomadi,,,
+Bauchi,Darazo,,,
+Plateau,Shendam,,,
+Taraba,Ussa,,,
+Lagos,Eti-Osa,NGA.25.8_1,Eti-Osa,exact
+Ebonyi,Onicha,,,
+Bauchi,Bauchi,NGA.5.2_1,Bauchi,exact
+Yobe,Potiskum,NGA.36.14_1,Potiskum,exact
+Delta,Burutu,,,
+Rivers,Ogu,,,
+Delta,Warri South-West,NGA.10.25_1,Warri South-West,exact
+Bayelsa,Ekermor,,,
+Kebbi,Birnin-Kebbi,NGA.22.6_1,BirninKe,prefix
+Adamawa,Yola-North,NGA.2.20_1,Yola North,exact
+Akwa Ibom,Ekpe Atai,,,
+Bayelsa,Kolokuma,,,
+Kaduna,Ikara,,,
+Gombe,Balanga,,,
+Rivers,Khana,,,
+Kogi,Idah,,,
+Akwa Ibom,Mbo,,,
+Akwa Ibom,Uruan,,,
+Benue,Gboko,NGA.7.5_1,Gboko,exact
+Benue,Vandeikya,,,
+Ebonyi,Ohaozara,,,
+Katsina,Kankia,,,
+Kebbi,Jega,,,
+Rivers,Andoni,,,
+Rivers,Asaritoru,,,
+Oyo,Afijio,,,
+Akwa Ibom,Oruk Anam,,,
+Gombe,Yamaltu,,,
+Rivers,Ogba,,,
+Kebbi,Augie,,,
+Adamawa,Fufore,,,
+Adamawa,Demsa,NGA.2.1_1,Demsa,exact
+Edo,Owan West,,,
+Katsina,Daura,,,
+Cross River,Yala,,,
+Ebonyi,Afikpo South,,,
+Adamawa,Ganye,,,
+Borno,Chibok,,,
+Benue,Logo,,,
+Akwa Ibom,Itu,NGA.3.16_1,Itu,exact
+Yobe,Jakusko,,,
+Kogi,Bassa,,,
+Adamawa,Gombi,NGA.2.5_1,Gombi,exact
+Kano,Gezawa,NGA.20.17_1,Gezawa,exact
+Benue,Agatu,,,
+Cross River,Abi,,,
+Kwara,Ilorin East,NGA.24.6_1,Ilorin East,exact
+Kebbi,Suru,,,
+Sokoto,Dange-Shuni,,,
+Niger,Suleja,NGA.27.23_1,Suleja,exact
+Katsina,Matazu,,,
+Benue,Buruku,,,
+Plateau,Bokkos,,,
+Niger,Minna,,,
+Yobe,Bursari,,,
+Borno,Jere,NGA.8.13_1,Jere,exact
+Abia,Ikwuano,NGA.1.5_1,Ikwuano,exact
+Kebbi,Shanga,,,
+Abia,Ukwa West,,,
+Rivers,Gonaka,,,
+Lagos,Kosofe,NGA.25.13_1,Kosofe,exact
+Akwa Ibom,Essien Udim,,,
+Benue,Tarka,,,
+Akwa Ibom,Ini,,,
+Plateau,Kanam,,,
+Plateau,Jos East,,,
+Nassarawa,Nasarawa Eggon,,,
+Adamawa,Maiha,,,
+Adamawa,Mayo-Belwa,,,
+Jigawa,Maigatari,,,
+Kebbi,Bagudo,,,
+Osun,Odo-Otin,,,
+Sokoto,Gada,,,
+Nassarawa,Wamba,,,
+Kebbi,Bunza,,,
+Ondo,Okitipupa,NGA.29.14_1,Okitipupa,exact
+Sokoto,Gudu,,,
+Oyo,Saki East,NGA.31.31_1,Saki East,exact
+Borno,Kukawa,,,
+Sokoto,Gwadabawa,,,
+Benue,Kwande,,,
+Kebbi,Koko,,,
+Kano,Rogo,,,
+Edo,Ikpoba Okha,NGA.12.11_1,Ikpoba-Okha,exact
+Katsina,Sandamu,,,
+Kwara,Moro,NGA.24.12_1,Moro,exact
+Abia,Obioma Ngwa,NGA.1.9_1,Oboma Ngwa,fuzzy94
+Katsina,Kusada,,,
+Kaduna,Kaura,,,
+Katsina,Danja,,,
+Kogi,Omala,,,
+Katsina,Kafur,,,
+Jigawa,Miga,,,
+Benue,Oju,,,
+Oyo,Surulere,,,
+Jigawa,Kaugama,,,
+Oyo,Iseyin,NGA.31.16_1,Iseyin,exact
+Adamawa,Yola-South,NGA.2.21_1,Yola South,exact
+Katsina,Batagarawa,NGA.21.2_1,Batagarawa,exact
+Kaduna,Lere,,,
+Oyo,Ori Ire,,,
+Bauchi,Bogoro,,,
+Kano,Bebeji,,,
+Oyo,Ido,NGA.31.14_1,Ido,exact
+Lagos,Amowo-Odofin,NGA.25.4_1,Amuwo Odofin,fuzzy90
+Plateau,Mikang,,,
+Kano,Kiru,,,
+Imo,Nkwangele,,,
+Adamawa,Girei,,,
+Jigawa,Malam Madori,,,
+Bauchi,Tafawa Balewa,,,
+Lagos,Agege,NGA.25.1_1,Agege,exact
+Jigawa,Ringim,,,
+Adamawa,Song,,,
+Niger,Lavun,NGA.27.13_1,Lavun,exact
+Benue,Gwer East,,,
+Ondo,Ese-Edo,,,
+Adamawa,Hong,NGA.2.7_1,Hong,exact
+Cross River,Calabar South,,,
+Nassarawa,Doma,,,
+Oyo,Ibarapa North,,,
+Enugu,Igbo Eze South,,,
+Jigawa,Auyo,,,
+Kwara,Kai Ama,,,
+Oyo,Ogo-Oluwa,,,
+Jigawa,Kiyawa,,,
+Niger,Mashegu,,,
+Kwara,Pategi,,,
+Kano,Garun Mallam,,,
+Oyo,Ibadan South West,NGA.31.10_1,IbadanSouth-West,exact
+Imo,Ikeduru,,,
+Sokoto,Bodinga,,,
+Kano,Rano,,,
+Niger,Bosso,NGA.27.5_1,Bosso,exact
+Niger,Katcha,,,
+Imo,Ihitte Uboma,,,
+Imo,Njaba,,,
+Anambra,Onisha South,,,
+Kano,Takai,,,
+Imo,Onuimo,,,
+Imo,Orsu,,,
+Kebbi,Gwandu,,,
+Akwa Ibom,Mkpat Enin,,,
+Gombe,Billiri,,,
+Kebbi,Sakaba,,,
+Kano,Gabasawa,,,
+Kaduna,Jaba,,,
+Ebonyi,Ezza North,,,
+Gombe,Gombe,,,
+Jigawa,Hadejia,,,
+Sokoto,Kebbe,,,
+Kebbi,Argungu,,,
+Delta,Ika South,NGA.10.8_1,IkaSouth,exact
+Katsina,Bakori,,,
+Adamawa,Michika,,,
+Niger,Magama,,,
+Bauchi,Dass,,,
+Bauchi,Damban,,,
+Plateau,Pankshin,,,
+Niger,Rijau,,,
+Kano,Danbatta,,,
+Oyo,Lagelu,NGA.31.20_1,Lagelu,exact
+Kano,Sumaila,,,
+Kebbi,Dandi Kamba,,,
+Ekiti,Ijero,,,
+Imo,Nkwerre,,,
+Sokoto,Tambuwal,,,
+Gombe,Dukku,,,
+Niger,Mokwa,,,
+Cross River,Obanliku,,,
+Kebbi,Ngaski,,,
+Bauchi,Jamaare,,,
+Ogun,Egbado South,NGA.28.5_1,EgbadoSouth,exact
+Kebbi,Alieru,,,
+Plateau,Bassa,,,
+Imo,Oru West,,,
+Ogun,Ifo,NGA.28.7_1,Ifo,exact
+Ondo,Irele,,,
+Borno,Kala Balge,,,
+Ebonyi,Ikwo,,,
+Lagos,Somolu,NGA.25.19_1,Shomolu,fuzzy92
+Kebbi,Maiyama,,,
+Kaduna,Soba,,,
+Kano,Tudun Wada,,,
+Edo,Esan North East,,,
+Kaduna,Kubau,,,
+Kaduna,Kudan,,,
+Sokoto,Shagari,,,
+Imo,Isu,,,
+Yobe,Fune,,,
+Kano,Karaye,,,
+Sokoto,Yabo,,,
+Sokoto,Binji,,,
+Kano,Kabo,,,
+Jigawa,Garki,,,
+Kano,Tsanyawa,,,
+Kano,Shanono,,,
+Cross River,Yakurr,,,
+Katsina,Charanchi,,,
+Katsina,Rimi,,,
+Katsina,Ingawa,,,
+Niger,Agwara,,,
+Kano,Nassarawa,NGA.20.31_1,Nassaraw,prefix
+Kano,Bichi,,,
+Kebbi,Zuru,,,
+Kwara,Baruten,,,

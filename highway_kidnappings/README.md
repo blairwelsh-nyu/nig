@@ -38,8 +38,10 @@ The raw ACLED file is `../nigeria_acled.csv` at the repo root.
 | 3 | `06_tomtom_pilot_plan.py` (no API calls) | `output/tomtom_pilot/*` |
 | 3 | `08_tomtom_route_analysis.py` (`plan` is a dry run; `submit --yes` uses one report; needs `TOMTOM_API_KEY`) | `output/tomtom_pilot/job_body.json`, `data/raw/tomtom/job_<id>/` |
 | alt | `09_meta_movement_distribution.py` (free public download, no key) | `data/raw/meta_movement_distribution/nga_*.csv.gz`, `output/meta_movement_distribution_summary.txt` |
+| alt | `10_meta_movement_range.py` (free public download, no key) | `data/raw/meta_movement_range/` (216 LGAs, daily, Mar 2020 – May 2022) |
+| alt | `11_mrm_event_study.py` | `mrm_lga_crosswalk.csv`, `mrm_event_study_{events,coefs}.csv`, `output/mrm_event_study.{txt,png}` |
 
-Python packages: pandas, numpy, pyarrow, shapely 2, scipy, rapidfuzz, unidecode, openpyxl, requests.
+Python packages: pandas, numpy, pyarrow, shapely 2, scipy, rapidfuzz, unidecode, openpyxl, requests, pyfixest, matplotlib.
 
 ## Ground rules
 

@@ -1,0 +1,4 @@
+Meta (Facebook) Movement Range Maps, Nigeria rows only, values unchanged (tab -> comma).
+Source: https://data.humdata.org/dataset/movement-range-maps  Licence: CC BY
+Files: movement-range-data-2022-05-22.zip; movement-range-data-2020-03-01--2020-12-31.zip
+Rows: 116045  LGAs: 216  Days: 2020-03-01 to 2022-05-22

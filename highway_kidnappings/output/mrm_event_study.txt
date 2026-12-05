@@ -1,0 +1,48 @@
+MOVEMENT RANGE MAPS EVENT STUDY (district-level proof of concept)
+Outcome data: 216 LGAs, 2020-03-01 to 2022-05-22; LGAs reporting per day: median 149
+LGA name matches that are not exact (check): Ethiope East->EthiopeE [prefix]; Oshodi->Oshodi/Isolo [prefix]; Ado-Odo->AdoOdo/Ota [prefix]; Ovia North East->OviaNort [prefix]; Abakaliki->Abakalik [prefix]; Uhunmwode->Uhunmwonde [fuzzy94]; Maiduguri Metro->Maidugur [prefix]; Calabar Municipal->Calabar [prefix]; Kabba->Kabba/Bu [prefix]; Osisioma->Osisioma Ngwa [prefix]; Oredo->Oredo Edo [prefix]; Sabon Gari->Sabon-Ga [prefix]; Obafemi->Obafemi-Owode [prefix]; Orumba North->OrumbaNo [prefix]; Odedah->Odeda [prefix]; Isuikwuato->Isuikwua [prefix]; Nnewi North->NnewiNort [prefix]; Ilorin West->IlorinWe [prefix]; Awka South->AwkaSout [prefix]; Awka North->AwkaNort [prefix]; Otukpo->Oturkpo [fuzzy92]; Nnewi South->NnewiSou [prefix]; Irepodun->Irepodun/Ifelodun [prefix]; Dutsinma->Dutsin-M [prefix]; Katsina->Katsina (K) [prefix]; Onisha North->Onitsha North [fuzzy95]; Gwagwalada->Gwagwala [prefix]; Etsako West->EtsakoWe [prefix]; Calabar Municipality->Calabar [prefix]; Enugu South->EnuguSou [prefix]; Onitsha North, Onitsha South->Onitsha North [prefix]; Birnin-Kebbi->BirninKe [prefix]; Obioma Ngwa->Oboma Ngwa [fuzzy94]; Amowo-Odofin->Amuwo Odofin [fuzzy90]; Somolu->Shomolu [fuzzy92]; Nassarawa->Nassaraw [prefix]
+
+Road kidnappings with a full 16-week window in the data (2020-04-26 to 2022-03-28): 351; in a covered LGA: 153 (44%)
+  by tier (all / covered): A 230/112; B 15/5; C 106/36
+
+End-town LGAs used for the 15 largest parent corridors: Abuja–Kaduna -> AbujaMun, Kaduna North; Funtua–Gusau -> Funtua, Gusau; Gusau–Sokoto -> Gusau, Wamakko; Enugu–Nsukka -> Enugu North, Nsukka; Damaturu–Maiduguri -> Damaturu, Maidugur; Auchi–Benin -> EtsakoWe; Abuja–Lokoja -> AbujaMun, Lokoja; Minna–Tegina -> none covered; Benin–Ore -> Odigbo; Damasak–Gubio -> none covered; Enugu–Port Harcourt -> Enugu North, Port Harcourt; Birnin Gwari–Kaduna -> Kaduna North; Mafa–Maiduguri -> Maidugur; Gajiram–Monguno -> none covered; Akwanga–Keffi -> Akwanga, Keffi
+
+Outcome scale: LGA-day sd of movement 13.7 pp, of staying put 4.6 pp (mean stay-put share 13.9%).
+Negative movement / positive stay-put = people moving less.
+
+spec                               stacks  LGAs  outcome         post wk0-7              wk0-1              wk2-7       pre wk-8..-5  MDE(post)
+own_clean_pre                          81    46  move       -0.01 (0.36)       +0.03 (0.45)       -0.02 (0.38)       +0.11 (0.42)    1.02
+own_clean_pre                          81    46  stay       -0.02 (0.10)       -0.05 (0.13)       -0.01 (0.10)       -0.17 (0.13)    0.28
+own_all                               110    46  move       -0.34 (0.33)       -0.08 (0.36)       -0.42 (0.39)       +0.17 (0.43)    0.93
+own_all                               110    46  stay       +0.05 (0.09)       -0.03 (0.11)       +0.08 (0.09)       -0.14 (0.12)    0.24
+own_clean_window                       62    43  move       +0.48 (0.48)       +0.20 (0.57)       +0.58 (0.52)       +0.08 (0.38)    1.35
+own_clean_window                       62    43  stay       -0.16 (0.11)       -0.14 (0.13)       -0.16 (0.12)       -0.15 (0.10)    0.31
+own_clean_pre_tierA                    63    40  move       +0.09 (0.45)       -0.22 (0.43)       +0.19 (0.49)       +0.33 (0.50)    1.26
+own_clean_pre_tierA                    63    40  stay       -0.03 (0.13)       +0.03 (0.13)       -0.05 (0.14)       -0.24 (0.15)    0.37
+own_clean_pre_5plus_victims            15    14  move       -0.06 (0.69)       -0.33 (0.71)       +0.03 (0.70)       -0.66 (0.61)    1.92
+own_clean_pre_5plus_victims            15    14  stay       +0.06 (0.21)       -0.11 (0.25)       +0.12 (0.20)       -0.10 (0.17)    0.58
+own_clean_pre_from_2020-09             72    44  move       +0.24 (0.33)       +0.19 (0.47)       +0.26 (0.33)       -0.18 (0.43)    0.92
+own_clean_pre_from_2020-09             72    44  stay       -0.10 (0.08)       -0.10 (0.12)       -0.10 (0.08)       -0.08 (0.12)    0.23
+ends_clean_pre                         71    35  move       -0.44 (0.34)       +0.17 (0.31)       -0.64 (0.42)       +0.06 (0.31)    0.96
+ends_clean_pre                         71    35  stay       +0.20 (0.10)       +0.01 (0.10)       +0.26 (0.11)*      -0.11 (0.12)    0.29
+ends_all                              100    35  move       -0.65 (0.40)       +0.10 (0.24)       -0.89 (0.50)       +0.12 (0.33)    1.13
+ends_all                              100    35  stay       +0.25 (0.11)*      +0.07 (0.09)       +0.31 (0.12)*      -0.05 (0.13)    0.30
+ends_clean_window                      57    35  move       -0.29 (0.43)       +0.15 (0.39)       -0.43 (0.49)       +0.06 (0.34)    1.20
+ends_clean_window                      57    35  stay       +0.20 (0.10)       +0.04 (0.10)       +0.25 (0.12)*      -0.09 (0.10)    0.29
+ends_clean_pre_from_2020-09            61    33  move       -0.09 (0.29)       +0.45 (0.41)       -0.27 (0.33)       +0.02 (0.24)    0.82
+ends_clean_pre_from_2020-09            61    33  stay       +0.10 (0.10)       -0.07 (0.12)       +0.15 (0.10)       -0.13 (0.08)    0.27
+ends_clean_pre_5plus_victims           15    14  move       -1.19 (0.62)       -1.12 (0.56)*      -1.21 (0.73)       +0.04 (0.53)    1.74
+ends_clean_pre_5plus_victims           15    14  stay       +0.37 (0.18)*      +0.12 (0.19)       +0.46 (0.19)*      -0.06 (0.18)    0.52
+other_abductions_clean_pre            123    71  move       +0.10 (0.34)       -0.23 (0.38)       +0.21 (0.36)       -0.21 (0.38)    0.96
+other_abductions_clean_pre            123    71  stay       -0.09 (0.10)       -0.05 (0.10)       -0.10 (0.11)       +0.11 (0.12)    0.28
+
+Coefficients in percentage points, SE in brackets, * p<0.05. MDE = 2.8 x SE (80% power, 5% test).
+'pre wk-8..-5' is treated-minus-control in weeks -8..-5 relative to weeks -4..-1: it should be near zero.
+
+Benchmark, South-East Monday sit-at-home (from 9 Aug 2021), extra change on Mondays in the 5 SE states:
+  movement (pp vs Feb-2020 baseline)   -29.79 (2.04), p=0.0000
+  share staying put (pp)                +9.69 (1.27), p=0.0000
+
+Main spec, week by week (own_clean_pre):
+  move: -8:+0.17  -7:+0.11  -6:+0.00  -5:-0.45  -4:-0.43  -3:-0.26  -2:+0.07  -1:+0.00  +0:+0.24  +1:-0.37  +2:-0.22  +3:-0.68  +4:-0.43  +5:+0.35  +6:-0.58  +7:+0.84
+  stay: -8:-0.25  -7:-0.23  -6:-0.08  -5:+0.05  -4:+0.17  -3:+0.08  -2:-0.06  -1:+0.00  +0:-0.19  +1:+0.01  +2:+0.05  +3:+0.10  +4:+0.02  +5:-0.26  +6:-0.02  +7:-0.17
