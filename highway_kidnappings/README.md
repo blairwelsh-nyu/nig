@@ -34,6 +34,7 @@ The raw ACLED file is `../nigeria_acled.csv` at the repo root.
 | 2 | `03_road_network.py` (about 6 min) | `gazetteer.csv`, `event_corridors.csv`, `corridor_routes.geojson`, `parent_corridors.{csv,geojson}` |
 | 2 | `07_corridor_summary.py` | `parent_corridors_roadclass.csv`, `output/summary_tasks1_2.txt` |
 | 3 | `06_tomtom_pilot_plan.py` (no API calls) | `output/tomtom_pilot/*` |
+| 3 | `08_tomtom_route_analysis.py` (`plan` is a dry run; `submit --yes` uses one report; needs `TOMTOM_API_KEY`) | `output/tomtom_pilot/job_body.json`, `data/raw/tomtom/job_<id>/` |
 
 Python packages: pandas, numpy, pyarrow, shapely 2, scipy, rapidfuzz, unidecode, openpyxl, requests.
 

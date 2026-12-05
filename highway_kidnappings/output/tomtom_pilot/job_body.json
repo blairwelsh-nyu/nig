@@ -1,0 +1,493 @@
+{
+ "jobName": "NG kidnapping pilot: 5 corridors x 24 weeks around 2024-01-04",
+ "distanceUnit": "KILOMETERS",
+ "acceptMode": "MANUAL",
+ "routes": [
+  {
+   "name": "Abuja to Kaduna",
+   "start": {
+    "latitude": 9.1178,
+    "longitude": 7.460918
+   },
+   "via": [
+    {
+     "latitude": 9.283007,
+     "longitude": 7.385228
+    },
+    {
+     "latitude": 9.521847,
+     "longitude": 7.455808
+    },
+    {
+     "latitude": 9.712817,
+     "longitude": 7.45546
+    },
+    {
+     "latitude": 9.963041,
+     "longitude": 7.415533
+    },
+    {
+     "latitude": 10.213269,
+     "longitude": 7.34416
+    }
+   ],
+   "end": {
+    "latitude": 10.447631,
+    "longitude": 7.423596
+   },
+   "fullTraversal": false,
+   "zoneId": "Africa/Lagos",
+   "probeSource": "ALL"
+  },
+  {
+   "name": "Kaduna to Abuja",
+   "start": {
+    "latitude": 10.447316,
+    "longitude": 7.423521
+   },
+   "via": [
+    {
+     "latitude": 10.213602,
+     "longitude": 7.343746
+    },
+    {
+     "latitude": 9.963248,
+     "longitude": 7.415198
+    },
+    {
+     "latitude": 9.713072,
+     "longitude": 7.455177
+    },
+    {
+     "latitude": 9.521865,
+     "longitude": 7.455638
+    },
+    {
+     "latitude": 9.282958,
+     "longitude": 7.385157
+    }
+   ],
+   "end": {
+    "latitude": 9.117448,
+    "longitude": 7.460672
+   },
+   "fullTraversal": false,
+   "zoneId": "Africa/Lagos",
+   "probeSource": "ALL"
+  },
+  {
+   "name": "Funtua to Gusau",
+   "start": {
+    "latitude": 11.580808,
+    "longitude": 7.242754
+   },
+   "via": [
+    {
+     "latitude": 11.785689,
+     "longitude": 7.073197
+    },
+    {
+     "latitude": 11.98411,
+     "longitude": 6.902867
+    }
+   ],
+   "end": {
+    "latitude": 12.146945,
+    "longitude": 6.731158
+   },
+   "fullTraversal": false,
+   "zoneId": "Africa/Lagos",
+   "probeSource": "ALL"
+  },
+  {
+   "name": "Gusau to Funtua",
+   "start": {
+    "latitude": 12.146945,
+    "longitude": 6.731158
+   },
+   "via": [
+    {
+     "latitude": 11.98411,
+     "longitude": 6.902867
+    },
+    {
+     "latitude": 11.785689,
+     "longitude": 7.073197
+    }
+   ],
+   "end": {
+    "latitude": 11.580808,
+    "longitude": 7.242754
+   },
+   "fullTraversal": false,
+   "zoneId": "Africa/Lagos",
+   "probeSource": "ALL"
+  },
+  {
+   "name": "Damaturu to Maiduguri",
+   "start": {
+    "latitude": 11.734603,
+    "longitude": 12.046373
+   },
+   "via": [
+    {
+     "latitude": 11.771619,
+     "longitude": 12.295983
+    },
+    {
+     "latitude": 11.815661,
+     "longitude": 12.550823
+    },
+    {
+     "latitude": 11.84428,
+     "longitude": 12.806704
+    }
+   ],
+   "end": {
+    "latitude": 11.843006,
+    "longitude": 13.065259
+   },
+   "fullTraversal": false,
+   "zoneId": "Africa/Lagos",
+   "probeSource": "ALL"
+  },
+  {
+   "name": "Maiduguri to Damaturu",
+   "start": {
+    "latitude": 11.843091,
+    "longitude": 13.065244
+   },
+   "via": [
+    {
+     "latitude": 11.84428,
+     "longitude": 12.806704
+    },
+    {
+     "latitude": 11.815727,
+     "longitude": 12.550428
+    },
+    {
+     "latitude": 11.771726,
+     "longitude": 12.295657
+    }
+   ],
+   "end": {
+    "latitude": 11.734796,
+    "longitude": 12.046304
+   },
+   "fullTraversal": false,
+   "zoneId": "Africa/Lagos",
+   "probeSource": "ALL"
+  },
+  {
+   "name": "Auchi to Benin",
+   "start": {
+    "latitude": 6.984988,
+    "longitude": 6.275898
+   },
+   "via": [
+    {
+     "latitude": 6.756062,
+     "longitude": 6.230157
+    },
+    {
+     "latitude": 6.709507,
+     "longitude": 6.015507
+    },
+    {
+     "latitude": 6.536764,
+     "longitude": 5.869684
+    }
+   ],
+   "end": {
+    "latitude": 6.376103,
+    "longitude": 5.696474
+   },
+   "fullTraversal": false,
+   "zoneId": "Africa/Lagos",
+   "probeSource": "ALL"
+  },
+  {
+   "name": "Benin to Auchi",
+   "start": {
+    "latitude": 6.376032,
+    "longitude": 5.696529
+   },
+   "via": [
+    {
+     "latitude": 6.536764,
+     "longitude": 5.869684
+    },
+    {
+     "latitude": 6.709507,
+     "longitude": 6.015507
+    },
+    {
+     "latitude": 6.756062,
+     "longitude": 6.230157
+    }
+   ],
+   "end": {
+    "latitude": 6.984988,
+    "longitude": 6.275898
+   },
+   "fullTraversal": false,
+   "zoneId": "Africa/Lagos",
+   "probeSource": "ALL"
+  },
+  {
+   "name": "Abuja to Lokoja",
+   "start": {
+    "latitude": 9.013355,
+    "longitude": 7.421984
+   },
+   "via": [
+    {
+     "latitude": 8.989926,
+     "longitude": 7.185902
+    },
+    {
+     "latitude": 8.814992,
+     "longitude": 7.038039
+    },
+    {
+     "latitude": 8.590819,
+     "longitude": 6.910751
+    },
+    {
+     "latitude": 8.35503,
+     "longitude": 6.890764
+    },
+    {
+     "latitude": 8.123737,
+     "longitude": 6.783268
+    }
+   ],
+   "end": {
+    "latitude": 7.880937,
+    "longitude": 6.758258
+   },
+   "fullTraversal": false,
+   "zoneId": "Africa/Lagos",
+   "probeSource": "ALL"
+  },
+  {
+   "name": "Lokoja to Abuja",
+   "start": {
+    "latitude": 7.880971,
+    "longitude": 6.758349
+   },
+   "via": [
+    {
+     "latitude": 8.123747,
+     "longitude": 6.78336
+    },
+    {
+     "latitude": 8.354925,
+     "longitude": 6.890899
+    },
+    {
+     "latitude": 8.590788,
+     "longitude": 6.910929
+    },
+    {
+     "latitude": 8.814737,
+     "longitude": 7.037945
+    },
+    {
+     "latitude": 8.989712,
+     "longitude": 7.18591
+    }
+   ],
+   "end": {
+    "latitude": 9.013201,
+    "longitude": 7.422112
+   },
+   "fullTraversal": false,
+   "zoneId": "Africa/Lagos",
+   "probeSource": "ALL"
+  }
+ ],
+ "dateRanges": [
+  {
+   "name": "week -12 (2023-10-12)",
+   "from": "2023-10-12",
+   "to": "2023-10-18"
+  },
+  {
+   "name": "week -11 (2023-10-19)",
+   "from": "2023-10-19",
+   "to": "2023-10-25"
+  },
+  {
+   "name": "week -10 (2023-10-26)",
+   "from": "2023-10-26",
+   "to": "2023-11-01"
+  },
+  {
+   "name": "week -09 (2023-11-02)",
+   "from": "2023-11-02",
+   "to": "2023-11-08"
+  },
+  {
+   "name": "week -08 (2023-11-09)",
+   "from": "2023-11-09",
+   "to": "2023-11-15"
+  },
+  {
+   "name": "week -07 (2023-11-16)",
+   "from": "2023-11-16",
+   "to": "2023-11-22"
+  },
+  {
+   "name": "week -06 (2023-11-23)",
+   "from": "2023-11-23",
+   "to": "2023-11-29"
+  },
+  {
+   "name": "week -05 (2023-11-30)",
+   "from": "2023-11-30",
+   "to": "2023-12-06"
+  },
+  {
+   "name": "week -04 (2023-12-07)",
+   "from": "2023-12-07",
+   "to": "2023-12-13"
+  },
+  {
+   "name": "week -03 (2023-12-14)",
+   "from": "2023-12-14",
+   "to": "2023-12-20"
+  },
+  {
+   "name": "week -02 (2023-12-21)",
+   "from": "2023-12-21",
+   "to": "2023-12-27"
+  },
+  {
+   "name": "week -01 (2023-12-28)",
+   "from": "2023-12-28",
+   "to": "2024-01-03"
+  },
+  {
+   "name": "week +00 (2024-01-04)",
+   "from": "2024-01-04",
+   "to": "2024-01-10"
+  },
+  {
+   "name": "week +01 (2024-01-11)",
+   "from": "2024-01-11",
+   "to": "2024-01-17"
+  },
+  {
+   "name": "week +02 (2024-01-18)",
+   "from": "2024-01-18",
+   "to": "2024-01-24"
+  },
+  {
+   "name": "week +03 (2024-01-25)",
+   "from": "2024-01-25",
+   "to": "2024-01-31"
+  },
+  {
+   "name": "week +04 (2024-02-01)",
+   "from": "2024-02-01",
+   "to": "2024-02-07"
+  },
+  {
+   "name": "week +05 (2024-02-08)",
+   "from": "2024-02-08",
+   "to": "2024-02-14"
+  },
+  {
+   "name": "week +06 (2024-02-15)",
+   "from": "2024-02-15",
+   "to": "2024-02-21"
+  },
+  {
+   "name": "week +07 (2024-02-22)",
+   "from": "2024-02-22",
+   "to": "2024-02-28"
+  },
+  {
+   "name": "week +08 (2024-02-29)",
+   "from": "2024-02-29",
+   "to": "2024-03-06"
+  },
+  {
+   "name": "week +09 (2024-03-07)",
+   "from": "2024-03-07",
+   "to": "2024-03-13"
+  },
+  {
+   "name": "week +10 (2024-03-14)",
+   "from": "2024-03-14",
+   "to": "2024-03-20"
+  },
+  {
+   "name": "week +11 (2024-03-21)",
+   "from": "2024-03-21",
+   "to": "2024-03-27"
+  }
+ ],
+ "timeSets": [
+  {
+   "name": "all day",
+   "timeGroups": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "times": [
+      "00:00-24:00"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "day 06-19",
+   "timeGroups": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "times": [
+      "06:00-19:00"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "night 19-06",
+   "timeGroups": [
+    {
+     "days": [
+      "MON",
+      "TUE",
+      "WED",
+      "THU",
+      "FRI",
+      "SAT",
+      "SUN"
+     ],
+     "times": [
+      "00:00-06:00",
+      "19:00-24:00"
+     ]
+    }
+   ]
+  }
+ ]
+}
