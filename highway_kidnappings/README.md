@@ -41,8 +41,10 @@ The raw ACLED file is `../nigeria_acled.csv` at the repo root.
 | alt | `10_meta_movement_range.py` (free public download, no key) | `data/raw/meta_movement_range/` (216 LGAs, daily, Mar 2020 – May 2022) |
 | alt | `11_mrm_event_study.py` | `mrm_lga_crosswalk.csv`, `mrm_event_study_{events,coefs}.csv`, `output/mrm_event_study.{txt,png}` |
 | alt | `12_coverage_request.py` (no API calls) | `output/coverage_request/` (68 corridor shapes and the counts to ask a data provider for) |
+| other | `20_colombia_download.py` (free public downloads, no key) | `data/raw/colombia/` (ANI monthly toll traffic, Ministry of Defence events, municipality boundaries) |
+| other | `21_colombia_event_study.py` | `colombia_toll_locations.csv`, `colombia_toll_month.csv`, `colombia_event_study_coefs.csv`, `output/colombia_event_study.{txt,png}` |
 
-Python packages: pandas, numpy, pyarrow, shapely 2, scipy, rapidfuzz, unidecode, openpyxl, requests, pyfixest, matplotlib, pyproj.
+Python packages: pandas, numpy, pyarrow, shapely 2, scipy, rapidfuzz, unidecode, openpyxl, requests, pyfixest, matplotlib, pyproj, geopandas.
 
 ## Ground rules
 

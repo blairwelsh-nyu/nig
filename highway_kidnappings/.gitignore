@@ -5,3 +5,4 @@ data/derived/osm_core_roads.parquet
 .env
 *.secret
 __pycache__/
+data/raw/colombia/municipios/

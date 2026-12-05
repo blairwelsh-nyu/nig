@@ -1,0 +1,9 @@
+Colombia open data, downloaded unchanged from datos.gov.co (Socrata CSV export).
+ani_trafico.csv  https://www.datos.gov.co/d/8yi9-t44c  rows=149944
+peajes_invias.csv  https://www.datos.gov.co/d/68qj-5xux  rows=179
+secuestro.csv  https://www.datos.gov.co/d/d7zw-hpf4  rows=10493
+pirateria_terrestre.csv  https://www.datos.gov.co/d/sutf-7dyz  rows=10429
+terrorismo.csv  https://www.datos.gov.co/d/yi5j-5fe9  rows=15981
+voladura_vias.csv  https://www.datos.gov.co/d/m98b-cdys  rows=1324
+masacres.csv  https://www.datos.gov.co/d/u8eq-92tb  rows=456
+municipios/: HDX COD-AB Colombia (CC BY-IGO), https://data.humdata.org/dataset/50ea7fee-f9af-45a7-8a52-abb9c790a0b6/resource/32fba556-0109-4d1c-84cb-c8abddf7775b/download/col-administrative-divisions-shapefiles.zip
