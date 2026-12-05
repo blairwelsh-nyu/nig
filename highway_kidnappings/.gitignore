@@ -1,0 +1,7 @@
+# large, regenerable
+data/raw/osm/*.parquet
+data/derived/osm_core_roads.parquet
+# credentials never live in files, but just in case
+.env
+*.secret
+__pycache__/

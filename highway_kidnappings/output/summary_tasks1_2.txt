@@ -1,0 +1,55 @@
+All road events (ACLED + Nigeria Watch, tiers A/B/C): 1550
+  since 2019: 1433
+
+Road events per year since 2018:
+tier  A_named_corridor  B_generic_road  C_traveller_only
+year                                                    
+2018                 6               2                16
+2019                25               2                16
+2020                92               8                26
+2021               133               7                69
+2022               123              16               131
+2023               136               7               132
+2024               205              11               135
+2025               106               8                45
+
+Assigned to any parent corridor: 716 (46%)
+  on parents with >=  3 events:  488 (31% of all road events; 45% of tier A)
+  on parents with >=  5 events:  364 (23% of all road events; 32% of tier A)
+  on parents with >= 10 events:  264 (17% of all road events; 24% of tier A)
+
+Parents with >= 3 events, by road class of the route:
+                  parents  events
+class                            
+minor                   1       3
+mostly secondary        7      22
+trunk/primary          60     463
+
+If traffic data are usable only on trunk/primary corridors: 463 events on 60 parents = 30% of all road events, 95% of events on parents with >= 3 events
+
+Parents with >= 3 events by state (state of most events):
+admin1
+Borno        8
+Kogi         8
+Zamfara      5
+Kaduna       5
+Benue        4
+Ogun         4
+Katsina      4
+Edo          3
+Ondo         3
+Delta        3
+Niger        2
+Abia         2
+Sokoto       2
+Ekiti        2
+Oyo          2
+Osun         2
+Plateau      2
+Kwara        1
+Enugu        1
+Imo          1
+Akwa Ibom    1
+Nassarawa    1
+Taraba       1
+Anambra      1

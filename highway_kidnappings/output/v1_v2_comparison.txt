@@ -1,0 +1,53 @@
+ACLED rows 41,901; abductions 6,228; road-related (A/B/C) 1,500
+
+Tier counts v2:
+tier
+A_named_corridor    839
+C_traveller_only    599
+B_generic_road       62
+
+Exclusions among abductions:
+exclusion
+from_home_no_traveller        265
+abduction_coded_separately     75
+rescue_or_hideout              25
+
+Not road-related, not excluded: 4363
+
+Tier counts v1:
+tier
+A_named_corridor    807
+C_traveller_only    576
+B_generic_road       64
+
+Cross-tab v1 (rows) by v2 (cols):
+tier_v2           A_named_corridor  B_generic_road  C_traveller_only  excl:abduction_coded_separately  excl:from_home_no_traveller  excl:rescue_or_hideout  not road / not abduction   All
+tier_v1                                                                                                                                                                                   
+A_named_corridor               791               0                 3                                1                            0                       2                        10   807
+B_generic_road                   6              58                 0                                0                            0                       0                         0    64
+C_traveller_only                 4               1               568                                3                            0                       0                         0   576
+not in v1                       38               3                28                               71                          265                      23                      4363  4791
+All                            839              62               599                               75                          265                      25                      4373  6238
+
+Tier A in both: 791; identical corridor_std: 99.7%
+
+Road-related events by year (v2):
+tier  A_named_corridor  B_generic_road  C_traveller_only
+year                                                    
+1999                 0               0                 1
+2001                 0               0                 1
+2010                 0               0                 4
+2012                 0               0                 1
+2013                 3               0                 5
+2014                 1               1                 4
+2015                 2               0                 4
+2016                 3               0                 3
+2017                 4               0                 6
+2018                 6               2                16
+2019                25               2                16
+2020                92               8                26
+2021               133               7                69
+2022               123              16               131
+2023               136               7               132
+2024               205              11               135
+2025               106               8                45

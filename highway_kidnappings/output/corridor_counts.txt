@@ -1,0 +1,87 @@
+Road events: 1550 (A 865, B 62, C 623)
+
+Tier A outcome (method):
+method
+named_endpoints                596
+unassigned                     233
+single_name_from_coded_town     36
+
+Tier A flags:
+flag
+none                                562
+endpoint_not_found                  117
+single_name_local_street             49
+single_name_not_found                44
+event_over_30km_from_route           35
+detour_over_2x                       17
+some_waypoints_not_found             15
+likely_misgeocoded                   12
+route_under_3km                      12
+no_route_or_endpoint_off_network      8
+route_over_600km                      6
+no_event_location                     2
+single_name_too_far                   1
+
+Tier A road graph used:
+road_graph
+core             578
+core+tertiary     54
+
+Tier A events in a parent corridor: 600 of 865
+
+Tier B/C assignment:
+method            coded_town_on_single_corridor  notes_trip  unassigned
+tier                                                                   
+B_generic_road                               10           5          47
+C_traveller_only                             76          25         522
+
+Distinct routed corridor names (tier A): 617 -> parent corridors: 253
+  parents with >=  1 events:  253, holding 716 events
+  parents with >=  3 events:   68, holding 488 events
+  parents with >=  5 events:   31, holding 364 events
+  parents with >= 10 events:   15, holding 264 events
+  parents with >= 3 events since 2019: 68
+  parents with >= 5 events since 2019: 30
+
+Top 40 parent corridors:
+parent_id                name  n_events  n_A  n_BC  n_2019on seed_km alt_extra_km med_event_to_route_km road_graph                                              states                                                           member_names
+     P002        Abuja–Kaduna        37   22    15        33     196          107                   0.6       core Federal Capital Territory, Kaduna, Nassarawa, Niger                    Abuja–Kaduna (19); Kaduna–Keffi (2); Abuja–Jere (1)
+     P001        Funtua–Gusau        34   31     3        34     110           53                   0.4       core                                    Katsina, Zamfara Funtua–Gusau (15); Funtua–Tsafe (4); Kucheri–Magazu (2); Tsafe–Yank...
+     P003        Gusau–Sokoto        20   20     0        19     286          115                   1.2       core                                     Sokoto, Zamfara Gusau–Sokoto (11); Gusau–Shinkafi (3); Kaura Namoda–Shinkafi (3); S...
+     P008        Enugu–Nsukka        19   13     6        19      56           28                   0.4       core                                        Benue, Enugu Enugu–Nsukka (4); Enugu–Otukpo (2); Nsukka–Ugwuogo (2); Nsukka–Ugwo...
+     P004  Damaturu–Maiduguri        18   16     2        18     134           88                   0.7       core                                         Borno, Yobe                                                Damaturu–Maiduguri (16)
+     P005         Auchi–Benin        17   15     2        15     130           33                   0.2       core                                           Edo, Ondo      Auchi–Benin (9); Benin–Owo (2); Akure–Benin (2); Auchi–Ibillo (2)
+     P006        Abuja–Lokoja        17   15     2        17     199          262                   0.1       core                     Federal Capital Territory, Kogi                         Abuja–Lokoja (13); Abaji–Abuja (1); Agbaji (1)
+     P009        Minna–Tegina        16   10     6        16      93          269                   0.1       core                                               Niger Minna–Tegina (3); Kontagora–Tegina (2); Tegina–Zungeru (2); Kontago...
+     P007           Benin–Ore        15   13     2        12     110          192                   0.2       core                              Delta, Edo, Ogun, Ondo Benin–Ore (4); Benin–Shagamu (2); Asaba–Benin (2); Benin–Onitsha (1...
+     P010       Damasak–Gubio        14   10     4        14      94           86                   0.5       core                                               Borno Damasak–Gubio (4); Damasak–Maiduguri (3); Gubio–Maiduguri (2); Gubi...
+     P012 Enugu–Port Harcourt        14   10     4        10     231           30                   1.3       core                            Abia, Enugu, Imo, Rivers Enugu–Port Harcourt (5); Enugu–Okigwe (2); Port Harcourt (1); Enugu...
+     P011 Birnin Gwari–Kaduna        12   10     2        12     123          257                   0.0       core                                              Kaduna Birnin Gwari–Kaduna (7); Birnin Gwari–Buruku (1); Birnin Gwrai–Kadu...
+     P015      Mafa–Maiduguri        11    8     3        10      51           86                   0.2       core                                               Borno Mafa–Maiduguri (3); Dikwa–Mafa (2); Dikwa–Maiduguri (2); Maiduguri–...
+     P013     Gajiram–Monguno        10    9     1        10      54           87                   0.4       core                                               Borno      Gajiram–Monguno (4); Gajiram–Maiduguri (3); Maiduguri–Monguno (2)
+     P059       Akwanga–Keffi        10    3     7        10      63          113                   0.7       core                                           Nassarawa                                     Akwanga–Keffi (2); Abuja–Lafia (1)
+     P029      Patani–Ughelli         9    4     5         9      43          325                   0.2       core                                               Delta                                                     Patani–Ughelli (4)
+     P014    Damboa–Maiduguri         9    8     1         6      89          111                   0.4       core                                               Borno Damboa–Maiduguri (3); Biu–Maiduguri (3); Damboa–Sabon Gari (1); Biu...
+     P031 Jibia–Kauran Namoda         7    4     3         7      97          240                  13.7       core                            Katsina, Sokoto, Zamfara Jibia–Kauran Namoda (1); Dunkawa–Takalmawa (1); Gusau–Katsina (1); ...
+     P027 Birnin Gwari–Funtua         7    4     3         6     154          100                   0.0       core                                     Kaduna, Katsina   Birnin Gwari–Funtua (2); Birnin–Funtua (1); Birnin Gwari–Dandume (1)
+     P083       Kachia–Kaduna         7    2     5         7     131           95                   9.4       core                                              Kaduna                                                      Kachia–Kaduna (2)
+     P020        Biu–Damaturu         6    5     1         6     133          279                   0.4       core                                         Borno, Yobe                                                       Biu–Damaturu (5)
+     P024        Makurdi–Naka         6    5     1         6      43           69                   0.5       core                                               Benue                                                       Makurdi–Naka (5)
+     P017        Lokoja–Okene         6    6     0         6      74           26                   0.2       core                                   Edo, Kaduna, Kogi  Lokoja–Okene (3); Ekpoma–Lokoja (1); Afana–Kwoi (1); Auchi–Lokoja (1)
+     P016       Kabba–Obajana         6    6     0         6      44           61                   0.2       core                                                Kogi Kabba–Obajana (3); Chokochoko–Lokoja (1); Kabba–Lokoja (1); Lokoja–...
+     P023         Bama–Gwange         6    5     1         6      70          115                   0.2       core                                               Borno Bama–Gwange (1); Bama–Konduga (1); Jakana–Mainok (1); Bama–Banki (1...
+     P082       Amichi–Okigwe         6    2     4         5      51           20                   0.0       core                                 Anambra, Delta, Imo                                  Amichi–Okigwe (1); Achalla–Ezekwu (1)
+     P022      Goronyo–Sokoto         5    5     0         5      71          603                   0.3       core                                              Sokoto                Goronyo–Sokoto (3); Rabah–Sokoto (1); Chacho–Lambar (1)
+     P026        Kaduna–Zaria         5    4     1         3      80          104                   9.6       core                                              Kaduna                                      Kaduna–Zaria (3); Jaji–Kaduna (1)
+     P021        Okigwe–Uturu         5    5     0         5      10          NaN                  10.2       core                                        Abia, Ebonyi Okigwe–Uturu (2); Okigwe–Umunneochi (1); Abia–Okigwe (1); Ishiagu–O...
+     P018            Ifon–Owo         5    5     0         5      38           40                   0.5       core                                                Ondo                                                           Ifon–Owo (5)
+     P019          Abraka–Eku         5    5     0         5      14           86                   0.4       core                                               Delta                                                         Abraka–Eku (5)
+     P028        Ibadan–Lagos         4    4     0         4     132           34                   0.9       core                                           Ogun, Oyo                                                       Ibadan–Lagos (4)
+     P025 Goronyo–Sabon Birni         4    4     0         4      86           82                   1.6       core                                              Sokoto                     Goronyo–Sabon Birni (2); Shinaka–Unguwar Lalle (2)
+     P034     Abeokuta–Ibadan         4    4     0         4      77            6                   9.8       core                                                Ogun                                         Abeokuta–Ibadan (3); Olodo (1)
+     P036    Ibadan–Ijebu Ode         4    3     1         4      68            8                   0.8       core                                                 Oyo                                 Ibadan–Ijebu Ode (2); Ibadan–Ijebu (1)
+     P032        Runka–Safana         4    4     0         4      10          NaN                   2.9       core                                             Katsina                                       Runka–Safana (3); Gora–Runka (1)
+     P030         Akure–Ekiti         4    4     0         4      50           31                   0.3       core                                         Ekiti, Ondo                        Akure–Ekiti (2); Akure–Ikere (1); Iju–Ikere (1)
+     P052        Otukpo–Oweto         4    3     1         4      37           49                   0.4       core                                               Benue                  Otukpo–Oweto (1); Adoka–Otukpo (1); Adoka–Oturkpo (1)
+     P050           Abuja–Jos         4    3     1         4     244          144                   0.2       core                  Federal Capital Territory, Plateau                                                          Abuja–Jos (3)
+     P044          Anka–Gummi         4    3     1         4     109          465                   0.7       core                                             Zamfara                       Anka–Gummi (1); Gusau–Kaura (1); Gummi–Gusau (1)

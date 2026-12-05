@@ -1,0 +1,42 @@
+# Highway kidnappings and road traffic in Nigeria
+
+Scoping work for the paper described in `docs/HANDOFF_highway_kidnappings.md`.
+Status and findings so far: `output/REPORT_tasks1_2.md`.
+
+## Layout
+
+```
+docs/                     handoff brief
+data/raw/                 inputs, never edited
+  acled_road_kidnappings_v1.csv     first-pass file (from Blair)
+  nigeria_watch/                    scrape from an earlier session (branch
+                                    claude/nigeria-violence-analysis-b0v9e), copied unchanged
+  osm/                              HOT OSM roads + places (not committed; 00_download_osm.sh)
+  acled_refresh_*.csv               written by 00_acled_refresh.py (not yet run)
+data/derived/             everything the scripts write
+output/                   reports, validation sheet, TomTom pilot plan
+scripts/                  one script per step, run from this folder in order
+```
+
+The raw ACLED file is `../nigeria_acled.csv` at the repo root.
+
+## Scripts (run from `highway_kidnappings/`, e.g. `python -I scripts/01_classify_acled.py`)
+
+| step | script | writes |
+|---|---|---|
+| 0 | `00_download_osm.sh` | `data/raw/osm/*.parquet` |
+| 0 | `00_acled_refresh.py` (needs `ACLED_USERNAME`, `ACLED_PASSWORD`; endpoints unverified) | `data/raw/acled_refresh_*.csv` |
+| 1 | `road_rules.py` | classification rules (module, shared by 01 and 02) |
+| 1 | `01_classify_acled.py` | `acled_abductions_classified.csv`, `acled_road_kidnappings_v2.csv`, `output/v1_v2_comparison.txt` |
+| 1 | `02_nigeria_watch.py` | `nigeria_watch_classified.csv`, `road_kidnappings_v2_combined.csv` |
+| 1 | `04_validation_sample.py` | `output/validation/validation_sheet.xlsx` (blind) + `validation_key.csv` |
+| 1 | `05_score_validation.py` | precision by tier, once the sheet is filled in |
+| 2 | `03_road_network.py` (about 6 min) | `gazetteer.csv`, `event_corridors.csv`, `corridor_routes.geojson`, `parent_corridors.{csv,geojson}` |
+| 2 | `07_corridor_summary.py` | `parent_corridors_roadclass.csv`, `output/summary_tasks1_2.txt` |
+| 3 | `06_tomtom_pilot_plan.py` (no API calls) | `output/tomtom_pilot/*` |
+
+Python packages: pandas, numpy, pyarrow, shapely 2, scipy, rapidfuzz, unidecode, openpyxl, requests.
+
+## Ground rules
+
+Credentials only through environment variables. No paid or quota-limited request without Blair's approval.
