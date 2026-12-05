@@ -1,0 +1,39 @@
+EHCVM 2018-19, children aged 0-14 asked the birth-certificate question: 27247
+Kept (born 2004-2018, departements on the line dropped): 24321 | rebel zone 9599 | government zone 14722
+Departements: rebel 40 | government 56 | dropped as on the line 12
+
+A. Share holding a birth certificate (%), survey-weighted, by year of birth
+        cert_gov  cert_rebel   n_gov  n_rebel   gap
+by                                                 
+2004.0      86.9        86.5   473.0    250.0  -0.4
+2005.0      86.9        80.9   784.0    444.0  -6.0
+2006.0      85.7        76.8   821.0    502.0  -9.0
+2007.0      84.3        77.9   843.0    527.0  -6.4
+2008.0      81.5        74.7   951.0    647.0  -6.8
+2009.0      80.5        73.4   957.0    632.0  -7.1
+2010.0      76.8        77.7  1040.0    680.0   0.9
+2011.0      77.7        67.7  1029.0    655.0 -10.0
+2012.0      73.8        66.5  1121.0    721.0  -7.3
+2013.0      69.4        60.2  1146.0    752.0  -9.2
+2014.0      66.0        57.3  1137.0    727.0  -8.8
+2015.0      64.2        57.9  1165.0    855.0  -6.4
+2016.0      65.0        57.5  1043.0    729.0  -7.4
+2017.0      60.7        55.3  1117.0    755.0  -5.4
+2018.0      54.4        46.4  1095.0    723.0  -8.0
+
+B. Difference-in-differences: rebel zone x born 2004-2010, relative to born 2012-2018 (2011 dropped).
+   Departement and birth-year fixed effects, weights, standard errors clustered by departement.
+   all                                  DiD    2.5 (SE 4.5)  n= 22637 | gap among born 2012-18:   -7.5 (SE 7.9)
+   excluding Abidjan                    DiD   -2.3 (SE 3.0)  n= 21254 | gap among born 2012-18:    1.2 (SE 4.6)
+   Ivorian nationals                    DiD    2.1 (SE 4.4)  n= 18429 | gap among born 2012-18:   -9.6 (SE 7.6)
+   nationals who never lived elsewhere  DiD    1.6 (SE 4.0)  n= 15225 | gap among born 2012-18:   -8.7 (SE 7.8)
+   rural                                DiD   -0.9 (SE 3.0)  n= 14384 | gap among born 2012-18:   -1.0 (SE 4.4)
+   urban                                DiD    1.2 (SE 4.3)  n=  8253 | gap among born 2012-18:   -3.9 (SE 6.4)
+   Outcome: certificate shown to the interviewer
+   all                                  DiD    6.7 (SE 3.6)  n= 22637 | gap among born 2012-18:   -0.8 (SE 4.8)
+   95% interval for the main estimate: -6.5 to 11.4 points
+
+C. Descriptive only (not causal): school attendance in 2017/18 and holding a certificate, ages 6-14
+   attending: with certificate 81.8% | without 50.1%  (n=14774)
+   difference with departement, age, sex fixed effects: 26.4 (SE 1.4)
+   difference with household (sibling), age, sex fixed effects: 23.0 (SE 1.6)
