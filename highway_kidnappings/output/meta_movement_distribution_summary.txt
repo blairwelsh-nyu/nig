@@ -1,0 +1,10 @@
+Meta Movement Distribution Maps, Nigeria rows archived from HDX
+days: 2026-08-18 to 2026-11-16 (82 days); LGAs: 770 of 774
+days per LGA: median 82, min 19, share of LGAs with every day 96%
+
+Share of users 100+ km from home, LGA-day: mean 0.0055, median 0.0038, negative values 24.0%
+Share of users 10-100 km from home, LGA-day: mean 0.0328, median 0.0269, negative values 6.7%
+  100+: within-LGA daily sd (day-of-week removed) / LGA mean: median 1.56, p25 0.58, p75 3.70
+  100+: weekly-mean sd / LGA mean: median 0.77, p25 0.31, p75 1.82
+  [10, 100): within-LGA daily sd (day-of-week removed) / LGA mean: median 0.45, p25 0.24, p75 0.80
+  [10, 100): weekly-mean sd / LGA mean: median 0.25, p25 0.14, p75 0.45

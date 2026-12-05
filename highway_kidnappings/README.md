@@ -13,6 +13,8 @@ data/raw/                 inputs, never edited
                                     claude/nigeria-violence-analysis-b0v9e), copied unchanged
   osm/                              HOT OSM roads + places (not committed; 00_download_osm.sh)
   acled_refresh_*.csv               written by 00_acled_refresh.py (not yet run)
+  meta_movement_distribution/       Nigeria rows of Meta's Movement Distribution Maps (HDX, CC BY);
+                                    HDX keeps only ~90 days, so re-run 09 at least every two months
 data/derived/             everything the scripts write
 output/                   reports, validation sheet, TomTom pilot plan
 scripts/                  one script per step, run from this folder in order
@@ -35,6 +37,7 @@ The raw ACLED file is `../nigeria_acled.csv` at the repo root.
 | 2 | `07_corridor_summary.py` | `parent_corridors_roadclass.csv`, `output/summary_tasks1_2.txt` |
 | 3 | `06_tomtom_pilot_plan.py` (no API calls) | `output/tomtom_pilot/*` |
 | 3 | `08_tomtom_route_analysis.py` (`plan` is a dry run; `submit --yes` uses one report; needs `TOMTOM_API_KEY`) | `output/tomtom_pilot/job_body.json`, `data/raw/tomtom/job_<id>/` |
+| alt | `09_meta_movement_distribution.py` (free public download, no key) | `data/raw/meta_movement_distribution/nga_*.csv.gz`, `output/meta_movement_distribution_summary.txt` |
 
 Python packages: pandas, numpy, pyarrow, shapely 2, scipy, rapidfuzz, unidecode, openpyxl, requests.
 
