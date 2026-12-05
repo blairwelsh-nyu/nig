@@ -1,0 +1,69 @@
+corridor_id,name,route_km,events_total,events_2019_2024,geometry_ok
+P002,Abuja–Kaduna,196.1,37,33,True
+P001,Funtua–Gusau,109.9,34,30,True
+P003,Gusau–Sokoto,285.6,20,14,False
+P008,Enugu–Nsukka,56.3,19,18,True
+P004,Damaturu–Maiduguri,133.5,18,17,True
+P005,Auchi–Benin,129.6,17,12,True
+P006,Abuja–Lokoja,199.4,17,15,True
+P009,Minna–Tegina,92.9,16,16,True
+P007,Benin–Ore,110.2,15,9,True
+P010,Damasak–Gubio,93.7,14,13,True
+P012,Enugu–Port Harcourt,231.2,14,9,True
+P011,Birnin Gwari–Kaduna,122.8,12,12,True
+P015,Mafa–Maiduguri,51.1,11,10,True
+P013,Gajiram–Monguno,53.8,10,9,True
+P059,Akwanga–Keffi,63.2,10,10,True
+P029,Patani–Ughelli,43.2,9,9,True
+P014,Damboa–Maiduguri,89.1,9,6,True
+P031,Jibia–Kauran Namoda,97.1,7,7,True
+P027,Birnin Gwari–Funtua,153.6,7,5,True
+P083,Kachia–Kaduna,131.2,7,7,True
+P020,Biu–Damaturu,133.2,6,4,True
+P024,Makurdi–Naka,42.7,6,6,True
+P017,Lokoja–Okene,73.7,6,6,True
+P016,Kabba–Obajana,43.8,6,5,True
+P023,Bama–Gwange,70.2,6,5,True
+P082,Amichi–Okigwe,51.1,6,5,True
+P022,Goronyo–Sokoto,70.6,5,5,True
+P026,Kaduna–Zaria,80.4,5,3,True
+P021,Okigwe–Uturu,9.7,5,5,True
+P018,Ifon–Owo,38.3,5,4,True
+P019,Abraka–Eku,14.4,5,4,True
+P028,Ibadan–Lagos,132.1,4,4,True
+P025,Goronyo–Sabon Birni,86.4,4,2,True
+P034,Abeokuta–Ibadan,76.5,4,4,True
+P036,Ibadan–Ijebu Ode,68.1,4,4,True
+P032,Runka–Safana,10.0,4,3,True
+P030,Akure–Ekiti,49.6,4,4,True
+P052,Otukpo–Oweto,36.8,4,2,True
+P050,Abuja–Jos,243.9,4,2,True
+P044,Anka–Gummi,108.6,4,2,True
+P033,Sapele–Warri,48.4,4,4,True
+P122,Ilorin–Kabba,232.4,4,4,True
+P140,Egbe–Kabba,102.5,4,4,True
+P183,Ijan–Ise,340.4,4,4,True
+P041,Obo Ayegunle–Osi,5.1,3,3,True
+P045,Adoka–Naka,31.2,3,0,True
+P043,Ewatto–Ubiaja,19.2,3,2,True
+P042,Ibadan–Ilesa,106.5,3,3,True
+P046,Iragbiji–Oshogbo,21.0,3,3,True
+P049,Dutsin Ma–Kankara,65.9,3,1,True
+P048,Kaita–Yammama,153.9,3,3,True
+P051,Jos–Mangu,62.6,3,1,True
+P047,Anyigba–Ochadamu,34.2,3,2,True
+P053,Affa–Eke,9.8,3,3,True
+P054,Aba–Owerri,63.4,3,1,True
+P056,Gusau–Magami,56.8,3,2,True
+P055,Oron,51.0,3,3,True
+P057,Jakana–Mainok,20.8,3,3,True
+P038,Ikare–Owo,45.9,3,3,True
+P037,Irele–Oke Ako,240.0,3,3,True
+P039,Kankara–Sheme,46.5,3,3,True
+P088,Ayetoro,39.1,3,3,True
+P060,Jalingo–Takum,288.8,3,3,True
+P058,Ayere–Kabba,20.9,3,2,True
+P087,Ikoyi–Iyara,407.4,3,3,True
+P085,Bassa–Pandogari,56.5,3,3,True
+P035,Ilorin–Ogbomosho,53.6,3,3,True
+P040,Auga–Ise,395.0,3,3,True
