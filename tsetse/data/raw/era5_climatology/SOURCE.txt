@@ -1,0 +1,12 @@
+Climate input for scripts/05_climate_tsi.py. The files (2.6 GB) are not stored in the repo.
+
+Source: ERA5 day-of-year climatology 1990-2019, 6-hourly, 0.25 degrees, from WeatherBench 2 on Google's public storage:
+  gs://weatherbench2/datasets/era5-hourly-climatology/1990-2019_6h_1440x721.zarr   (no account needed)
+Downloaded 6 Dec 2026 with gsutil into one folder laid out as:
+  lat0, lon0, lat.zarray, lon.zarray             <- latitude/0, longitude/0 and their .zarray files
+  t2m/.zarray, t2m/<h>.<j>.0.0                   <- 2m_temperature
+  q1000/.zarray, q1000/<h>.<j>.12.0.0            <- specific_humidity, level index 12 (1000 hPa)
+  sp/.zarray, sp/<h>.<j>.0.0                     <- surface_pressure
+for hour chunks h = 0, 1 and day chunks j = 0, 4, 8, ..., 120 (each chunk holds 3 hours x 3 days; 62 files per variable,
+93 days of the year at all four hours). 2m_dewpoint_temperature in that store is empty, which is why humidity is built
+from specific humidity and pressure.

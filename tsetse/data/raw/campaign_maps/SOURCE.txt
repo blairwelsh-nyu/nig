@@ -1,0 +1,30 @@
+Three map images used by scripts/06_better_maps_and_suitability.py. Pixel coordinates in that script refer to these files.
+
+naisa1979_eradication_blocks.png (1641 x 1145 px)
+  "Figure 7. Tsetse eradication blocks in Nigeria. Source: Na'isa (1979)", from an ILCA review of livestock in the
+  subhumid zone of West Africa hosted by FAO: https://www.fao.org/4/x5539e/x5539e08.htm (image x5539e09.gif, converted
+  to PNG, otherwise unchanged). Downloaded 6 Dec 2026. Block areas printed on the map, square miles:
+  A 12,540; B 36,000; C 21,180; D 15,430; E 14,560; total 99,710.
+
+bourn1983_fig4_1_belt_changes_north_up.png (1675 x 1098 px)
+  Figure 4.1 "Changes in G. morsitans belts" from Bourn, D. (1983), D.Phil. thesis, University of Oxford (PDF page 58
+  of the copy uploaded by Blair on 6 Dec 2026), rendered at 110 dpi and turned so that north is up.
+bourn1983_fig2_6_eradication_zone_1978.png (1226 x 1055 px)
+  Figure 2.6 "Tsetse eradication zone (after T.T.D., 1978)" from the same thesis (PDF page 35), rendered at 200 dpi and
+  cropped to the lower map.
+The thesis itself is not stored in the repo. Check reuse terms before publishing any of the three images.
+
+What the sources say about dates (no source found gives a completion date for each block)
+  - FAO, "The environmental impact of tsetse control operations", chapter 2 (https://www.fao.org/4/x6506e/X6506E02.htm):
+    1954-70, 10,644 square miles (27,570 km2) of infested country reclaimed in the north-east, making 26,540 square
+    miles (68,740 km2) safe for grazing (Davies 1964, 1971); 1970-75 another 44,172 square miles (117,711 km2); total
+    71,712 square miles (186,451 km2) made safe since 1956 (TTD annual report 1973-75). The two parts do not quite add
+    up in the source. Helicopter spraying regular from 1971; a fixed-wing trial under the 1975-80 plan.
+  - The ILCA review above: by 1977-78, 204,802 km2 cleared (190,232 by ground spraying, 12,366 by helicopter, 2,204 by
+    fixed-wing aircraft).
+  - Bourn (1983), Table 3.1: ground 184,495 km2 (1954-78), helicopter 11,906 (1970-78), fixed-wing 2,240 (1975-77),
+    total 198,641 km2. The programme began in 1955 in the Chad basin at the northern limit of the fly and moved south;
+    about half the total was done in 1969-74. No block-by-block table.
+  - IAEA/PAAT feasibility annexes (2001; https://www.iaea.org/sites/default/files/21/06/nafa-aph-book-annex4-nigeria.pdf
+    and ...annex5-eastnigeria.pdf) cite a 1991 map of fly distribution and reclaimed areas by the Federal Department of
+    Livestock and Pest Control Services. Not found online.

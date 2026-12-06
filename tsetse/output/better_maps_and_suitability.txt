@@ -1,0 +1,158 @@
+TSETSE: BETTER MAPS OF THE CAMPAIGN, AND A CLIMATE INDEX OF WHERE THE FLY CAN LIVE (descriptive)
+Na'isa (1979) block map placed with 14 towns and 6 latitude ticks: mean town error 6 km, largest 22 km
+Bourn Figure 4.1 placed with border and river points only: mean error at the 5 points with both coordinates 14 km, largest 19 km
+Bourn Figure 2.6 placed the same way: mean error 11 km, largest 28 km
+
+1. TRACED AREAS AGAINST THE PUBLISHED ONES
+  block   traced km2   published km2   traced/published   share of block inside the area reclaimed by 1975 (script 01)   inside the 1978 zone
+    A       32,406        32,478          1.00               97%                                                93%
+    B       83,132        93,240          0.89               98%                                                92%
+    C       51,760        54,856          0.94               96%                                                96%
+    D       44,310        39,964          1.11               16%                                                40%
+    E       39,257        37,710          1.04               14%                                                22%
+  all five blocks: traced 250,866 km2, published 258,248 km2 (99,710 square miles)
+  1978 zone as traced: 201,667 km2 (the sources give about 200,000 km2 reclaimed by 1978); area reclaimed by 1975 as traced in script 01: 202,937 km2
+  share of the 1975 area inside the 1978 zone: 88%; share of the 1978 zone inside the 1975 area: 88%
+  G. morsitans belts inside the blocks (Na'isa): 87,240 km2, of which inside the 1975 area 56%
+  Bourn's belt classes, km2: cleared 46,661, extant 63,991, vanished 66,508; share inside the 1978 zone: cleared 97%, extant 5%, vanished 1%
+
+2. BY BLOCK (LGAs with half or more of their land in the block): events per 100,000 people 2010-2024, people per km2 today,
+   suitability index (higher = better for the fly), share of days in the fly's best temperature and dryness range, rainfall (mm)
+  block A   all LGAs         n= 27  herder  0.43  other   1.62  people per km2  200  index -1.03  good days  11%  rain   607
+            former fly belt  n= 15  herder  0.73  other   1.06  people per km2  256  index -1.05  good days  11%  rain   572
+            never fly belt   n= 12  herder  0.13  other   2.20  people per km2  163  index -1.02  good days  10%  rain   652
+  block B   all LGAs         n= 44  herder  1.38  other  30.78  people per km2  108  index -0.87  good days  12%  rain   946
+            former fly belt  n= 13  herder  1.07  other  20.92  people per km2   91  index -0.85  good days  12%  rain   935
+            never fly belt   n= 31  herder  1.51  other  34.58  people per km2  117  index -0.87  good days  13%  rain   950
+  block C   all LGAs         n= 51  herder  0.27  other   6.34  people per km2  282  index -0.33  good days  19%  rain   834
+            former fly belt  n=  6  herder  0.36  other   4.10  people per km2  127  index -0.20  good days  20%  rain  1060
+            never fly belt   n= 45  herder  0.25  other   6.77  people per km2  369  index -0.35  good days  19%  rain   803
+  block D   all LGAs         n= 20  herder  5.86  other  30.18  people per km2  151  index +0.02  good days  17%  rain  1174
+            former fly belt  n= 13  herder  4.57  other  41.05  people per km2  123  index -0.04  good days  17%  rain  1149
+            never fly belt   n=  7  herder  8.19  other  10.69  people per km2  257  index +0.11  good days  18%  rain  1221
+  block E   all LGAs         n= 15  herder  1.03  other   8.24  people per km2  111  index -0.58  good days  14%  rain  1053
+            former fly belt  n=  3  herder  0.41  other  10.39  people per km2  108  index -0.73  good days  12%  rain  1037
+            never fly belt   n= 12  herder  1.32  other   7.24  people per km2  112  index -0.54  good days  15%  rain  1057
+  north of 7.3N, in no block  n=326  herder  2.50  other  15.44  people per km2  146  index -0.50  good days  12%  rain  1022
+
+3. BY BOURN'S BELT CLASS (LGAs north of 7.3N with 30% or more of their land in a belt)
+  belt cleared by the programme                  n= 34  herder  1.05  other  10.78  people per km2  155  index -0.72  good days  13%  rain   893
+  belt outside the zone, gone or shrunk by 1980  n= 38  herder  6.26  other  10.60  people per km2   78  index -0.84  good days   8%  rain  1141
+  belt still there in 1980                       n= 23  herder  4.30  other  30.68  people per km2   75  index -0.29  good days  13%  rain  1200
+  never in a belt                                n=388  herder  1.79  other  15.36  people per km2  178  index -0.49  good days  14%  rain   958
+  never in a belt, split by the 1978 zone:
+    inside the zone                               n= 97  herder  1.14  other  17.95  people per km2  169  index -0.65  good days  15%  rain   882
+    outside the zone                              n=291  herder  2.02  other  14.45  people per km2  182  index -0.44  good days  13%  rain   983
+  belts still there in 1980, one at a time (largest overlap):
+    24 Kainji                n=  1  herder  0.00  other   5.86  people per km2   74  index -1.01  good days   3%  rain  1123   Niger 1
+    27 west of Zaria         n=  8  herder  5.12  other  50.79  people per km2  104  index -0.20  good days  16%  rain  1018   Katsina 4, Kaduna 2, Zamfara 2
+    29 Yankari               n=  2  herder  0.46  other   4.59  people per km2   72  index -0.65  good days  14%  rain   996   Bauchi 1, Plateau 1
+    41 Kwara-Kogi            n=  7  herder  1.55  other  15.47  people per km2   96  index -0.09  good days  12%  rain  1320   Kogi 6, Kwara 1
+    43-44 Taraba             n=  2  herder  6.10  other  15.41  people per km2   41  index -0.89  good days  12%  rain  1451   Taraba 2
+    46 Benue north bank      n=  1  herder  4.55  other  11.16  people per km2   42  index -0.61  good days   6%  rain  1248   Nasarawa 1
+    47 Gashaka               n=  1  herder  3.00  other   7.51  people per km2   15  index +0.09  good days  17%  rain  1624   Adamawa 1
+    between Kaduna and Jos   n=  1  herder 32.84  other  74.07  people per km2   64  index +0.08  good days  20%  rain  1337   Kaduna 1
+
+4. IS THE INDEX HIGHER WHERE THE FLY WAS? LGAs between 9N and 13N (the latitudes of the blocks), means
+  in a Bourn belt of any class   n= 66  index -0.74  good days 11%  temperature 26.7 C  humidity 50%  rain 956 mm  people per km2 103
+  in no belt                     n=235  index -0.84  good days 13%  temperature 26.4 C  humidity 46%  rain 830 mm  people per km2 169
+  belt (0/1) on index, good days and log density, state fixed effects: tsi +0.214 (0.117), rr_optimum_days -2.771 (1.187), ldens -0.036 (0.017)   n=300
+
+5. THE EDGE AGAIN: LGAs within 100 km of the edge, Poisson, population offset, clustered by state (log points)
+  edge of the area reclaimed by 1975, Davies' sketch (as in script 03): 70 LGAs inside, 53 outside
+    outside n= 53  herder  6.27  other  25.50  people per km2  125  index -0.48  good days  14%  rain  1017
+    inside  n= 70  herder  1.02  other  10.31  people per km2  190  index -0.49  good days  16%  rain   952
+      herder no controls                                  inside -1.81 (0.49)   n=123
+      herder rainfall, Muslim share, state fixed effects  inside -0.76 (0.34)   n=121
+      herder + suitability index                          inside -0.56 (0.40)   n=121
+      herder + index and good days                        inside -0.53 (0.41)   n=121
+      herder + index, good days, log density              inside -0.51 (0.47)   n=121
+      other  no controls                                  inside -0.91 (0.45)   n=123
+      other  rainfall, Muslim share, state fixed effects  inside -0.47 (0.44)   n=121
+      other  + suitability index                          inside -0.40 (0.44)   n=121
+      other  + index and good days                        inside -0.27 (0.41)   n=121
+      other  + index, good days, log density              inside -0.34 (0.45)   n=121
+  edge of blocks A, B and C against D and E, Na'isa's map (the best-placed of the three): 67 LGAs inside, 51 outside
+    outside n= 51  herder  5.74  other  22.76  people per km2  148  index -0.24  good days  16%  rain  1110
+    inside  n= 67  herder  0.81  other   7.77  people per km2  188  index -0.56  good days  16%  rain   909
+      herder no controls                                  inside -1.95 (0.58)   n=118
+      herder rainfall, Muslim share, state fixed effects  inside -0.31 (0.31)   n=117
+      herder + suitability index                          inside +0.04 (0.37)   n=117
+      herder + index and good days                        inside +0.05 (0.32)   n=117
+      herder + index, good days, log density              inside +0.10 (0.39)   n=117
+      other  no controls                                  inside -1.07 (0.42)   n=118
+      other  rainfall, Muslim share, state fixed effects  inside -0.39 (0.29)   n=117
+      other  + suitability index                          inside -0.29 (0.29)   n=117
+      other  + index and good days                        inside -0.14 (0.26)   n=117
+      other  + index, good days, log density              inside -0.21 (0.23)   n=117
+  southern and western edge of the 1978 zone, Bourn's sketch: 68 LGAs inside, 75 outside
+    outside n= 75  herder  4.46  other  22.04  people per km2  139  index -0.49  good days  14%  rain  1044
+    inside  n= 68  herder  1.93  other  13.69  people per km2  185  index -0.47  good days  16%  rain   980
+      herder no controls                                  inside -0.84 (0.25)   n=143
+      herder rainfall, Muslim share, state fixed effects  inside +0.28 (0.38)   n=140
+      herder + suitability index                          inside +0.55 (0.29)   n=140
+      herder + index and good days                        inside +0.53 (0.27)   n=140
+      herder + index, good days, log density              inside +0.47 (0.22)   n=140
+      other  no controls                                  inside -0.48 (0.25)   n=143
+      other  rainfall, Muslim share, state fixed effects  inside -0.02 (0.18)   n=140
+      other  + suitability index                          inside +0.05 (0.16)   n=140
+      other  + index and good days                        inside +0.07 (0.18)   n=140
+      other  + index, good days, log density              inside +0.10 (0.15)   n=140
+
+6. ALSAN'S LOGIC INSIDE NIGERIA: LGAs north of 7.3N. Where the fly was never removed, better fly climate should mean fewer
+   people (and perhaps more herder trouble); where it was removed that link should be weaker. 'cleared' = inside the 1975 area.
+    log people per km2   state fixed effects        index +0.65 (0.28)   index x cleared -0.74 (0.33)   cleared -0.25 (0.39)   n=479
+    herder events        state fixed effects        index +0.24 (0.48)   index x cleared -1.68 (0.53)   cleared -0.58 (0.40)   n=479
+    other  events        state fixed effects        index +0.39 (0.19)   index x cleared -0.32 (0.19)   cleared -0.34 (0.29)   n=479
+    log people per km2   + rainfall, Muslim share   index +1.18 (0.21)   index x cleared -0.72 (0.19)   cleared -0.18 (0.23)   n=479
+    herder events        + rainfall, Muslim share   index -0.13 (0.54)   index x cleared -1.34 (0.52)   cleared -0.29 (0.40)   n=479
+    other  events        + rainfall, Muslim share   index +0.51 (0.18)   index x cleared -0.36 (0.21)   cleared -0.40 (0.31)   n=479
+  The same with the fly belts themselves instead of climate (Bourn's classes; reference = never in a belt), state fixed effects, rainfall, Muslim share
+    log people per km2   cleared +0.14 (0.19)   vanished -0.39 (0.18)   extant -0.62 (0.26)   n=479
+    herder events        cleared +0.15 (0.15)   vanished +0.34 (0.29)   extant +0.80 (0.35)   n=479
+    other  events        cleared -0.13 (0.40)   vanished -0.25 (0.29)   extant +0.64 (0.34)   n=479
+  Belts still there in 1980 against belts the programme cleared (the gap between the two, same controls), and without the belt west of Zaria
+    all belts                        log people per km2 -0.76 (0.35)   herder +0.65 (0.34)   other +0.77 (0.20)
+    without the belt west of Zaria   log people per km2 -0.97 (0.25)   herder +0.68 (0.64)   other +0.14 (0.33)
+
+READING (written by hand after the run)
+  Maps
+  - The Na'isa block map is the first well-placed map in this folder: towns land 6 km off on average, and
+    the traced blocks come within 0-11% of the areas printed on the map. Blocks A, B and C are the area
+    reclaimed by 1975 (96-98% inside it); D and E were mostly never done (14-16% inside; 22-40% inside the
+    1978 zone). The three blocks' published area (180,600 km2) matches the 186,451 km2 FAO reports as
+    made safe by 1975. Script 03 drew block A about twice too large; its block rows are superseded by
+    section 2 here.
+  - The 1978 zone traced from Bourn's sketch is 201,700 km2, which matches the roughly 200,000 km2 in
+    the sources, but the sketch is only good to about 30 km. It and Davies' 1975 sketch share 88% of
+    their area.
+  The edge result does not survive a better map
+  - Script 03 found herder-related violence lower just inside the 1975 edge after controls (-0.76, se
+    0.34). With the edge taken from Na'isa's block boundaries, which are far better placed, the same
+    regression gives -0.31 (se 0.31), and zero (+0.04, se 0.37) once the suitability index is added.
+    With the 1978 zone it is +0.28 (se 0.38). Raw rates still differ a lot (5.7 against 0.8 per
+    100,000) but that is the difference between states. The edge result should be treated as not
+    established.
+  The climate index does not find the fly inside Nigeria
+  - Alsan's index rises steadily from the dry north to the wet south. Within the latitudes of the
+    blocks it is almost the same in former belts and elsewhere (-0.74 against -0.84), and belts are
+    better predicted by having few people than by climate. So it cannot stand in for where the fly
+    was, and there is no Alsan-style test here: outside the cleared area, places with a better fly
+    climate have MORE people, not fewer (it is picking up rainfall). Caveats: the mortality formula is
+    from memory, and the climate is 1990-2019 at 0.25 degrees.
+  What does show up: belts still infested in 1980 are thinly peopled and violent today
+  - Against LGAs never in a belt, with state fixed effects, rainfall and Muslim share: belts the
+    programme cleared look the same today (density +0.14, herder events +0.15, neither different from
+    zero). Belts still infested in 1980 have about half the people per km2 (-0.62, se 0.26) and about
+    twice the herder-related events (+0.80, se 0.35). Belts that faded without spraying sit in between.
+  - Extant against cleared directly: density -0.76 (se 0.35), and -0.97 (se 0.25) without the belt
+    west of Zaria; herder events +0.65 (se 0.34), the same size but not significant without that belt
+    (+0.68, se 0.64). Only 23 LGAs are in extant belts, 8 of them west of Zaria.
+  - This is not evidence that spraying caused anything. The fly survived where people were few (Nash:
+    not above about 40 per square mile), and the surviving belts are largely forest and game reserves,
+    which is also where armed groups camp. Bourn's own conclusion was that farming, not spraying,
+    removed most of the fly: he found similar change in land use, people and cattle inside the zone
+    (Azare) and outside it (Lafia).
+  Dates
+  - No source gives a completion date for each block. What exists: 68,740 km2 safe by 1970 (north-east
+    only), 186,451 km2 by 1975, about 200,000-205,000 km2 by 1978, working from north to south.

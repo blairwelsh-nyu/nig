@@ -18,12 +18,25 @@ the cleared area become today's line of herder-farmer conflict?
   (after Davies 1977) and compares belts cleared by 1975 with belts never cleared. Writes
   `output/national_belts.txt`, `data/derived/morsitans_belts_fig1_1a.geojson`,
   `data/derived/lga_national_belts.csv`.
+- `scripts/05_climate_tsi.py` builds the tsetse suitability index of Alsan (2015) for every LGA from ERA5
+  climate (see `data/raw/era5_climatology/SOURCE.txt`; the 2.6 GB of climate files are not in the repo).
+  The mortality and saturation-deficit formulas are written from memory and must be checked against her
+  online appendix. Writes `data/derived/lga_climate_tsi.csv`.
+- `scripts/06_better_maps_and_suitability.py` traces three better maps (`data/raw/campaign_maps/`): the
+  eradication blocks of Na'isa (1979), Bourn's (1983) three classes of fly belt (cleared by the programme,
+  faded without spraying, still infested in 1980) and his 1978 eradication zone. It checks traced areas
+  against published ones and re-runs the comparisons with the suitability index. Needs the unzipped DHS
+  files as an argument. Writes `output/better_maps_and_suitability.txt`,
+  `data/derived/naisa1979_blocks_belts.geojson`, `bourn1983_belt_classes.geojson`,
+  `bourn1983_zone1978.geojson`, `lga_better_maps.csv`.
 - `output/first_look.txt` is the earlier note written before the map was in hand.
 
-Status: second look. The reclaimed area is blocks A, B and C; the edge is where the programme
-stopped short of blocks D and E. Herder-related violence is lower just inside that line, and this
-survives Muslim share, rainfall and state fixed effects (-0.76 log points, se 0.34). Religion and
-rainfall do not jump at the line. It is not specific to fly belts: across the country, uncleared
-belts are no more violent than other land outside the reclaimed area. Still missing: the dates
-each block was sprayed (Bourn 1983, Davies 1964 and 1971, Jordan 1986), which this environment
-could not reach. Cluster-level survey values are never written to the repo.
+Status: third look, and the idea is weaker than it was. With the better-placed block map the gap in
+herder-related violence at the edge of the cleared area is no longer distinguishable from zero after
+controls (-0.31, se 0.31; the -0.76 in script 03 came from a rougher map). The climate index does not
+pick out where the fly was inside Nigeria. What does hold is a description: belts still infested in 1980
+have about half the population density and about twice the herder-related violence of other LGAs today,
+while belts the programme cleared look like everywhere else. That cannot be read as an effect of
+spraying, because the fly survived where people were few. No source gives a spraying date for each
+block; only period totals (see `data/raw/campaign_maps/SOURCE.txt`). Cluster-level survey values are
+never written to the repo.
