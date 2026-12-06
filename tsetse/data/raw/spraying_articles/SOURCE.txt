@@ -1,0 +1,15 @@
+Articles used by scripts/09_dated_spraying.py. Supplied by Blair on 6 Dec 2026 (JSTOR and Cambridge downloads). They are
+NOT stored in the repo, and neither are images of their maps: the publishers' terms do not allow redistribution.
+
+Davies, H. (1964). The eradication of tsetse in the Chad river system of Northern Nigeria. Journal of Applied Ecology 1(2):
+  387-403. https://www.jstor.org/stable/2401320   Fig. 2: areas sprayed 1955-64; Table 1: progress by season.
+Davies, H. (1971). Further eradication of tsetse in the Chad and Gongola river systems in North-Eastern Nigeria. Journal of
+  Applied Ecology 8(2): 563-578. https://www.jstor.org/stable/2402892   Fig. 1 (page 564): areas A-N with their seasons.
+  To reproduce the pixel coordinates: pdftoppm -f 3 -l 3 -r 200 -png, turn 90 degrees clockwise (1889 x 1267), scale by 0.8.
+Spielberger, U., Na'isa, B. K. and Abdurrahim, U. (1977). Tsetse (Diptera: Glossinidae) eradication by aerial (helicopter)
+  spraying of persistent insecticides in Nigeria. Bulletin of Entomological Research 67: 589-598.   Fig. 1 (page 590).
+  To reproduce: pdftoppm -f 2 -l 2 -r 170 -png (1066 x 1648), crop from (106, 543) to (1012, 1285).
+Also supplied, not used: Shaw, Torr, Waiswa and Robinson, "Comparable costings of alternatives for dealing with tsetse:
+  estimates for Uganda" (PPLPI Working Paper 40), which is about Uganda; and FAO PAAT, chapter 4 of "Economic guidelines for
+  strategic planning of tsetse and trypanosomiasis control in West Africa" (https://www.fao.org/4/y4972e/y4972e07.htm), which
+  cites Putt et al. (1980) for the costs of 65 spraying operations in Nigeria but does not reproduce them.

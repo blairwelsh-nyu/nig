@@ -1,0 +1,94 @@
+TSETSE: DATED SPRAYING AREAS AND WHAT THE DATES ALLOW (descriptive)
+Davies (1971) map placed with 28 towns: mean error 3 km, largest 10 km (Birnin Kudu)
+Spielberger et al. (1977) map placed with 6 towns: mean error 2 km, largest 2 km (Zaria)
+
+1. TRACED AREAS
+    Komadugu Gana 1955-61                      2,026 km2
+    Kiyawa-Jama'are-Katagum 1961-64            2,596 km2
+    A Katagum (Gorgoram) 1964-65                 941 km2
+    B Komadugu Yobe (Geidam) 1965-66             289 km2
+    C Komadugu Gana (Misau) 1965-66            1,570 km2
+    D Ngeji (Fika) 1963-64                     1,555 km2
+    E Michika 1963-64                          2,055 km2
+    F Yedseram (Mutube) 1964-65                1,912 km2
+    G Mubi-Uba 1966-67                         1,168 km2
+    H Hawal 1966-67                            3,129 km2
+    I Biu-Askira 1967-68                       2,784 km2
+    J Hong-Gombi 1968-69                       1,603 km2
+    K Gungeru (Damaturu) 1967-68               2,806 km2
+    L Mutwe 1968-69                            1,034 km2
+    M Gongola (S. Gari) 1969-70                1,674 km2
+    N Gongola (Nafada) 1969-70                 2,735 km2
+    helicopter 1971 (Anchau)                     342 km2
+    helicopter 1971-72                           995 km2
+    helicopter 1972-73                         1,741 km2
+    helicopter 1973-74 (west)                  1,533 km2
+    helicopter 1973-74 (north of Bauchi)         597 km2
+    helicopter 1974-75 (north of Bauchi)         918 km2
+    helicopter 1974-75 (west of Bauchi)        2,875 km2
+    helicopter 1975-76 (south of Kaduna)       3,999 km2
+  Areas A-N traced: 25,255 km2. Davies gives 24,430 km2 of infested country reclaimed in A-N and 48,540 km2 made safe.
+  1955-64 river systems traced: 4,622 km2 (Davies 1964: 3,140 km2 infested, 20,200 km2 made safe)
+  Helicopter blocks traced: 13,001 km2 (Bourn's table: 11,906 km2 by helicopter 1970-78; the paper reports about 10,000 km2 to 1976)
+  Country still infested in 1976 inside the map window: 41,389 km2 of 109,523 km2
+
+2. LGAs BY WHEN THEY WERE SPRAYED (20% or more of the LGA in a dated area, or its centre within 30 km of one), and today
+   people per km2; cropland and tree share 2021; per 100,000 people: Nigeria Watch cattle-grazing events 2006-26, ACLED kidnappings, raids, communal 2010-24
+  ground 1956-64       n= 21  people/km2  154  cropland  68%  trees   0%  clashes (NW)  0.29  kidnap  0.39  raids  0.08  communal   0.16  rain   725
+  ground 1965-67       n= 15  people/km2  128  cropland  44%  trees   1%  clashes (NW)  0.27  kidnap  0.75  raids  0.12  communal   0.15  rain   772
+  ground 1968-70       n= 11  people/km2   85  cropland  61%  trees   1%  clashes (NW)  0.21  kidnap  0.84  raids  0.42  communal   0.25  rain   888
+  helicopter 1971-76   n= 21  people/km2  142  cropland  46%  trees   6%  clashes (NW)  1.21  kidnap  3.45  raids  2.92  communal  12.14  rain  1166
+  blocks A-C, undated  n= 71  people/km2  230  cropland  59%  trees   2%  clashes (NW)  0.30  kidnap  1.36  raids  0.45  communal   3.67  rain   804
+  blocks D-E, undated  n= 27  people/km2  130  cropland  54%  trees   3%  clashes (NW)  0.49  kidnap  2.59  raids  2.09  communal  13.37  rain  1082
+  ground-sprayed LGAs only (n=47): ldens on year sprayed, controlling for rainfall: -0.089 per year (0.040)
+  ground-sprayed LGAs only (n=47): crop on year sprayed, controlling for rainfall: -0.016 per year (0.012)
+  ground-sprayed LGAs only (n=47): tree on year sprayed, controlling for rainfall: -0.001 per year (0.001)
+
+3. THE ZARIA-BAUCHI WINDOW (Spielberger's map): LGAs with half or more of their land in the window
+  ground-sprayed or fly-free by 1976   n= 68  people/km2  421  cropland  75%  trees   1%  clashes (NW)  0.16  kidnap  1.47  raids  0.43  communal   5.48  rain   822
+      Kano 36, Katsina 9, Kaduna 8, Jigawa 7, Bauchi 4, Plateau 2, Zamfara 2
+  helicopter-sprayed 1971-76           n= 10  people/km2  108  cropland  45%  trees   5%  clashes (NW)  0.46  kidnap  3.44  raids  2.36  communal  11.03  rain  1188
+      Kaduna 4, Kano 3, Bauchi 2, Niger 1
+  still infested in 1976               n= 12  people/km2  124  cropland  46%  trees  10%  clashes (NW)  2.81  kidnap  4.25  raids  6.12  communal  20.50  rain  1203
+      Kaduna 6, Bauchi 2, Plateau 2, Katsina 1, Niger 1
+  Still infested in 1976 against helicopter-sprayed, state fixed effects and rainfall (log points for counts; shares for land cover)
+    ldens     still infested +0.10 (0.22)   n=21
+    crop      still infested -0.06 (0.10)   n=21
+    tree      still infested +0.02 (0.03)   n=21
+    nw_r      still infested +0.46 (1.46)   n=18
+    kidnap    still infested -0.22 (0.57)   n=21
+    raid      still infested +0.09 (0.93)   n=21
+    communal  still infested +0.07 (0.60)   n=21
+    bandit    still infested +1.69 (1.57)   n=12
+
+4. CHILD SURVIVAL AROUND THE SPRAYING DATE (DHS 1990 and 2003; clusters within 20 km of a dated area)
+  Clusters near a dated area: 41; births there: 3,757; born before the area was sprayed: 48; comparison clusters (north of 9.5N, no dated area nearby): 179
+  years from spraying   deaths before 1 per 1,000 (births)   deaths before 5 per 1,000 (births)
+    6+ before               154 (  13)                          231 (  13)
+    1-5 before               86 (  35)                          171 (  35)
+    0-4 after               120 (  83)                          157 (  83)
+    5-9 after                96 ( 240)                          183 ( 240)
+    10-14 after             103 ( 417)                          196 ( 414)
+    15-19 after              82 ( 558)                          243 ( 506)
+    20+ after               117 (2277)                          283 (1480)
+  deaths before age 1 per 1,000, born after spraying against born before, cluster and birth-year fixed effects: +36 (35)   n=20529
+  deaths before age 5 per 1,000, born after spraying against born before, cluster and birth-year fixed effects: +40 (64)   n=15594
+
+READING (written by hand after the run)
+  - Dated maps now exist for the north-east 1955-70 (Davies 1964, 1971: sixteen areas, each with its dry
+    season) and for the helicopter blocks 1971-76 around Zaria, Bauchi and south of Kaduna (Spielberger
+    et al. 1977), which also shows the country still infested in 1976. Both maps place well (towns 2-3
+    km off on average) and the traced north-east areas come to 25,255 km2 against 24,430 km2 published.
+    Still undated: ground spraying in blocks B and C in 1970-76, and 1976-78.
+  - Places sprayed earlier are denser today: among 47 ground-sprayed LGAs, 9% fewer people per km2 for
+    each year later (se 4%), holding rainfall fixed. But the programme worked from north to south, so
+    the year is also latitude, and the dry north was densely settled before the fly was touched.
+  - The cleanest comparison the maps allow is inside Spielberger's window: 10 LGAs in helicopter blocks
+    against 12 still infested in 1976, mostly in the same states. Raw rates differ (clashes 0.46 against
+    2.81 per 100,000, raids 2.4 against 6.1) but with state fixed effects and rainfall nothing does:
+    density +0.10 (se 0.22), kidnapping -0.22 (0.57), raids +0.09 (0.93), communal +0.07 (0.60),
+    cropland and trees the same. With 21 LGAs this cannot rule out sizeable effects either way.
+  - Child survival cannot be studied with these surveys: only 48 births in the two DHS rounds took
+    place near a dated area before it was sprayed.
+  - What the dates still need is an outcome measured before and after spraying. None of the outcomes
+    used here (density, land cover, violence) exists before the 1970s in this folder.

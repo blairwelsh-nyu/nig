@@ -39,6 +39,11 @@ the cleared area become today's line of herder-farmer conflict?
   "cattle grazing" (fatal events, 2006-2026) and repeats the comparisons. The event records are not in the
   repo (the site's legal notice forbids republishing without consent); `scripts/nigeria_watch/` holds the two
   small scripts that fetched them from the public pages. Writes `output/nigeria_watch_clashes.txt` only.
+- `scripts/09_dated_spraying.py` traces dated spraying areas: the north-east 1955-70 (Davies 1964, 1971) and the
+  helicopter blocks 1971-76 with the country still infested in 1976 (Spielberger et al. 1977). The articles are
+  not in the repo (`data/raw/spraying_articles/SOURCE.txt` has the citations). Writes
+  `data/derived/spraying_dated.geojson`, `spielberger1977_window.geojson`, `lga_spray_dates.csv` and
+  `output/dated_spraying.txt`.
 - `output/first_look.txt` is the earlier note written before the map was in hand.
 
 Status: third look, and the idea is weaker than it was. With the better-placed block map the gap in
@@ -47,8 +52,10 @@ controls (-0.31, se 0.31; the -0.76 in script 03 came from a rougher map). The c
 pick out where the fly was inside Nigeria. What does hold is a description: belts still infested in 1980
 have about half the population density and about twice the herder-related violence of other LGAs today,
 while belts the programme cleared look like everywhere else. That cannot be read as an effect of
-spraying, because the fly survived where people were few. No source gives a spraying date for each
-block; only period totals (see `data/raw/campaign_maps/SOURCE.txt`). The earlier violence measure was mostly raids
+spraying, because the fly survived where people were few. Dated spraying maps now cover the north-east 1955-70 and the
+helicopter blocks 1971-76 (script 09); ground spraying in blocks B and C in 1970-76 is still undated.
+Helicopter-sprayed and still-infested LGAs around Zaria and Bauchi do not differ today once states are
+compared like with like, and no outcome here is measured before spraying. The earlier violence measure was mostly raids
 attributed to Fulani militia, not farmer-herder clashes; split by type, the belts still infested in
 1980 stand out for banditry, raids and kidnapping (script 07). Cattle, land cover and child survival
 show nothing usable in cross-section. With Nigeria Watch's cleaner
