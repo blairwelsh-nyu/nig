@@ -1,0 +1,61 @@
+TSETSE: HERDER-RELATED VIOLENCE EITHER SIDE OF THE EDGE OF THE AREA RECLAIMED BY 1975 (descriptive)
+LGAs 775; inside the reclaimed area 142. Herder-related events 2010-2024: 3,027 (267 inside, 9%). Population inside: 18%; land: 22%.
+
+By distance to the southern and western edge (km): LGAs, mean latitude, events per 100,000 people, herder share of all violent events
+  outside >200      483    7.2N   herder  1.31   other  10.81   share 11%
+  outside 150-200    48   10.8N   herder  1.51   other  11.76   share 11%
+  outside 100-150    49   11.2N   herder  1.26   other  11.11   share 10%
+  outside 50-100     31   10.9N   herder  6.14   other  22.19   share 22%
+  outside 0-50       22   10.7N   herder  6.43   other  29.78   share 18%
+  inside 0-50        34   10.5N   herder  1.01   other  11.29   share 8%
+  inside 50-100      36   11.1N   herder  1.03   other   9.19   share 10%
+  inside 100-150     29   11.2N   herder  0.50   other   8.96   share 5%
+  inside 150-200     19   11.6N   herder  0.35   other  18.20   share 2%
+  inside >200        24   11.8N   herder  0.73   other  56.55   share 1%
+
+Poisson, coefficient on 'inside' (log points), population offset, clustered by state
+  within 100 km (n=123, inside 70)  herder no controls                          -1.81 (0.49)
+  within 100 km (n=123, inside 70)  herder distance each side                   -2.26 (0.63)
+  within 100 km (n=123, inside 70)  herder quadratic in latitude and longitude  -1.18 (0.37)
+  within 100 km (n=123, inside 70)  other  no controls                          -0.91 (0.45)
+  within 100 km (n=123, inside 70)  other  distance each side                   -0.98 (0.35)
+  within 100 km (n=123, inside 70)  other  quadratic in latitude and longitude  -0.17 (0.44)
+  within 200 km (n=268, inside 118)  herder no controls                          -1.41 (0.46)
+  within 200 km (n=268, inside 118)  herder distance each side                   -2.18 (0.59)
+  within 200 km (n=268, inside 118)  herder quadratic in latitude and longitude  -1.15 (0.29)
+  within 200 km (n=268, inside 118)  other  no controls                          -0.40 (0.41)
+  within 200 km (n=268, inside 118)  other  distance each side                   -1.51 (0.71)
+  within 200 km (n=268, inside 118)  other  quadratic in latitude and longitude  -0.49 (0.51)
+
+Within 100 km of the edge, events per 100,000 people, by part of the edge and with states left out
+  southern edge (Zaria - Bauchi - Benue - Yola)  outside (n=28): herder  9.49, other  23.03   inside (n=53): herder  0.80, other   4.47
+  western edge (Katsina - Zaria)                 outside (n=25): herder  2.96, other  28.04   inside (n=17): herder  1.79, other  30.18
+  all, without Plateau                           outside (n=41): herder  4.30, other  26.77   inside (n=70): herder  1.02, other  10.31
+  all, without Plateau, Zamfara, Katsina         outside (n=21): herder  5.10, other  27.57   inside (n=54): herder  0.83, other   5.28
+  Kaduna only (LGAs on both sides)               outside (n=10): herder  6.73, other  37.55   inside (n= 9): herder  0.61, other   8.44
+  Bauchi only                                    outside (n= 5): herder  0.59, other   9.03   inside (n= 8): herder  0.17, other   2.99
+  Taraba and Adamawa only                        outside (n= 5): herder  7.18, other  21.83   inside (n=12): herder  3.54, other   8.95
+
+States of LGAs within 100 km of the edge: inside {'Katsina': 15, 'Gombe': 11, 'Kaduna': 9, 'Kano': 9, 'Adamawa': 8, 'Bauchi': 8, 'Taraba': 4, 'Borno': 2, 'Yobe': 2, 'Jigawa': 1, 'Zamfara': 1}
+                                           outside {'Plateau': 12, 'Kaduna': 10, 'Katsina': 10, 'Zamfara': 10, 'Bauchi': 5, 'Taraba': 4, 'Adamawa': 1, 'Sokoto': 1}
+
+READING (written by hand after the run)
+  - The traced area is 202,937 km2, 22.3% of Nigeria. The thesis gives 22.8% recovered, so the tracing
+    is about right. Town positions fit to 11 km on average (worst 39 km, Geidam).
+  - The sign is the opposite of what I first proposed. Herder-related violence is low inside the
+    reclaimed area and high just outside its southern edge: 9.5 events per 100,000 people outside
+    against 0.8 inside, within 100 km. The western edge shows no difference (3.0 against 1.8).
+  - It is not only the famous hot spots. The gap survives leaving out Plateau, Zamfara and Katsina
+    (5.1 against 0.8) and appears inside Kaduna State alone (6.7 against 0.6, 10 and 9 LGAs).
+  - Other violence is also higher outside the southern edge (23 against 4.5), so part of this is a
+    general difference between the two sides. Herder-related violence rises more (12 times against 5).
+  - The main problem: the southern edge runs close to the line between the Muslim emirate north and
+    the Middle Belt (southern Kaduna, Plateau, southern Bauchi, Taraba, Adamawa south of the Benue).
+    That line has its own history of conflict. The two may share a cause, since tsetse limited where
+    cavalry and cattle could go long before 1955, but this check cannot tell the campaign's edge
+    from the older religious and ethnic frontier.
+  - A frontier reading is still possible: cattle settled in the cleared zone and the pressure fell on
+    the country just beyond it. To test that against the older frontier would need the dates each
+    eradication block was finished (Figure 1.3 shows blocks A to E), a map of the fly belts before
+    1955, and a measure of the religious or emirate boundary.
+  - LGA-level, 2010-2024, descriptive. Not a result.
