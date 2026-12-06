@@ -7,3 +7,5 @@ data/derived/osm_core_roads.parquet
 __pycache__/
 data/raw/colombia/municipios/
 data/raw/gadm/
+data/raw/tropomi_no2/
+data/raw/worldpop/

@@ -1,0 +1,82 @@
+CAN SATELLITES SEE THE MONDAY SIT-AT-HOME?  TROPOMI NO2, validation window 1 Jan 2019 - 22 May 2022
+VERDICT: DOES NOT PASS. NO2 sees the ordinary Sunday dip (-6%, t = -3.1) but not the Monday sit-at-home.
+Across city footprints the Monday effect is -4% (t = -1.2), the same size as a false start two years early; pooled over the whole zone it is +2% (t = 0.6); the correlation with the Meta gap across city-weeks is +0.06.
+Night lights and Google mobility could not be reached here; Sentinel-2 has about 5 Monday passes a year under 50% cloud. The paper depends on Meta access.
+
+0. DATA
+   1238 days, 1 Jan 2019 - 22 May 2022; 15 cities (8 treated, 7 control); one orbit a day, about 13:30 local
+   City-days: 18570; usable (half the footprint passes the quality filter): 8089 (44%)
+   Mean NO2 over cities 37.7, over background rings 29.9 micromol per sq m: the city adds about 8 on a background of 30
+   Day-to-day noise: standard deviation of log NO2 within a city and month = 0.29
+   Processor: 98.5% of city-days are the reprocessed version 2.4.0; the rest (18 days with no orbit or another version) are dropped
+
+1. POSITIVE CONTROL: the ordinary Sunday dip, 1 Jan 2019 - 28 May 2021 (before any sit-at-home)
+   Day relative to Tuesday-Friday, city-by-month fixed effects, standard errors clustered by date
+   all 15 cities                       log NO2          Sunday -0.067 (0.021)  Saturday +0.023 (0.028)  Monday +0.017 (0.024)  n=5763
+   all 15 cities                       city minus ring  Sunday -1.409 (0.432)  Saturday +0.119 (0.533)  Monday +0.774 (0.565)  n=5702
+   all, before COVID (to 15 Mar 2020)  log NO2          Sunday -0.062 (0.030)  Saturday +0.012 (0.043)  Monday +0.001 (0.038)  n=3114
+   all, before COVID (to 15 Mar 2020)  city minus ring  Sunday -1.501 (0.587)  Saturday -0.135 (0.743)  Monday +0.723 (0.797)  n=3078
+   treated cities                      log NO2          Sunday -0.062 (0.023)  Saturday +0.038 (0.029)  Monday +0.021 (0.027)  n=3130
+   treated cities                      city minus ring  Sunday -0.922 (0.434)  Saturday +0.212 (0.467)  Monday +0.799 (0.595)  n=3098
+   control cities                      log NO2          Sunday -0.073 (0.025)  Saturday +0.006 (0.031)  Monday +0.012 (0.028)  n=2633
+   control cities                      city minus ring  Sunday -2.012 (0.577)  Saturday +0.008 (0.778)  Monday +0.748 (0.740)  n=2604
+   Sunday, log NO2, by city: Aba -0.08; Abakaliki -0.04; Asaba -0.08; Awka -0.01; Benin City -0.01; Calabar -0.11; Enugu -0.08; Makurdi -0.06; Nnewi -0.02; Onitsha -0.06; Owerri -0.08; Port Harcourt -0.03; Umuahia -0.14; Uyo -0.11; Warri -0.10
+   Cities with a negative Sunday coefficient: 15 of 15; with |t| above 2: 7
+
+2. MAIN TEST: treated x after 9 Aug 2021 x Monday, weekdays only
+   Pre-period 1 Jan 2019 - 28 May 2021, post 9 Aug 2021 - 22 May 2022. Monday is measured against Tuesday-Friday
+   in the same cities and period (treated x after is in the model). City-by-weekday and date fixed effects.
+   outcome          fixed effects                  Monday (s.e. by city)      t  s.e. by date      n
+   log NO2          city-weekday, date                    -0.041 (0.035)  -1.18         0.053   5461
+   log NO2            + city-week                         -0.070 (0.037)  -1.89         0.050   4825
+   city minus ring  city-weekday, date                    -2.594 (1.388)  -1.87         1.937   5409
+   city minus ring    + city-week                         -2.950 (1.300)  -2.27         1.807   4777
+   log NO2 without Asaba (6 km from Onitsha, so the two cannot be told apart from orbit): -0.052 (0.038)
+   Usable treated city-Mondays after 9 Aug 2021: 161 of 328 (49%), on 36 of 41 Mondays
+   Reading: a Monday effect of -0.041 is a -4.0% change in the NO2 column. The ordinary Sunday dip is -6.5%.
+
+3. PLACEBOS (log NO2)
+   a. Other weekdays, same model, each against the remaining Tuesday-Friday days:
+      Tue +0.019 (0.029)  Wed +0.006 (0.041)  Thu -0.039 (0.038)  Fri +0.015 (0.041)
+   b. Monday x after 9 Aug 2021 within each group (city-weekday and city-week fixed effects):
+      treated cities   -0.080 (0.056)  t=-1.43  (s.e. by date)
+      control cities   -0.027 (0.066)  t=-0.42  (s.e. by date)
+   c. False start two years early (9 Aug 2019 - 22 May 2020 against the rest of the pre-period): -0.042 (0.031)  t=-1.34
+
+4. AGREEMENT WITH THE META BENCHMARK, city-weeks from March 2020 with a usable Monday and 2+ other weekdays
+   Satellite gap = Monday minus mean of Tuesday-Friday, log NO2. Meta gap = same for movement (pp), LGAs of the city.
+   Cities matched to Meta LGAs: 14 of 15 (Nnewi not covered by Meta)
+   all city-weeks                       n= 465  correlation +0.059  mean Meta gap   -4.7 pp  mean satellite gap -0.004
+   treated cities, after 9 Aug 2021     n=  96  correlation -0.108  mean Meta gap  -24.7 pp  mean satellite gap -0.073
+   everything else                      n= 369  correlation +0.018  mean Meta gap   +0.5 pp  mean satellite gap +0.013
+   Slope: satellite gap per 10 pp of Meta gap = +0.0155 (0.0080); a 33 pp fall in movement goes with a -5.0% change in NO2
+
+5. KNOWN SINGLE DAYS (log NO2, treated cities against control cities on the day, same model, s.e. clustered by date)
+   Twelve weekday shutdowns other than Mondays, pooled: -0.269 (0.113)  t=-2.38; usable treated city-days 39 of 96, on 10 of 12 dates
+   That is -24%, four times the Sunday dip and more than the city's whole share of the column (about 21%), so part of it is noise from a dozen dates. Right sign, not a size to rely on.
+   Monday 31 May 2021: usable in 1 of 8 treated cities (rainy season), so no test
+   Usable treated / all cities by date: 09 Sep 21 1/3; 14 Sep 21 1/3; 21 Oct 21 6/8; 05 Nov 21 4/7; 10 Nov 21 4/5; 18 Jan 22 4/9; 19 Jan 22 8/15; 16 Feb 22 4/7; 08 Apr 22 4/7; 17 May 22 3/5; 18 May 22 0/1
+
+6. MISSING DATA: share of city-Mondays with no usable reading, by calendar month (2019-22)
+   Jan 19%  Feb 39%  Mar 44%  Apr 63%  May 75%  Jun 62%  Jul 88%  Aug 82%  Sep 86%  Oct 71%  Nov 48%  Dec 29%
+   Dry season (Nov-Mar) 36% lost; rainy season (Apr-Oct) 75% lost
+
+7. POWER AND POOLING
+   Standard error on the Monday effect 0.035, so the smallest effect detectable at t = 3 is -10%;
+   with 80% power at the 5% level, -9%. A Monday as quiet as a Sunday would be -6%.
+   Extending to February 2026 (235 Mondays instead of 41) would cut the standard error on the AVERAGE effect to about 0.021.
+   One calendar year on its own (about 52 Mondays) would have a standard error of about 0.032.
+   Pooling over space instead: every populated cell of the five states against every populated cell of the
+   neighbouring states (log ratio by day, month fixed effects, weekdays, robust s.e.; days with 30%+ of cells usable)
+   cells with 300+ people per sq km (1261 inside, 2093 outside): Monday x after +0.018 (0.033)  t=0.56; usable post Mondays 24 of 41
+   cells with 1000+ people per sq km (384 inside, 387 outside): Monday x after +0.021 (0.043)  t=0.49; usable post Mondays 22 of 41
+
+8. OTHER PRODUCTS
+   VIIRS Black Marble night lights (VNP46A2): not tested. NASA's download hosts are not reachable from this environment and
+   need a NASA Earthdata login; Google Earth Engine is reachable but needs a credential.
+   Sentinel-2, Monday passes (tile-level cloud cover from scene metadata, no imagery read), yearly average 2021-25:
+     Aba      21 Monday passes a year; 5 under 50% cloud; 1 under 20% cloud
+     Onitsha  21 Monday passes a year; 5 under 50% cloud; 2 under 20% cloud
+   Too few to follow a weekly behaviour. Truck detection was not attempted.
+   Google Community Mobility Reports: the download host is not reachable from this environment. Not checked.
+   Meta: a draft request is in docs/DRAFT_meta_data_request.md. It has not been sent.

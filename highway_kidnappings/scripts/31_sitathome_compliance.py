@@ -73,8 +73,11 @@ def style(ax):
 G = gpd.read_file("zip://" + os.path.join(RAW, "gadm", "gadm41_NGA_2.json.zip")).to_crs(32632)
 G["st"] = G.GID_2.str.extract(r"NGA\.(\d+)\.")[0].astype(int)
 se_poly = G[G.st.isin(SE)].union_all() if hasattr(G, "union_all") else G[G.st.isin(SE)].unary_union
+# Distance is to the OUTER edge of the five-state zone. The dissolved GADM polygons leave slivers along internal
+# state lines; measuring to se_poly.boundary treated those as boundary and put every inside LGA within 18 km.
+se_outer = max(getattr(se_poly, "geoms", [se_poly]), key=lambda g: g.area).exterior
 cen = G.geometry.representative_point()
-G["dist_km"] = cen.distance(se_poly.boundary) / 1000
+G["dist_km"] = cen.distance(se_outer) / 1000
 G.loc[G.st.isin(SE), "dist_km"] *= -1        # negative = inside the South-East
 G["igbo_out"] = np.where((G.NAME_1 == "Delta") & G.NAME_2.isin(ANIOMA), "Anioma (Delta)",
                          np.where((G.NAME_1 == "Rivers") & G.NAME_2.isin(RIVERS_IGBO), "Igbo-speaking Rivers", ""))
@@ -222,6 +225,11 @@ W = W[W.dow < 5].join(geo[["igbo_out", "dist_km", "NAME_1", "NAME_2"]], on="lga"
 W["mon"] = (W.dow == 0).astype(int)
 W["mon_se"], W["mon_ne"] = W.mon * (W.g == "SE"), W.mon * (W.g == "neighbours")
 W["date"] = W.ds.dt.strftime("%Y-%m-%d")
+p("\nNOTE on measures. Parts A-E (2021-22, Movement Range Maps) use the change in tiles visited against a February 2020")
+p("baseline ('movement') and the share of users who stayed in one map tile all day ('staying put'). Part F (2026,")
+p("Movement Distribution) uses the share of users seen 0 km from home. No measure exists in both periods. 'Staying put'")
+p("and 'at home' are the nearest pair (both are shares of users who barely moved) but are defined differently, so the")
+p("2021-22 and 2026 Monday gaps should not be compared in size.")
 p(f"\nF. 2026 ({W.ds.min().date()} to {W.ds.max().date()}; order cancelled 9 Feb 2026): {W.lga.nunique()} LGAs, "
   f"South-East {W[W.g == 'SE'].lga.nunique()}; weekdays only; LGA and date fixed effects, clustered by LGA")
 for y, lab in (("home", "share of users at home (0 km)"), ("far", "share 10+ km from home")):
