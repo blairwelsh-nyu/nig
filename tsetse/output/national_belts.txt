@@ -1,0 +1,71 @@
+TSETSE: ALL SAVANNA-TSETSE BELTS, CLEARED AND NOT, AGAINST VIOLENCE 2010-2024 (descriptive)
+Figure 1.1a placed with 22 towns: mean error 20 km, largest 68 km (Kontagora)
+Belts traced: 26, 164,793 km2 (18% of Nigeria); counted as cleared by 1975: 12 belts, 49,414 km2
+
+1. LGAs north of 7.3N: events per 100,000 people
+  in a belt that was cleared by 1975       n= 35  herder  0.64  other   9.85
+  in a belt that was not cleared           n= 53  herder  3.11  other  16.83
+  not in a belt, inside the reclaimed area n=105  herder  0.82  other  21.41
+  not in a belt, outside it                n=290  herder  2.71  other  13.62
+
+2. BELT BY BELT (belts with at least one LGA): share of the belt inside the reclaimed area, LGAs, events per 100,000, Muslim share, main states
+  cleared     27A Kano-Bauchi                   94%  n=  5  herder  0.36  other   9.66  Muslim 0.86  Bauchi 4, Kano 1
+  cleared     12 Gongola                       100%  n=  8  herder  0.92  other  15.42  Muslim 0.90  Gombe 4, Yobe 3, Borno 1
+  cleared     Katagum belts near Azare         100%  n=  4  herder  0.00  other   0.66  Muslim 0.98  Bauchi 3, Jigawa 1
+  cleared     north of Yola                    100%  n=  2  herder  1.68  other   7.18  Muslim 0.63  Adamawa 2
+  cleared     10 Komadugu Gana                 100%  n=  3  herder  0.12  other   9.15  Muslim 0.97  Yobe 2, Bauchi 1
+  cleared     13 east of the Gongola           100%  n=  2  herder  0.93  other  74.34  Muslim 0.75  Borno 2
+  cleared     8 near Gaidam                     97%  n=  3  herder  2.77  other   0.69  Muslim 0.99  Jigawa 2, Yobe 1
+  cleared     7 Hadejia                        100%  n=  5  herder  0.50  other   1.88  Muslim 0.99  Jigawa 5
+  cleared     5 east of Kano                   100%  n=  3  herder  0.00  other   0.40  Muslim 0.99  Kano 3
+  not cleared 1 Borgu                            0%  n= 10  herder  0.46  other   2.28  Muslim 0.91  Kebbi 3, Oyo 3, Kwara 2
+  not cleared 24 Kontagora-Kainji                0%  n=  6  herder  0.57  other   5.70  Muslim 0.83  Niger 6
+  not cleared 27B west of Zaria                  6%  n=  5  herder  4.29  other  53.83  Muslim 0.86  Kaduna 4, Zamfara 1
+  not cleared 44 south of the Benue (Taraba)     0%  n=  3  herder  6.29  other  19.91  Muslim 0.76  Taraba 3
+  not cleared 41 Kwara-Kogi                      0%  n= 10  herder  1.36  other  12.84  Muslim 0.50  Kogi 9, Kwara 1
+  not cleared 43 Benue valley, north bank        0%  n=  6  herder  4.29  other   9.48  Muslim 0.31  Nasarawa 4, Plateau 2
+  not cleared Kaduna-Jos small belts            36%  n=  5  herder  8.64  other  15.27  Muslim 0.59  Kaduna 5
+  not cleared 29 Yankari                         0%  n=  2  herder  0.46  other   4.59  Muslim 0.83  Bauchi 1, Plateau 1
+  not cleared Niger valley west of Ilorin        0%  n=  5  herder  0.30  other   2.08  Muslim 0.53  Osun 2, Oyo 2, Kwara 1
+  not cleared 60 near Ilorin                     0%  n=  1  herder  1.05  other   6.31  Muslim 0.50  Kwara 1
+
+3. Poisson on LGAs north of 7.3N, population offset, clustered by state (log points)
+    herder no controls                          cleared belt -1.24 (0.49)   uncleared belt +0.35 (0.45)   n=480
+    herder Muslim share and square              cleared belt -0.40 (0.47)   uncleared belt +0.37 (0.36)   n=480
+    herder + latitude, longitude (quadratic)    cleared belt -0.28 (0.53)   uncleared belt +0.09 (0.34)   n=480
+    herder + state fixed effects                cleared belt +0.49 (0.31)   uncleared belt +0.04 (0.38)   n=479
+    other  no controls                          cleared belt -0.47 (0.31)   uncleared belt +0.07 (0.46)   n=480
+    other  Muslim share and square              cleared belt -0.53 (0.33)   uncleared belt +0.02 (0.46)   n=480
+    other  + latitude, longitude (quadratic)    cleared belt -0.67 (0.31)   uncleared belt +0.58 (0.33)   n=480
+    other  + state fixed effects                cleared belt -0.13 (0.30)   uncleared belt +0.17 (0.34)   n=479
+  (reference group: LGAs north of 7.3N that are not in a belt)
+
+4. Leaving out one uncleared belt at a time: events per 100,000 in the remaining uncleared-belt LGAs
+  without 1 Borgu                          n= 43  herder  3.54  other  19.16
+  without 41 Kwara-Kogi                    n= 43  herder  3.43  other  17.54
+  without 43 Benue valley, north bank      n= 47  herder  2.95  other  17.86
+  without 24 Kontagora-Kainji              n= 47  herder  3.43  other  18.21
+  without 27B west of Zaria                n= 48  herder  2.87  other   9.19
+  without Kaduna-Jos small belts           n= 48  herder  2.32  other  17.05
+  without Niger valley west of Ilorin      n= 48  herder  3.27  other  17.65
+  without 44 south of the Benue (Taraba)   n= 50  herder  2.91  other  16.63
+  without 29 Yankari                       n= 51  herder  3.26  other  17.49
+  without 60 near Ilorin                   n= 52  herder  3.15  other  16.99
+
+READING (written by hand after the run)
+  - The map is rough: towns land 20 km off on average and Kontagora 68 km off. Small belts may be
+    assigned to the wrong LGAs.
+  - Raw rates look like the edge result: belts cleared by 1975 have 0.6 herder-related events per
+    100,000 people, belts never cleared have 3.1.
+  - But it is not about belts. LGAs outside any belt show the same split: 0.8 inside the reclaimed
+    area, 2.7 outside it. A cleared belt looks like the rest of the reclaimed north-east, and an
+    uncleared belt looks like the rest of the country north of 7.3N.
+  - With Muslim share and location controlled, the cleared-belt coefficient is -0.3 to -0.4 (se
+    0.5); with state fixed effects it turns positive (+0.49, se 0.31). Nothing here is robust.
+  - The uncleared belts differ a lot from each other. Borgu, Kontagora-Kainji and Yankari, which
+    are largely parks and reserves, are quiet (about 0.5). The belt west of Zaria, the small belts
+    between Kaduna and Jos, the Benue valley and Taraba are violent (4 to 9).
+  - So the national map does not support "uncleared fly bush is where violence is". What survives
+    from script 03 is narrower: within states, herder-related violence is lower just inside the
+    line where the programme stopped than just outside it, and religion and rainfall as measured
+    do not account for it.

@@ -5,3 +5,4 @@ fig1_2_reclaimed_by_1975_davies1977.png   "Figure 1.2 Area reclaimed from tsetse
 fig1_3_eradication_schemes_jordan1986.png "Figure 1.3 Tsetse eradication schemes in Northern Nigeria (Jordan 1986)", 606 x 329 px
 The thesis itself is not stored in the repo. The maps are reproduced there from Davies (1977) and Jordan (1986);
 check reuse terms before publishing them.
+fig1_1a_morsitans_belts_davies1977.png    "Figure 1.1a: Distribution of G. m. submorsitans (Davies, 1977)", 332 x 238 px, PDF page 32 (added later)

@@ -1,0 +1,121 @@
+TSETSE: BLOCKS, FLY BELTS AND RELIGION (descriptive)
+Figure 1.3 placed with 7 towns and 8 tick marks: mean town error 8 km, largest 14 km
+Traced areas, km2: A 71,640, B 89,004, C 51,522, D 45,566, E 42,424, G. m. submorsitans belts 113,506, Jos plateau (tsetse-free) 6,089
+
+1. BLOCKS AGAINST THE AREA RECLAIMED BY 1975 (LGA counts)
+  inside  inside reclaimed  outside
+  block                            
+  A                     35       12
+  B                     46        0
+  C                     40       11
+  D                      8       11
+  E                      2       14
+  none                  11      585
+
+2. EVENTS PER 100,000 PEOPLE 2010-2024, BY BLOCK
+  block A  n= 47  herder  0.43  other  10.54   states: Jigawa 17, Yobe 11, Bauchi 9, Borno 5
+  block B  n= 46  herder  1.42  other  23.61   states: Adamawa 19, Borno 10, Gombe 10, Taraba 3
+  block C  n= 51  herder  0.36  other   7.48   states: Kano 29, Katsina 11, Kaduna 5, Bauchi 4
+  block D  n= 19  herder  4.77  other  30.57   states: Kaduna 14, Katsina 4, Zamfara 1
+  block E  n= 16  herder  1.62  other   9.44   states: Plateau 8, Bauchi 6, Gombe 1, Taraba 1
+  no block, north of 8.5N  n=175  herder  2.17  other  18.99
+
+3. FLY BELTS: belt LGAs (30% or more of land in a savanna-tsetse belt) and the rest, by block group
+  cleared blocks A, B, C               belt      n= 35  herder  0.49  other   4.50
+  cleared blocks A, B, C               not belt  n=109  herder  0.75  other  15.95
+  blocks D, E (not reclaimed by 1975)  belt      n= 14  herder  4.65  other  38.82
+  blocks D, E (not reclaimed by 1975)  not belt  n= 21  herder  2.92  other  12.09
+    block C belt      n=  8  herder  0.18  other   3.51
+    block C not belt  n= 43  herder  0.40  other   8.46
+    block D belt      n= 11  herder  5.63  other  47.34
+    block D not belt  n=  8  herder  3.87  other  13.07
+    block E belt      n=  3  herder  0.59  other   3.57
+    block E not belt  n= 13  herder  1.90  other  11.03
+    block B belt      n= 10  herder  0.52  other  10.27
+    block B not belt  n= 36  herder  1.71  other  27.94
+  Poisson on LGAs in the five blocks, population offset, clustered by state. Coefficients (log points):
+    herder cleared -1.37 (0.54)   belt +0.47 (0.21)   cleared x belt -0.88 (0.50)   n=179
+    other  cleared +0.28 (0.55)   belt +1.17 (0.16)   cleared x belt -2.43 (0.40)   n=179
+    herder belt LGAs only, no controls              cleared -2.24 (0.41)   n=49 (35 cleared)
+    herder belt LGAs only, latitude and longitude   cleared -1.97 (0.52)   n=49 (35 cleared)
+    other  belt LGAs only, no controls              cleared -2.15 (0.52)   n=49 (35 cleared)
+    other  belt LGAs only, latitude and longitude   cleared -1.54 (0.61)   n=49 (35 cleared)
+
+4. RELIGION. DHS clusters with coordinates: 1990 297, 2003 360; women 16,324. LGAs with no cluster within 100 km: 3
+  Muslim share by distance to the southern and western edge of the reclaimed area (LGA mean, population-weighted), and events per 100,000
+    outside >200     Muslim 0.27   n=483  herder  1.31  other  10.81
+    outside 150-200  Muslim 0.74   n= 48  herder  1.51  other  11.76
+    outside 100-150  Muslim 0.82   n= 49  herder  1.26  other  11.11
+    outside 50-100   Muslim 0.72   n= 31  herder  6.14  other  22.19
+    outside 0-50     Muslim 0.74   n= 22  herder  6.43  other  29.78
+    inside 0-50      Muslim 0.83   n= 34  herder  1.01  other  11.29
+    inside 50-100    Muslim 0.87   n= 36  herder  1.03  other   9.19
+    inside 100-150   Muslim 0.90   n= 29  herder  0.50  other   8.96
+    inside 150-200   Muslim 0.92   n= 19  herder  0.35  other  18.20
+    inside >200      Muslim 0.85   n= 24  herder  0.73  other  56.55
+  The same from the survey clusters themselves (no smoothing): clusters, women, Muslim share, share of clusters that are mixed (10-90% Muslim)
+    outside 100-200  clusters  64  women  1661  Muslim 0.80  mixed 28%
+    outside 50-100   clusters  38  women  1128  Muslim 0.74  mixed 21%
+    outside 25-50    clusters   9  women   259  Muslim 0.78  mixed 0%
+    outside 0-25     clusters  14  women   465  Muslim 0.89  mixed 21%
+    inside 0-25      clusters  19  women   531  Muslim 0.82  mixed 32%
+    inside 25-50     clusters   8  women   213  Muslim 0.94  mixed 38%
+    inside 50-100    clusters  23  women   613  Muslim 0.74  mixed 13%
+    inside 100-200   clusters  34  women   989  Muslim 0.96  mixed 6%
+  By block: A 0.98, B 0.67, C 0.96, D 0.74, E 0.68
+
+   Mean annual rainfall (mm, CHIRPS 2005-2018) by distance to the edge: outside 150-200 994, outside 100-150 880, outside 50-100 990, outside 0-50 1054, inside 0-50 1027, inside 50-100 881, inside 100-150 853, inside 150-200 733
+
+5. DOES THE JUMP SURVIVE RELIGION, STATE AND RAINFALL? LGAs within 100 km of the edge
+    herder no controls                                  inside -1.81 (0.49)   n=123
+    herder Muslim share                                 inside -1.41 (0.38)   Muslim share -2.10 (0.41)   n=123
+    herder Muslim share and its square                  inside -1.44 (0.38)   Muslim share -1.08 (1.98)   n=123
+    herder Muslim share, square, latitude, longitude    inside -1.05 (0.39)   Muslim share -1.15 (2.40)   n=123
+    herder state fixed effects                          inside -1.05 (0.59)   n=121
+    herder state fixed effects and Muslim share         inside -0.87 (0.43)   Muslim share -2.24 (0.25)   n=121
+    herder rainfall                                     inside -1.55 (0.36)   n=123
+    herder rainfall, Muslim share, state fixed effects  inside -0.76 (0.34)   Muslim share -1.97 (0.60)   n=121
+    other  no controls                                  inside -0.91 (0.45)   n=123
+    other  Muslim share                                 inside -0.94 (0.46)   Muslim share +0.30 (0.16)   n=123
+    other  Muslim share and its square                  inside -0.95 (0.48)   Muslim share +1.24 (2.76)   n=123
+    other  Muslim share, square, latitude, longitude    inside -0.46 (0.38)   Muslim share +2.10 (1.50)   n=123
+    other  state fixed effects                          inside -0.45 (0.52)   n=121
+    other  state fixed effects and Muslim share         inside -0.45 (0.54)   Muslim share +0.01 (0.34)   n=121
+    other  rainfall                                     inside -0.90 (0.44)   n=123
+    other  rainfall, Muslim share, state fixed effects  inside -0.47 (0.44)   Muslim share +0.49 (0.51)   n=121
+  Same LGAs, split by Muslim share: events per 100,000
+    under 50%     outside: n= 14  herder 14.21  other  22.44    inside: n=  8  herder  4.91  other   6.03
+    50-80%        outside: n=  8  herder  6.65  other  35.45    inside: n= 13  herder  0.62  other   5.62
+    80-95%        outside: n= 11  herder  3.01  other  26.52    inside: n= 17  herder  0.53  other  10.43
+    95% and over  outside: n= 20  herder  2.83  other  23.83    inside: n= 32  herder  0.79  other  12.81
+
+6. BELTS AND RELIGION TOGETHER: LGAs in blocks C, D, E with Muslim share of 80% or more
+    block C belt      n=  7  herder  0.22  other   2.49
+    block C not belt  n= 42  herder  0.40  other   8.23
+    block D belt      n=  7  herder  4.33  other  45.46
+    block D not belt  n=  5  herder  0.67  other  13.15
+    block E belt      n=  1  herder  0.46  other   4.34
+    block E not belt  n=  3  herder  0.23  other  13.65
+
+READING (written by hand after the run)
+  - Blocks. The area reclaimed by 1975 is blocks A, B and C (121 of their 144 LGAs fall inside the
+    traced area; the two maps are sketches from different books). Blocks D and E lie just outside
+    it. So the southern edge is where a planned programme stopped: D and E were drawn up for
+    eradication and were not reclaimed by 1975. The thesis says a feasibility study found block D
+    unsuitable because rivers linked it to infested country. Dates for each block are still missing.
+  - Religion does not jump at the edge. Muslim share is 0.74 in LGAs 0-50 km outside and 0.83 in
+    LGAs 0-50 km inside. The survey clusters themselves show 0.89 just outside and 0.82 just inside
+    (14 and 19 clusters within 25 km). The measure is coarse: 657 clusters for the whole country.
+  - The jump in herder-related violence survives it. The 'inside' coefficient goes from -1.81 to
+    -1.41 with Muslim share, -1.05 with state fixed effects, and -0.76 (se 0.34) with Muslim share,
+    rainfall and state fixed effects together. It holds in every band of Muslim share, including
+    LGAs that are 95% Muslim or more (2.8 outside, 0.8 inside).
+  - Rainfall does not jump either (1,054 mm just outside, 1,027 mm just inside).
+  - Other violence is not robust: its coefficient falls to about -0.45 (se 0.5) with state fixed
+    effects. The pattern that holds is specific to herder-related events.
+  - Fly belts inside the five blocks. Belt LGAs in the cleared blocks are quiet (0.5 herder events
+    per 100,000); belt LGAs in D and E are not (4.7). But the uncleared side is one place: the
+    belt west of Zaria (Birnin Gwari, Chikun, Kajuru, Kachia, Giwa, Maru, Sabuwa, Faskari), today's
+    bandit country. The Yankari belt in block E is quiet. One belt is not a comparison.
+  - ACLED records many bandit attacks under a Fulani militia actor, so "herder-related" here mixes
+    farmer-herder clashes with banditry.
