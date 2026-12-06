@@ -1,0 +1,31 @@
+LOCAL CASH SCARCITY: FOUR PUBLIC MEASURES AGAINST THE ABDUCTION FALL
+Shortage = weeks ending 5 Feb - 12 Mar 2023. Abductions in that window, all Nigeria: 74
+
+1-2. STATE x WEEK, Poisson, state and week fixed effects, standard errors clustered by state (37 states, 229 weeks)
+     Coefficient = extra log change in the period per unit of the measure. Negative = fell more.
+     outcome                               measure                                  run-up       shortage          after
+     Abductions                            no bank account, per 1 s.d.        -0.27 (0.14)   -0.19 (0.13)   -0.44 (0.13)
+     Abductions                            governor kept old notes in use     -0.54 (0.20)   -0.41 (0.22)   -0.40 (0.26)
+     Attacks without abduction (placebo)   no bank account, per 1 s.d.        -0.38 (0.15)   -0.37 (0.13)   -0.30 (0.14)
+     Attacks without abduction (placebo)   governor kept old notes in use     -0.12 (0.43)   +0.09 (0.44)   +0.37 (0.36)
+     Armed clashes w/o abduction (placebo) no bank account, per 1 s.d.        +0.00 (0.11)   -0.14 (0.13)   +0.19 (0.12)
+     Armed clashes w/o abduction (placebo) governor kept old notes in use     +0.29 (0.23)   -0.11 (0.38)   +0.11 (0.20)
+     Share without a bank account, 2018: mean 69%, s.d. 17 points; lowest Lagos 30%, highest Kebbi 95%
+
+3-4. EVENT GROUPS: weekly Poisson with group-specific year and week-of-year effects, robust standard errors
+     group A versus the rest (B)                                     nA   nB       A       B (s.e.)   A - B (s.e.)
+     (nA, nB = abductions in the six shortage weeks; A, B = log change in the shortage)
+     Mobile internet in use in the 0.1 degree cell (Ookla Q4 2022)   17   56   -0.99   -0.45 (0.22)   -0.54 (0.48)
+     Five or more Ookla tiles in the cell                             9   64   -0.99   -0.53 (0.16)   -0.46 (0.43)
+     Sokoto/Zamfara/Katsina/Kebbi: within 30 km of the Niger border   5   12   +1.06   -0.97 (0.32)   +2.03 (0.59)
+     Sokoto/Zamfara/Katsina/Kebbi: within 50 km of the Niger border   7   10   +0.31   -1.01 (0.36)   +1.33 (0.52)
+     Sokoto/Zamfara/Katsina/Kebbi: within 75 km of the Niger border  12    5   +0.10   -1.40 (0.43)   +1.50 (0.53)
+     Sokoto/Zamfara/Katsina/Kebbi: within 100 km of the Niger border  14    3   -0.52   -1.04 (0.70)   +0.52 (0.74)
+     Ookla coverage: 815 cells in Nigeria have any mobile tile; 34% of abductions 2021-25 are in such a cell
+
+     Border result against placebo six-week windows (four border states):
+     double difference = log change near the border minus log change further away, each against the prior 14 weeks
+      30 km: near 5, far 12 (prior 14 weeks: 22, 82); double difference +0.49, rank 56 of 210 windows; share near 0.29 against 0.22 in 2022, binomial p = 0.322
+      50 km: near 7, far 10 (prior 14 weeks: 45, 59); double difference -0.07, rank 112 of 210 windows; share near 0.41 against 0.33 in 2022, binomial p = 0.311
+      75 km: near 12, far 5 (prior 14 weeks: 60, 44); double difference +0.51, rank 48 of 210 windows; share near 0.71 against 0.41 in 2022, binomial p = 0.013
+     100 km: near 14, far 3 (prior 14 weeks: 68, 36); double difference +0.79, rank 18 of 210 windows; share near 0.82 against 0.58 in 2022, binomial p = 0.034
