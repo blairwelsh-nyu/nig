@@ -1,0 +1,59 @@
+PRESIDENTIAL PORTAL METADATA, LAGOS (snapshot of 4 Mar 2023)
+  units 13,325 | distinct unit codes 13,325 | wards 245 | LGAs 20
+  units per ward: median 46, min 5, max 282
+  portal records created in 2023 (taken here as units added in the 2021 expansion): 4,854; earlier: 8,471
+  units with a result sheet on the portal by 4 Mar 2023: 12,855 (96.5%); without: 470
+  units whose sheet was replaced at least once: 3,181
+
+UPLOAD TIMING (Unix time in the sheet's file name, UTC; polls were 25 Feb)
+  units with a readable time: 12,717
+    2023-02-25     272
+    2023-02-26   1,615
+    2023-02-27   8,731
+    2023-02-28   1,934
+    2023-03-01      82
+    2023-03-02      83
+  median first upload: 2023-02-27 13:24:38
+
+CO-LOCATION (same ward and same name once the trailing unit number is removed; names only, no coordinates)
+  locations 12,058 | locations hosting 2+ units 984 | units at those locations 2,251 (16.9%)
+  units per multi-unit location: 2 units: 816, 3 units: 110, 4 units: 31, 5 units: 11, 6 units: 8, 7 units: 5, 8 units: 2, 11 units: 1
+  wards with at least one multi-unit location: 212 of 245
+  multi-unit locations that mix an older unit and a 2021-expansion unit: 126
+  share of older units at a multi-unit location: 22.7%; of expansion units: 6.8%
+  multi-unit locations that are schools: 341 (834 units)
+
+BY LGA: units, units without a February sheet, units at a multi-unit location
+                    units  no_sheet  multi  no_sheet_share
+  lga                                                     
+  AGEGE               696         5     83           0.007
+  AJEROMI/IFELODUN    734        33     30           0.045
+  ALIMOSHO           1545        45    326           0.029
+  AMUWO-ODOFIN        637        21    133           0.033
+  APAPA               374         0     32           0.000
+  BADAGRY             412         4     52           0.010
+  EPE                 374         9    144           0.024
+  ETI-OSA             725       200    241           0.276
+  IBEJU/LEKKI         227         0     62           0.000
+  IFAKO-IJAYE         761         2     84           0.003
+  IKEJA               667         3     64           0.004
+  IKORODU             682         7    153           0.010
+  KOSOFE              899        12     38           0.013
+  LAGOS ISLAND        389         0    134           0.000
+  LAGOS MAINLAND      493        15    180           0.030
+  MUSHIN              865        10    157           0.012
+  OJO                 582        19     64           0.033
+  OSHODI/ISOLO        890        51     48           0.057
+  SOMOLU              616         2     64           0.003
+  SURULERE            757        32    162           0.042
+
+OPENSTREETMAP (HOT export dated 1 Dec 2026), LAGOS STATE
+  bus stations, motor parks and garages: 41 (24 named), in 9 of 20 LGAs
+  by LGA: Ikeja 9, Alimosho 9, Lagos Mainland 6, Mushin 4, Kosofe 3, Eti-Osa 3, Ikorodu 3, Agege 2, Ifako-Ijaye 2
+
+ACLED, LAGOS STATE (file at repo root; counts only)
+  25 Feb 2023        events   9 | LGAs  6 | located to a town or site (precision 1): 7
+  18 Mar 2023        events  17 | LGAs  8 | located to a town or site (precision 1): 12
+  11 to 25 Mar 2023  events  23 | LGAs 13 | located to a town or site (precision 1): 17
+  23 Feb 2019        events   1 | LGAs  1 | located to a town or site (precision 1): 1
+  9 Mar 2019         events   0 | LGAs  0 | located to a town or site (precision 1): 0

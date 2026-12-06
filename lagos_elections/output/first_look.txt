@@ -1,0 +1,149 @@
+LAGOS REVEALED OPPOSITION: FIRST LOOK
+Written 6 Dec 2026. Brief: docs/HANDOFF_lagos_revealed_opposition.md
+
+VERDICT
+  1. Not tested. No vote counts or turnout at polling-unit level could be read from this environment,
+     for either February or March 2023, so the figure and the four estimates do not exist.
+  2. Under the brief's rule this is a Stop for now, on data and not on a result. The larger problem is
+     March: no public transcription of the 18 March governorship result sheets was found anywhere.
+  3. What does exist is a clean list of all 13,325 Lagos units with codes, names and February upload
+     times, and a co-location count: 984 locations host 2+ units, covering 2,251 units (16.9%).
+
+No first_look.png was made. Its three panels all need February Labour share and turnout.
+
+
+DATA INVENTORY (Step 1)
+Counts are in output/inventory_counts.txt, made by scripts/01_inventory.py.
+
+(1) Polling-unit results, February and March 2023
+    FEBRUARY (presidential), what was read:
+      - Portal metadata saved by a public GitHub project (mykeels/inec-presidential-elections-2023,
+        snapshot of 4 Mar 2023). 13,325 Lagos units in 245 wards and 20 LGAs, one row per INEC unit
+        code. 12,855 units (96.5%) had a result sheet by 4 March; 470 did not, and 200 of those 470
+        are in Eti-Osa (28% of that LGA's units). It holds links to scanned sheets, not vote counts.
+        Licence: the project's licence file is empty. Its README says the data come from INEC
+        addresses that need no login.
+    FEBRUARY, found but not read:
+      - Nigeria 2.0 "2023 Election Forensics": volunteers typed the presidential sheets by hand and
+        released a file per state. Their Lagos tally: 11,911 units validated, 1,038 unsure, 376 not
+        found. Error rates are not published beyond those three categories. Site blocked here.
+      - Two public GitHub projects said to hold typed Lagos presidential votes (one with unit
+        coordinates): JoseyMiles/ANALYSIS-OF-2023-PRESIDENTIAL-ELECTION-IN-LAGOS-STATE-NIGERIA and
+        kcemenike/ng2023-presidential-results. Adding them to this session was refused by the
+        session's permission check, so they were not opened and their contents are unverified.
+      - CCIJ's archive of 169,353 result sheets (images; some links reported dead in 2025). Blocked here.
+    MARCH (governorship):
+      - No typed unit-level file found, by search, on HDX, Zenodo or GitHub. Every project above
+        covers the presidential election only.
+      - The scanned sheets were uploaded to INEC's portal (6,869 of 13,325 Lagos units by election
+        night, per press reports; the final count is not known to me). The portal is blocked here and
+        asks visitors for an account, which under the brief means stop and ask Blair.
+      - So the March side would have to be built from the scans: about 13,000 handwritten forms.
+
+(2) Registered and accredited voters per unit
+    Not obtained. Both are written on each result sheet, and Nigeria 2.0's files are reported to carry
+    them for February. For March they exist only on the scans. VEZA reports INEC briefly hosted unit
+    data with accredited voters; that address is blocked here and may be gone.
+
+(3) Polling-unit coordinates
+    No public bulk file found. INEC has a one-unit-at-a-time locator (blocked here). One of the
+    unread GitHub projects is described as including coordinates for Lagos units; source and accuracy
+    unknown. Reachable: INEC ward and LGA boundaries on HDX, which would place units to a ward only.
+
+(4) 2019 pair (23 Feb presidential, 9 Mar governorship)
+    Nothing usable found at ward level. Only INEC declaration documents and an unverified LGA table.
+    The 2019 placebo panel cannot be built from what was found.
+
+(5) Upload timing
+    Available for February. 12,717 Lagos units carry a readable upload time. 272 uploaded on election
+    day, 1,615 on 26 Feb, 8,731 on 27 Feb, 1,934 on 28 Feb, 165 later. 3,181 units had their sheet
+    replaced at least once. Nothing for March.
+
+(6) Co-location (names only; no coordinates were available to check against)
+    Rule: same ward, and the same unit name once a trailing unit number (I, II, 3) is removed. A
+    trailing number is kept when it reads as a house or block number.
+      locations                         12,058
+      locations hosting 2+ units           984
+      units at those locations           2,251  (16.9% of 13,325)
+      of the 984: 816 have 2 units, 110 have 3, 58 have 4 or more
+      wards with at least one              212 of 245
+      schools among them                   341 locations, 834 units
+    Most Lagos units are street corners and house fronts, not school compounds, so the within-compound
+    sample is under a fifth of units. 50 random groupings are in output/colocation_50_random.txt for a
+    manual check. I read them and found no wrong grouping. A few pair units whose names are the same
+    with no number at all; they carry different unit codes, so they are separate units at one place.
+    Whether units in a location differ in Labour share (the power question) cannot be answered
+    without votes.
+
+(7) Motor parks and garages. This is a rough proxy for where transport-union touts are present.
+    OpenStreetMap (HOT export, 1 Dec 2026): 41 bus stations, motor parks and garages in Lagos State,
+    24 named, in 9 of 20 LGAs. They are mostly formal bus terminals (Oshodi interchange, Ikeja, Yaba,
+    TBS). None is recorded for Surulere, Ajeromi-Ifelodun, Ojo, Apapa or Lagos Island.
+    This is too thin for the three distance bands: the union's parks are largely unmapped.
+    No published list from the state's Parks and Garages committee was found. The committee was set
+    up in April 2022 and dissolved in February 2024; press coverage lists its members, not its parks.
+
+(8) How voters were assigned to units
+    Not established. INEC's own documents could not be opened (its sites and the news sites that
+    quote them are blocked here), so there are no page references. What search summaries of press
+    reports say, unverified against the documents:
+      - Voting points were made from units in multiples of 500 voters, up to 750.
+      - In 2021 INEC converted voting points to units; Lagos gained 4,861, to 13,325. The portal
+        metadata agrees: 4,854 Lagos records were created in 2023 and 8,471 earlier.
+      - Many new units started nearly empty. In 2022 INEC moved about 6.7 million voters nationally
+        from crowded units to less crowded ones "within the same location", citing section 40(2) of
+        the Electoral Act 2022, and told them by text message. Moves over a distance were to follow
+        consultation with voters.
+      - One state commissioner said new registrants in 2021-22 would be assigned to the new units.
+    None of this says which voters were moved (surname, registration order, choice). The brief says
+    not to assume, so the rule is open. My own reading, not a finding: if new units took recent
+    registrants, units in one location may differ by registration year, hence by age.
+    Only 126 of the 984 multi-unit locations mix an older unit with an expansion unit; most pairs are
+    older units that were already numbered I and II.
+
+(9) Election-day incident reports, 18 March 2023, Lagos (inventory only, text not classified)
+    ACLED (file at repo root): 17 events on 18 March in 8 LGAs, 12 located to a town or site; 9 events
+    on 25 February. 13 of the 17 notes name a polling unit or ward.
+    Yiaga Africa reported 216 verified critical incidents nationally on 18 March as a text statement;
+    no downloadable Lagos file found. CDD and ACLED's election violence tracker is ACLED data.
+    Press reports name individual units (for example a relocation at Victoria Garden City and stopped
+    voting in Oshodi-Isolo). Seventeen events is too few to be an outcome; they are context.
+
+
+CLEANING COUNTS (Step 2)
+  Units matched by INEC unit code: 13,325 codes, all distinct, in the February list.
+  Votes above accredited or registered; party totals not summing; March file missing: not computable.
+  February sheets missing as of 4 Mar 2023: 470 units (3.5%), listed by LGA in inventory_counts.txt.
+
+STEP 3 ESTIMATES
+  Break at 50% in turnout change and in missing March result; density test: not run.
+  Slope of turnout change on February Labour share above and below 50%, ward fixed effects: not run.
+
+STEP 3b TESTS (descriptive; neither would be read causally)
+  Within-compound slope and within-compound spread of Labour share: not run. Sample available: 984
+  locations, 2,251 units.
+  Distance to motor parks in three bands: not run. No unit coordinates, and 41 mapped parks.
+
+
+WHAT WOULD UNBLOCK IT
+  a. February votes: Blair uploads the Nigeria 2.0 Lagos file, or allows the two GitHub projects.
+  b. March votes: a decision on the scans. They need a portal account, and typing or machine-reading
+     about 13,000 forms. This is the real cost of the paper and also its data contribution.
+  c. Coordinates: any file Blair can get; otherwise ward-level only.
+  d. Assignment rule: INEC's 2021 discussion paper and expansion report as files.
+  Nothing further has been built.
+
+SOURCES
+  https://github.com/mykeels/inec-presidential-elections-2023
+  https://data.humdata.org/dataset/hotosm_nga_points_of_interest
+  https://forensic.nigeria2.com/  (not opened; described from search results)
+  https://ccij.io/  and  https://veza.news/  (not opened; described from search results)
+  https://www.pulse.ng/news/politics/inec-uploads-5155-lagos-governorship-results-on-irev/jd7jmtz
+  https://www.thisdaylive.com/2022/03/17/inec-plans-redistribution-of-voters-to-new-polling-units/
+  https://www.thecable.ng/inec-decongests-overcrowded-polling-units-asks-nigerians-to-confirm-voting-centres/
+  https://www.thecable.ng/just-in-inec-creates-additional-56872-polling-units-total-now-176846/
+  https://tribuneonlineng.com/inec-to-create-4861-additional-polling-units-in-lagos
+  https://thenews-chronicle.com/inec-coverts-2424-voting-points-to-polling-units-in-rivers-state/
+  https://nairametrics.com/2024/02/19/lagos-dissolves-lagos-parks-garages-committee-lifts-suspension-on-rtean-activities/
+  https://saharareporters.com/2023/03/20/yiaga-africa-condemns-violence-voter-suppression-vote-buying-political-thuggery-win
+  https://nairametrics.com/2023/03/18/voters-kick-as-inec-relocates-polling-units-at-vgc-lagos-on-gubernatorial-election-day

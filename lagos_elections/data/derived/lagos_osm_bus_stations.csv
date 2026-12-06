@@ -1,0 +1,42 @@
+id,name,amenity,adm2_name,lon,lat
+node/12281544446,Owode-ajegunle motor parks,parking_space,Kosofe,3.41002,6.60917
+way/747160992,,bus_station,Kosofe,3.39878,6.60555
+way/671812228,Mile 12 Bus Terminal,bus_station,Kosofe,3.39962,6.6055
+way/1321835039,,bus_station,Ikeja,3.32696,6.60809
+way/1321834204,,bus_station,Ikeja,3.31899,6.60701
+way/1321709197,,bus_station,Ikeja,3.33856,6.58819
+way/704979167,Ikeja Bus Terminal,bus_station,Ikeja,3.33884,6.59129
+way/1321709319,,bus_station,Ikeja,3.33543,6.59582
+way/1321707672,,bus_station,Ikeja,3.34341,6.57624
+way/1321707835,,bus_station,Ikeja,3.34169,6.58047
+way/1321708000,,bus_station,Ikeja,3.34538,6.57138
+way/1323241558,,bus_station,Mushin,3.34955,6.56115
+way/693552184,Oshodi Transport Interchange - Terminal 1,bus_station,Mushin,3.35123,6.55494
+way/693552185,Oshodi Transport Interchange - Terminal 2,bus_station,Mushin,3.35083,6.55581
+way/693552186,Oshodi Transport Interchange - Terminal 3,bus_station,Mushin,3.3527,6.55661
+way/1144287447,Mafoluku Bus Terminal,bus_station,Ikeja,3.3243,6.55572
+node/3085114204,Ikotun Bus Station,bus_station,Alimosho,3.268,6.54938
+node/3085114191,Ikotun Terminal,bus_station,Alimosho,3.26779,6.54801
+way/1323280714,,bus_station,Alimosho,3.30529,6.61196
+way/734438177,,bus_station,Alimosho,3.29959,6.61778
+way/734438184,,bus_station,Agege,3.30167,6.62032
+way/1321839817,,bus_station,Alimosho,3.29982,6.62063
+way/1321836890,,bus_station,Agege,3.29969,6.62928
+node/4932079181,Liberty Bus-Stop,bus_station,Alimosho,3.26649,6.61295
+way/787313504,,bus_station,Ifako-Ijaye,3.27063,6.67233
+way/1321838523,Katangua Bus Stop,bus_station,Alimosho,3.30466,6.64209
+way/1321837211,Ile-Epo Bus Stop,bus_station,Alimosho,3.30142,6.63376
+node/2583682650,Ogba Bus Park,bus_station,Ifako-Ijaye,3.34174,6.6325
+way/738682066,Igando,bus_station,Alimosho,3.24086,6.55158
+way/706089072,Oyingbo Bus Terminal,bus_station,Lagos Mainland,3.38317,6.48089
+node/4313425389,Makoko R/A Taxi Park,car_rental,Lagos Mainland,3.38688,6.49966
+node/9932502617,,bus_station,Lagos Mainland,3.37578,6.49344
+way/1278524425,Costain Bus stop,bus_station,Lagos Mainland,3.36925,6.48188
+way/707609369,Yaba Bus Terminal,bus_station,Lagos Mainland,3.37058,6.51114
+way/707240101,Unilag Shuttle Bus Station,bus_station,Lagos Mainland,3.39489,6.51835
+node/4755897332,Obalende Motor Park,bus_station,Eti-Osa,3.40738,6.44964
+way/738528609,Obalende Bus Terminus,bus_station,Eti-Osa,3.40882,6.44957
+way/671991257,Tafawa Balewa Square Bus Terminal,bus_station,Eti-Osa,3.4011,6.44558
+way/671811998,Ikorodu Bus Terminal,bus_station,Ikorodu,3.50202,6.62118
+node/6371384382,Igbogbo Bus Terminus,bus_station,Ikorodu,3.51858,6.58916
+way/1321785654,,bus_station,Ikorodu,3.47906,6.62012
