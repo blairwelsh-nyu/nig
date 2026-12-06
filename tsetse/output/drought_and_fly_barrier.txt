@@ -1,0 +1,81 @@
+TSETSE: DROUGHT IN THE HERDING ZONE x WHETHER THE FLY BARRIER WAS REMOVED
+Herding zone: 117 LGAs at or north of 12N never in a belt. Destination LGAs: 366 (cleared 34, faded 38, still there in 1980 23, never in a belt 271)
+Drought index (minus the mean wet-season z-score in the herding zone, whole zone), by year: 1999 -1.0, 2000 +0.5, 2001 -0.2, 2002 -0.2, 2003 -0.8, 2004 +0.1, 2005 -0.1, 2006 -0.5, 2007 +0.4, 2008 -0.0, 2009 +1.1, 2010 -0.7, 2011 +0.4, 2012 -0.7, 2013 +0.3, 2014 +0.5, 2015 +0.1, 2016 +0.3, 2017 +0.5, 2018 -0.9, 2019 -0.9, 2020 -1.8, 2021 +0.1, 2022 -1.0, 2023 -0.5, 2024 -2.1, 2025 -1.2
+Spread of the drought index across longitude bands within a year (standard deviation): 0.43; over years within a band: 0.94
+
+1. RAW RATES: events per 100,000 people per year, after the driest third of herding-zone wet seasons and after the rest
+  Nigeria Watch cattle-grazing events, herder-years 2006-2025
+    cleared by programme  n= 34   after dry years 0.006   other years 0.018   events 26
+    faded, no spraying    n= 38   after dry years 0.211   other years 0.191   events 311
+    still there in 1980   n= 23   after dry years 0.039   other years 0.056   events 59
+    never in a belt       n=271   after dry years 0.036   other years 0.056   events 624
+    dry herder-years: 2007, 2009, 2011, 2013, 2014, 2016, 2017
+  ACLED farmer-herder events (herder actor + farm words), 1999-2023
+    cleared by programme  n= 34   after dry years 0.014   other years 0.014   events 32
+    faded, no spraying    n= 38   after dry years 0.078   other years 0.041   events 106
+    still there in 1980   n= 23   after dry years 0.011   other years 0.015   events 20
+    never in a belt       n=271   after dry years 0.014   other years 0.017   events 251
+    dry herder-years: 2000, 2007, 2009, 2011, 2013, 2014, 2016, 2017, 2021
+
+2. REGRESSIONS (Poisson, LGA fixed effects, clustered by state; coefficient = change in log events per one standard deviation drier)
+  Nigeria Watch cattle-grazing events, herder-years 2006-2025; events 1020
+    a. drought alone, year fixed effects:                 -0.27 (0.15)   n=3240
+    b. year fixed effects:         drought -0.35 (0.14)   x cleared +0.07 (0.15)   x faded +0.30 (0.11)   x still there +0.36 (0.15)   n=3240
+       same, clustered by state and year:                x cleared +0.07 (0.16)   x faded +0.30 (0.08)   x still there +0.36 (0.19)
+    c. state-by-year fixed effects: drought +0.36 (0.27)   x cleared -0.09 (0.41)   x faded +0.35 (0.08)   x still there +0.20 (0.19)   n=1724
+    d. share of land in each class, own rainfall controlled: x cleared -0.01 (0.23)   x faded +0.35 (0.12)   x still there +0.55 (0.24)   own rain z -0.07 (0.10)
+    e. belt LGAs only, open (cleared or faded) against still there: drought +0.14 (0.37)   x open -0.07 (0.11)   n=1040, LGAs with any event 52
+    f. next year's drought (should be zero):              lead -0.06 (0.12)   x cleared +0.05 (0.25)   x faded +0.11 (0.09)   x still there +0.09 (0.33)
+  ACLED farmer-herder events (herder actor + farm words), 1999-2023; events 409
+    a. drought alone, year fixed effects:                 -0.62 (0.22)   n=2646
+    b. year fixed effects:         drought -0.67 (0.22)   x cleared +0.08 (0.25)   x faded +0.57 (0.25)   x still there +0.08 (0.20)   n=2646
+       same, clustered by state and year:                x cleared +0.08 (0.27)   x faded +0.57 (0.22)   x still there +0.08 (0.19)
+    c. state-by-year fixed effects: drought +0.10 (1.11)   x cleared -0.68 (0.47)   x faded +0.65 (0.18)   x still there +0.01 (0.40)   n=911
+    d. share of land in each class, own rainfall controlled: x cleared -0.25 (0.36)   x faded +0.57 (0.27)   x still there -0.03 (0.35)   own rain z -0.17 (0.12)
+    e. belt LGAs only, open (cleared or faded) against still there: drought -0.50 (0.30)   x open +0.37 (0.28)   n=731, LGAs with any event 43
+    f. next year's drought (should be zero):              lead -0.06 (0.17)   x cleared -0.23 (0.35)   x faded +0.30 (0.16)   x still there -0.16 (0.16)
+  ACLED any herder-actor event, 1999-2023; events 2277
+    a. drought alone, year fixed effects:                 -0.68 (0.15)   n=4884
+    b. year fixed effects:         drought -0.69 (0.14)   x cleared -0.22 (0.16)   x faded +0.51 (0.19)   x still there -0.07 (0.13)   n=4884
+       same, clustered by state and year:                x cleared -0.22 (0.14)   x faded +0.51 (0.19)   x still there -0.07 (0.25)
+    c. state-by-year fixed effects: drought -0.60 (0.33)   x cleared -0.25 (0.13)   x faded +0.57 (0.21)   x still there -0.00 (0.11)   n=2433
+    d. share of land in each class, own rainfall controlled: x cleared -0.49 (0.26)   x faded +0.57 (0.20)   x still there -0.08 (0.29)   own rain z -0.09 (0.05)
+    e. belt LGAs only, open (cleared or faded) against still there: drought -0.71 (0.26)   x open +0.52 (0.14)   n=1235, LGAs with any event 65
+    f. next year's drought (should be zero):              lead +0.11 (0.10)   x cleared -0.34 (0.13)   x faded +0.11 (0.13)   x still there -0.28 (0.17)
+  ACLED violent events with no herder actor, 1999-2023 (should not respond); events 13081
+    a. drought alone, year fixed effects:                 -0.17 (0.06)   n=8775
+    b. year fixed effects:         drought -0.11 (0.07)   x cleared -0.18 (0.17)   x faded -0.11 (0.06)   x still there -0.31 (0.08)   n=8775
+       same, clustered by state and year:                x cleared -0.18 (0.14)   x faded -0.11 (0.08)   x still there -0.31 (0.12)
+    c. state-by-year fixed effects: drought +0.00 (0.22)   x cleared -0.03 (0.13)   x faded +0.06 (0.05)   x still there -0.12 (0.12)   n=7237
+    d. share of land in each class, own rainfall controlled: x cleared -0.16 (0.22)   x faded -0.21 (0.10)   x still there -0.51 (0.15)   own rain z +0.05 (0.05)
+    e. belt LGAs only, open (cleared or faded) against still there: drought -0.20 (0.11)   x open +0.19 (0.11)   n=2250, LGAs with any event 90
+    f. next year's drought (should be zero):              lead +0.05 (0.08)   x cleared -0.09 (0.08)   x faded -0.15 (0.10)   x still there -0.26 (0.06)
+
+3. HOW MUCH THERE IS TO WORK WITH
+  Nigeria Watch cattle-grazing events, herder-years 2006-2025: cleared 26 events in 14 LGAs; faded 311 events in 24 LGAs; still there 59 events in 14 LGAs; never in a belt 624 events in 110 LGAs
+  ACLED farmer-herder events (herder actor + farm words), 1999-2023: cleared 32 events in 11 LGAs; faded 106 events in 20 LGAs; still there 20 events in 12 LGAs; never in a belt 251 events in 83 LGAs
+
+READING (written by hand after the run)
+- The premise fails first. In destination LGAs as a whole, clashes are LOWER after dry years in the
+  herding zone, not higher (Nigeria Watch -0.27 (0.15), ACLED farmer-herder -0.62 (0.22)). With year
+  fixed effects this comes only from differences between longitude bands in the same year, which are
+  small (standard deviation 0.43), so it is weakly identified. But it is the wrong sign for a story in
+  which northern drought pushes herders south into farmland. The herding zone has also been wet in
+  most years since 2018, the years when clashes were highest.
+- Belts the programme cleared respond no differently from land that was never in a belt
+  (Nigeria Watch +0.07 (0.15); ACLED farmer-herder +0.08 (0.25); with state-by-year fixed effects
+  -0.09 (0.41) and -0.68 (0.47)). There are only 26 Nigeria Watch and 32 ACLED farmer-herder events
+  in those 34 LGAs over the whole period, so this is not a test with any power.
+- Belts that faded without spraying are the one consistent result: clashes there do not fall in dry
+  years the way they do elsewhere (+0.30 (0.11) Nigeria Watch, +0.57 (0.25) ACLED; +0.35 (0.08) and
+  +0.65 (0.18) with state-by-year fixed effects). These are the Middle Belt LGAs (Benue, Plateau,
+  Nasarawa, Taraba) and the programme never touched them, so this says nothing about spraying.
+- Open belts against belts still infested in 1980: no difference in Nigeria Watch (-0.07 (0.11));
+  positive in ACLED (+0.37 (0.28) farmer-herder, +0.52 (0.14) any herder actor), driven by the faded
+  belts, not the cleared ones.
+- The checks do not come out clean. Violence with no herder actor also responds differently by belt
+  class (x still there -0.31 (0.08)), and next year's drought is 'significant' in several cells
+  (for example x faded +0.30 (0.16) for ACLED farmer-herder). So the interaction is picking up
+  differences in trends between regions, not only the drought.
+- Verdict: this design does not give evidence that removing the fly made places more exposed to
+  herder movement in dry years. It is not a basis for the paper.

@@ -44,6 +44,11 @@ the cleared area become today's line of herder-farmer conflict?
   not in the repo (`data/raw/spraying_articles/SOURCE.txt` has the citations). Writes
   `data/derived/spraying_dated.geojson`, `spielberger1977_window.geojson`, `lga_spray_dates.csv` and
   `output/dated_spraying.txt`.
+- `scripts/10_drought_and_fly_barrier.py` tests whether dry years in the herding zone (LGAs at or north of 12N)
+  raise clashes more in belts that were cleared or faded than in belts still infested in 1980, with LGA and
+  year fixed effects (after McGuirk and Nunn 2025). Rainfall is CHIRPS by admin-2 unit from WFP
+  (`data/raw/wfp_rainfall/SOURCE.txt`; the 158 MB file is not stored). Writes
+  `data/derived/lga_wet_season_rain_1981_2026.csv` and `output/drought_and_fly_barrier.txt`.
 - `output/first_look.txt` is the earlier note written before the map was in hand.
 
 Status: third look, and the idea is weaker than it was. With the better-placed block map the gap in
@@ -61,3 +66,10 @@ attributed to Fulani militia, not farmer-herder clashes; split by type, the belt
 show nothing usable in cross-section. With Nigeria Watch's cleaner
 measure of farmer-herder clashes the edge still shows nothing after controls, and clashes are highest
 in belts that faded without spraying (the Middle Belt), not in cleared or surviving belts (script 08). Cluster-level survey values are never written to the repo.
+
+Drought test (script 10): it does not support the barrier story. Clashes are lower, not higher, after dry
+years in the herding zone; belts the programme cleared respond like land never in a belt (and hold only 26
+Nigeria Watch events in twenty years); the one consistent interaction is in Middle Belt belts that faded without
+spraying; and the placebo checks are not clean. What the idea still lacks is an outcome measured before spraying.
+The candidate is the New Nigerian (Kaduna daily), 1966-2001, open access at East View's Global Press Archive;
+not yet examined because the host is not reachable from this environment.

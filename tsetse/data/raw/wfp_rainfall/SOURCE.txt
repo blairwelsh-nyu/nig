@@ -1,0 +1,15 @@
+Rainfall by admin-2 unit, Nigeria, dekadal, 1981 to November 2026.
+Source: "Nigeria: Rainfall Indicators at Subnational Level", WFP, computed from CHIRPS version 2
+(Climate Hazards Center, UC Santa Barbara). Licence: Creative Commons Attribution (CC BY).
+Page:  https://data.humdata.org/dataset/nga-rainfall-subnational
+File:  nga-rainfall-subnat-full.csv (158 MB; downloaded 6 December 2026; not stored here because of its size)
+       https://data.humdata.org/dataset/ff5dba07-397b-44fb-b04f-bbca782ce793/resource/114874de-df99-4102-b4c8-b44e2db44a5e/download/nga-rainfall-subnat-full.csv
+The file covers 751 of the 774 admin-2 units (P-codes). Units are linked to GADM LGAs with the OCHA
+boundaries below; an LGA whose unit has no rainfall takes the nearest unit that has.
+
+Admin-2 boundaries with P-codes: "Nigeria - Subnational Administrative Boundaries", OCHA, CC BY-IGO.
+Page:  https://data.humdata.org/dataset/cod-ab-nga
+File:  nga_admin_boundaries.shp.zip (10 MB; not stored here)
+
+Derived file kept in the repo: data/derived/lga_wet_season_rain_1981_2026.csv
+(May-October rainfall in mm per LGA and year), made by scripts/10_drought_and_fly_barrier.py.
