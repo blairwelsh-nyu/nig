@@ -1,0 +1,173 @@
+SUPER CAMPS: CROPLAND AROUND TOWNS THE ARMY LEFT AND KEPT, 2017-2026 (first look, descriptive)
+Town lists are provisional (see script 01). Sentinel-2 at 40 m; cropland = classifier trained on ESA WorldCover 2020 and 2021.
+
+Sentinel-2 tiles used per town (share of the 30 km box each covers) and share covered in all
+  left  Gubio         33PTP 100%   covered 100%
+  left  Magumeri      33PTP 100%   covered 100%
+  left  Gajiram       33PUP 68%, 33PTP 65%   covered 100%
+  left  Kirenawa      33PUP 100%   covered 100%
+  left  Kareto Town   33PTQ 100%   covered 100%
+  left  Arege         33PUQ 78%, 33PUR 55%   covered 100%
+  left  Gashigar      33PTQ 100%   covered 100%
+  left  Kukawa        33PUQ 100%   covered 100%
+  left  Gudumbali     33PTQ 73%, 33PUQ 60%   covered 100%
+  kept  Malam Fatori  33PUR 100%   covered 100%
+  kept  Ngamdu        33PTP 49%, 33PTN 24%   covered 55%
+  kept  Gamboru       33PVP 96%   covered 96%
+  kept  Cross Kauwa   33PUQ 100%   covered 100%
+  kept  Damboa        33PTN 100%   covered 100%
+  kept  Damasak       33PTQ 100%   covered 100%
+  kept  Monguno       33PUQ 89%, 33PUP 43%   covered 100%
+  kept  Baga          33PUQ 100%   covered 100%
+  kept  Rann          33PVP 100%   covered 100%
+  kept  Ngwom         33PUP 100%   covered 100%
+  (Ngamdu sits on the edge of UTM zone 33; its western half lies in zone 32 tiles and is not read)
+
+Share of cells within 15 km with a clear composite, mean over towns, by year and window
+  window  dry  early   sep  oct  post
+  year                               
+  2017    1.0    1.0  1.00  1.0   1.0
+  2018    1.0    1.0  1.00  1.0   1.0
+  2019    1.0    1.0  0.88  1.0   1.0
+  2020    1.0    1.0  0.93  1.0   1.0
+  2021    1.0    1.0  1.00  1.0   1.0
+  2022    1.0    1.0  1.00  1.0   1.0
+  2023    1.0    1.0  0.99  1.0   1.0
+  2024    1.0    1.0  1.00  1.0   1.0
+  2025    1.0    1.0  1.00  1.0   1.0
+  2026    1.0    1.0  1.00  1.0   1.0
+Check on the +1000 change of January 2022: median dry-season short-wave reflectance (x10000), mean over towns, by year
+  2017 5084, 2018 5003, 2019 5043, 2020 4975, 2021 4813, 2022 5090, 2023 4829, 2024 4925, 2025 4133, 2026 4602
+
+Training cells: 570,000 from 19 towns and two years; WorldCover cropland share among them 12.1%
+
+CHECKS on the classifier (area under the curve; 0.5 = no skill, 1 = perfect)
+  towns held out (four folds): 0.815, 0.812, 0.875, 0.740
+  trained on 2020, tested on 2021: 0.817; predicted share 0.071 against WorldCover 0.127
+  trained on 2021, tested on 2020: 0.821; predicted share 0.159 against WorldCover 0.114
+  town-ring-years 2020-21: correlation of predicted cropland share with WorldCover's share 0.97
+
+Town-ring-years dropped for less than 80% clear cells: town_0_2km 0 of 190, near_2_5km 0 of 190, mid_5_10km 0 of 190, far_10_15km 0 of 190
+  by year (any ring): 2017 0, 2018 0, 2019 0, 2020 0, 2021 0, 2022 0, 2023 0, 2024 0, 2025 0, 2026 0
+
+PREDICTED CROPLAND SHARE, mean over towns, by group, ring and year
+  town_0_2km
+    year    2017   2018   2019   2020   2021   2022   2023   2024   2025   2026
+    group                                                                      
+    kept   0.118  0.150  0.151  0.164  0.194  0.191  0.087  0.171  0.116  0.156
+    left   0.060  0.034  0.070  0.090  0.055  0.169  0.044  0.140  0.107  0.066
+    index (2018-19 = 100) group                                                                     
+    index (2018-19 = 100) kept    78.0  100.0  100.0  109.0  129.0  127.0  58.0  114.0   77.0  104.0
+    index (2018-19 = 100) left   115.0   65.0  135.0  174.0  106.0  325.0  84.0  270.0  205.0  126.0
+  near_2_5km
+    year    2017   2018   2019   2020   2021   2022   2023   2024   2025   2026
+    group                                                                      
+    kept   0.134  0.159  0.168  0.214  0.250  0.238  0.104  0.217  0.142  0.201
+    left   0.061  0.038  0.080  0.113  0.061  0.202  0.048  0.180  0.141  0.106
+    index (2018-19 = 100) group                                                                    
+    index (2018-19 = 100) kept    82.0  97.0  103.0  131.0  153.0  146.0  64.0  133.0   87.0  123.0
+    index (2018-19 = 100) left   103.0  64.0  136.0  192.0  103.0  343.0  82.0  305.0  238.0  179.0
+  mid_5_10km
+    year    2017   2018   2019   2020   2021   2022   2023   2024   2025   2026
+    group                                                                      
+    kept   0.094  0.115  0.129  0.149  0.195  0.203  0.080  0.177  0.110  0.137
+    left   0.055  0.045  0.064  0.105  0.051  0.206  0.051  0.177  0.133  0.126
+    index (2018-19 = 100) group                                                                    
+    index (2018-19 = 100) kept    77.0  94.0  106.0  122.0  159.0  166.0  66.0  145.0   90.0  112.0
+    index (2018-19 = 100) left   101.0  83.0  117.0  192.0   93.0  376.0  93.0  324.0  242.0  230.0
+  far_10_15km
+    year    2017   2018   2019   2020   2021   2022   2023   2024   2025   2026
+    group                                                                      
+    kept   0.082  0.107  0.110  0.132  0.168  0.182  0.073  0.152  0.102  0.122
+    left   0.049  0.046  0.056  0.078  0.046  0.177  0.042  0.150  0.103  0.114
+    index (2018-19 = 100) group                                                                   
+    index (2018-19 = 100) kept   76.0  99.0  101.0  121.0  155.0  167.0  67.0  140.0   94.0  113.0
+    index (2018-19 = 100) left   96.0  90.0  110.0  153.0   91.0  347.0  83.0  294.0  203.0  224.0
+
+TOWN BY TOWN: log change in cropland share from 2018-19 to 2020-22 and to 2023-26
+(a town needs both base years and at least two years in the later period)
+  town_0_2km
+    2017 to 2018-19 (before):  left -0.30 (n=9), kept +0.39 (n=10), gap -0.68 (se 0.40)
+    2018-19 to 2020-22:        left +0.78 (n=9), kept -0.00 (n=10), gap +0.78 (se 0.32)
+      left towns that stayed lost only: left +0.71 (n=6), kept -0.00 (n=10), gap +0.71 (se 0.42)
+    2018-19 to 2023-26:        left +0.50 (n=9), kept -0.11 (n=10), gap +0.61 (se 0.31)
+      left towns that stayed lost only: left +0.34 (n=6), kept -0.11 (n=10), gap +0.45 (se 0.43)
+  near_2_5km
+    2017 to 2018-19 (before):  left -0.34 (n=9), kept +0.24 (n=10), gap -0.59 (se 0.38)
+    2018-19 to 2020-22:        left +0.86 (n=9), kept +0.24 (n=10), gap +0.62 (se 0.28)
+      left towns that stayed lost only: left +0.75 (n=6), kept +0.24 (n=10), gap +0.51 (se 0.30)
+    2018-19 to 2023-26:        left +0.76 (n=9), kept +0.18 (n=10), gap +0.58 (se 0.35)
+      left towns that stayed lost only: left +0.61 (n=6), kept +0.18 (n=10), gap +0.43 (se 0.46)
+  mid_5_10km
+    2017 to 2018-19 (before):  left +0.04 (n=9), kept +0.23 (n=10), gap -0.19 (se 0.26)
+    2018-19 to 2020-22:        left +0.55 (n=9), kept +0.34 (n=10), gap +0.21 (se 0.26)
+      left towns that stayed lost only: left +0.23 (n=6), kept +0.34 (n=10), gap -0.10 (se 0.25)
+    2018-19 to 2023-26:        left +0.54 (n=9), kept +0.15 (n=10), gap +0.39 (se 0.30)
+      left towns that stayed lost only: left +0.19 (n=6), kept +0.15 (n=10), gap +0.04 (se 0.30)
+  far_10_15km
+    2017 to 2018-19 (before):  left +0.09 (n=9), kept +0.20 (n=10), gap -0.11 (se 0.31)
+    2018-19 to 2020-22:        left +0.57 (n=9), kept +0.28 (n=10), gap +0.29 (se 0.26)
+      left towns that stayed lost only: left +0.32 (n=6), kept +0.28 (n=10), gap +0.04 (se 0.29)
+    2018-19 to 2023-26:        left +0.52 (n=9), kept +0.13 (n=10), gap +0.39 (se 0.30)
+      left towns that stayed lost only: left +0.19 (n=6), kept +0.13 (n=10), gap +0.06 (se 0.34)
+
+EACH TOWN: cropland share 2018-19, 2020-22, 2023-26, by ring
+  kept  Baga          town 0.04 0.03 0.07   near 0.03 0.03 0.05   mid 0.02 0.02 0.02   far 0.01 0.01 0.02
+  kept  Cross Kauwa   town 0.06 0.03 0.03   near 0.02 0.02 0.04   mid 0.01 0.02 0.04   far 0.02 0.02 0.04
+  kept  Damasak       town 0.20 0.22 0.13   near 0.20 0.25 0.16   mid 0.12 0.17 0.11   far 0.07 0.13 0.08
+  kept  Damboa        town 0.19 0.32 0.16   near 0.29 0.56 0.28   mid 0.20 0.33 0.17   far 0.13 0.20 0.11
+  kept  Gamboru       town 0.06 0.06 0.06   near 0.13 0.14 0.17   mid 0.13 0.14 0.14   far 0.12 0.15 0.13
+  kept  Malam Fatori  town 0.05 0.03 0.03   near 0.05 0.03 0.04   mid 0.05 0.03 0.03   far 0.02 0.01 0.02
+  kept  Monguno       town 0.03 0.04 0.04   near 0.02 0.08 0.07   mid 0.02 0.08 0.06   far 0.04 0.07 0.06
+  kept  Ngamdu        town 0.43 0.57 0.39   near 0.55 0.78 0.55   mid 0.43 0.67 0.48   far 0.40 0.64 0.44
+  kept  Ngwom         town 0.37 0.43 0.34   near 0.22 0.30 0.22   mid 0.12 0.22 0.14   far 0.16 0.21 0.15
+  kept  Rann          town 0.08 0.10 0.08   near 0.13 0.15 0.09   mid 0.13 0.14 0.08   far 0.13 0.14 0.08
+  left  Arege         town 0.01 0.01 0.01   near 0.01 0.01 0.01   mid 0.02 0.01 0.02   far 0.03 0.02 0.02
+  left  Gajiram       town 0.16 0.20 0.25   near 0.19 0.25 0.29   mid 0.07 0.19 0.22   far 0.06 0.10 0.10
+  left  Gashigar      town 0.01 0.04 0.04   near 0.00 0.03 0.03   mid 0.01 0.02 0.03   far 0.02 0.03 0.03
+  left  Gubio         town 0.03 0.14 0.10   near 0.03 0.22 0.19   mid 0.04 0.23 0.25   far 0.04 0.19 0.23
+  left  Gudumbali     town 0.05 0.09 0.03   near 0.03 0.04 0.01   mid 0.04 0.03 0.02   far 0.04 0.03 0.02
+  left  Kareto Town   town 0.01 0.04 0.01   near 0.01 0.03 0.03   mid 0.02 0.05 0.05   far 0.02 0.06 0.06
+  left  Kirenawa      town 0.04 0.06 0.03   near 0.06 0.08 0.05   mid 0.10 0.09 0.06   far 0.13 0.12 0.08
+  left  Kukawa        town 0.02 0.03 0.03   near 0.02 0.03 0.03   mid 0.02 0.03 0.03   far 0.02 0.04 0.04
+  left  Magumeri      town 0.13 0.34 0.30   near 0.20 0.45 0.41   mid 0.17 0.42 0.42   far 0.12 0.32 0.34
+
+DISTANCE PROFILE: cropland share by distance from the town centre, mean over towns
+  band             0-2    2-3    3-5    5-7   7-10  10-15
+  group per                                              
+  kept  2018-19  0.133  0.177  0.160  0.139  0.115  0.109
+        2020-22  0.162  0.237  0.233  0.205  0.173  0.161
+        2023-26  0.119  0.173  0.164  0.139  0.121  0.112
+  left  2018-19  0.049  0.061  0.058  0.054  0.055  0.051
+        2020-22  0.096  0.127  0.125  0.125  0.119  0.101
+        2023-26  0.080  0.120  0.118  0.123  0.121  0.103
+
+GREENNESS AT THE PEAK OF THE SEASON (higher of September and October), 5-15 km, mean over towns: a rough check on rainfall
+  year    2017   2018   2019   2020   2021   2022   2023   2024   2025   2026
+  group                                                                      
+  kept   0.462  0.469  0.476  0.576  0.508  0.587  0.467  0.552  0.515  0.455
+  left   0.363  0.365  0.405  0.534  0.471  0.551  0.351  0.542  0.482  0.347
+
+READING (written by hand after the run)
+  - The imagery is not the constraint. Every town has a clear composite in every window and year.
+  - The cropland measure is weak. The classifier separates WorldCover cropland from the rest only
+    moderately (0.74 to 0.88 with towns held out, 0.82 from one year to the other), and its level
+    is off when moved across years (0.07 predicted against 0.13 mapped; 0.16 against 0.11).
+    WorldCover's own two maps disagree: Gubio's box is 21% cropland in the 2020 map and 3% in 2021.
+  - Predicted cropland follows rainfall. It is high in the green years (2020, 2022, 2024) and low in
+    2023, in both groups. Around left towns it swings between 0.05 and 0.21 from one year to the next.
+  - Towns the army left had little cropland to begin with: 5% of land within 15 km in 2018-19
+    against 13% around kept towns. Six of the nine are at 5% or less. These are dry, pastoral or lake-side
+    places. Changes measured on so small a base are mostly noise.
+  - Within 5 km, cropland rises around left towns relative to kept towns after 2019 (+0.6 to +0.8
+    log points, se about 0.3). The gap before 2019 was as large with the opposite sign (-0.6 to
+    -0.7, se 0.4), and the rise comes from Gubio, Magumeri and Gajiram, where troops went back.
+  - For the six towns that stayed lost, the gap at 5-15 km is between -0.10 and +0.06 (se 0.25 to
+    0.34). Farming around them did neither visibly worse nor better than around garrison towns.
+  - The distance profile keeps its shape: cropland peaks 2-5 km from the centre and falls off
+    further out, before and after 2019, in both groups. No sign of farming being pulled inside a
+    perimeter around garrison towns.
+  - Verdict: no support, and the test is weak. Three things limit it: a provisional list of 19
+    towns, left towns with almost no rain-fed farming, and a cropland label that follows rain.
+    The first is the binding one. Without the army's actual list of camps closed and kept, and
+    their dates, a better cropland map would not rescue the comparison.

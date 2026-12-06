@@ -1,0 +1,59 @@
+SUPER CAMPS: LAND GREEN IN THE DRY SEASON (March-April), percent of cells with greenness index above 0.35
+Exploratory, added after script 02. Town lists provisional.
+
+within 5 km of the town
+  year         group  2017  2018  2019  2020  2021  2022  2023  2024  2025  2026
+  town                                                                          
+  Baga          kept   9.4  14.1   9.2  18.1  20.8  18.1  22.5  14.0  53.1   9.3
+  Cross Kauwa   kept   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.1   0.0
+  Damasak       kept   1.2   4.6   3.7   3.4   7.8   3.8   8.8   4.4  17.6   5.9
+  Damboa        kept   0.0   0.2   0.7   0.4   0.1   1.1   0.3   0.6   1.5   1.3
+  Gamboru       kept   0.0   0.0   0.0   0.0   0.1   0.0   0.3   0.0   0.2   0.3
+  Malam Fatori  kept   7.2   8.4   4.4  10.2  20.2  11.3  25.1  12.1  69.5  19.8
+  Monguno       kept   0.0   0.1   0.1   0.1   0.1   0.2   0.3   0.1   1.5   0.6
+  Ngamdu        kept   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.1  11.5   0.1
+  Ngwom         kept   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.1   0.0
+  Rann          kept   0.0   0.0   0.0   3.1   7.7   0.0  13.3   0.0   3.5   7.2
+  Arege         left   0.0   0.0   0.0   0.3   0.5   0.6   1.4   0.2   2.0   1.4
+  Gajiram       left   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0
+  Gashigar      left   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.1   0.0
+  Gubio         left   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   1.3   0.0
+  Gudumbali     left   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0
+  Kareto Town   left   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0
+  Kirenawa      left   0.6   0.4   1.5   1.4   3.2   2.5   2.7   1.8   3.3   3.9
+  Kukawa        left   0.0   0.0   0.0   0.1   0.1   0.0   0.1   0.0   0.3   0.1
+  Magumeri      left   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   1.0   0.0
+
+within 15 km of the town
+  year         group  2017  2018  2019  2020  2021  2022  2023  2024  2025  2026
+  town                                                                          
+  Baga          kept  39.9  46.0  43.2  45.6  42.1  44.1  47.7  45.5  73.8  46.7
+  Cross Kauwa   kept   0.1   0.1   0.0   0.0   0.1   0.1   0.1   0.0   0.9   0.2
+  Damasak       kept   0.8   2.9   3.3   4.1   9.4   4.7  10.4   5.7  14.0   6.5
+  Damboa        kept   0.0   0.1   0.3   0.3   0.1   0.4   0.4   0.5   1.1   0.7
+  Gamboru       kept   0.1   0.1   0.1   1.0   1.1   0.0   1.9   0.0   2.5   0.5
+  Malam Fatori  kept  23.7  24.7  22.0  26.2  36.7  28.6  34.9  23.2  55.3  18.8
+  Monguno       kept   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.3   0.1
+  Ngamdu        kept   0.0   0.0   0.0   0.0   0.0   0.0   0.1   0.0  17.9   0.0
+  Ngwom         kept   0.7   1.5   1.5   1.7   2.6   2.6   3.1   2.5   4.5   2.9
+  Rann          kept   0.0   0.1   0.0   3.4   3.8   0.0  10.6   0.2   5.4   6.2
+  Arege         left   2.7   3.1   2.7   4.1   6.5   7.3   8.7   9.7  18.4  12.3
+  Gajiram       left   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   1.1   0.0
+  Gashigar      left   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.3   0.0
+  Gubio         left   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   2.1   0.0
+  Gudumbali     left   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0
+  Kareto Town   left   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0
+  Kirenawa      left   0.7   0.2   1.1   1.3   3.1   1.1   3.0   1.0   4.7   2.0
+  Kukawa        left   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.5   0.1
+  Magumeri      left   0.0   0.0   0.0   0.0   0.0   0.0   0.0   0.0   4.8   0.0
+
+READING (written by hand after the run)
+  - 2025 is high everywhere, including places with no water. The March-April 2025 composites differ
+    from other years (the short-wave check in cropland_first_look.txt also dips in 2025), so 2025
+    should not be read.
+  - Only six towns have any dry-season green: Baga, Malam Fatori and Arege on the Lake Chad side,
+    Damasak on the Komadugu Yobe river, Kirenawa and Rann on the flood plain.
+  - Arege (army left) rises steadily, from 3% of land within 15 km in 2017-19 to 7-12% in 2022-26.
+    Damasak (army kept) also rises, from 1-3% to 5-10%. Malam Fatori and Baga (kept) are flat.
+  - That is one town on each side moving the same way. Lake level and river flow are not controlled.
+    It does not separate towns the army left from towns it kept.
