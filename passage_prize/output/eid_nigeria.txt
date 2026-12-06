@@ -1,0 +1,55 @@
+NIGERIA: abductions around Eid al-Adha, 2011 - 19 May 2025 (ACLED)
+   Eid al-Adha moved from 06 Nov 2011 to 6 Jun 2025 over the sample. Most abductions are from 2018 on, when Eid ran from 21 Aug back to 6 Jun,
+   so in the years that carry the data Eid always fell in the rainy season. Week-of-year effects are identified, but only from an 11-day shift a year.
+
+1. PRE-EID WINDOW (weeks -8 to -1) against other weeks of the same year and season
+   series                                                     change     log (s.e.)        t   events in window
+   Road abductions, tiers A and B                               +97%   +0.68 (0.15)   t=+4.5     176 of   901   detectable at 80% power: -35% / +53%
+   Road abductions, all tiers                                   +50%   +0.40 (0.11)   t=+3.7     278 of  1494   detectable at 80% power: -27% / +36%
+   Abductions mentioning traders, cattle, rams or markets        +0%   +0.00 (0.35)   t=+0.0      48 of   235   detectable at 80% power: -63% / +169%
+   All other abductions                                          +3%   +0.03 (0.06)   t=+0.4     955 of  5873   detectable at 80% power: -16% / +20%
+   Attacks on civilians without abduction                       +10%   +0.09 (0.05)   t=+1.7    1460 of  8592   detectable at 80% power: -14% / +16%
+
+2. CORRIDOR SPLIT: within 25 km of the three livestock highways (fixed in advance) against everywhere else
+   Livestock highways: Kano-Kaduna-Abuja-Lokoja; Maiduguri-Potiskum-Bauchi-Jos; Sokoto-Kontagora-Ilorin-Ibadan-Lagos
+   Road abductions, all tiers, on the livestock highways        +52%   +0.42 (0.31)   t=+1.3      43 of   202   detectable at 80% power: -58% / +137%
+   Road abductions, all tiers, elsewhere                        +49%   +0.40 (0.12)   t=+3.3     235 of  1292   detectable at 80% power: -29% / +41%
+      difference, highways minus elsewhere                       +2%   +0.02 (0.34)   t=+0.1
+   All abductions, on the livestock highways                    -20%   -0.22 (0.14)   t=-1.5     150 of   945   detectable at 80% power: -33% / +50%
+   All abductions, elsewhere                                     +7%   +0.07 (0.07)   t=+1.0     853 of  5163   detectable at 80% power: -18% / +22%
+      difference, highways minus elsewhere                      -25%   -0.29 (0.15)   t=-1.9
+
+3. PLACEBO WINDOWS (road abductions, all tiers; then all abductions on the livestock highways)
+   Eid al-Fitr, weeks -8 to -1: road abductions, all tiers       -4%   -0.04 (0.13)   t=-0.3     208 of  1494   detectable at 80% power: -30% / +42%
+   Eid al-Fitr, weeks -8 to -1: all abductions on livestock highways    +7%   +0.07 (0.14)   t=+0.5     133 of   945   detectable at 80% power: -33% / +49%
+   Christmas (fixed date, so description only: events per day in the eight weeks before 25 Dec against the rest of the same year)
+      road abductions, all tiers                              1.18 times the rate in the rest of the year
+      all abductions on livestock highways                    1.23 times the rate in the rest of the year
+
+4. WITHOUT 2023 (cash shortage and elections)
+   Road abductions, all tiers                                   +58%   +0.46 (0.12)   t=+3.8     235 of  1219   detectable at 80% power: -28% / +40%
+   All other abductions                                          +3%   +0.03 (0.07)   t=+0.4     803 of  4859   detectable at 80% power: -18% / +21%
+   All abductions: highways minus elsewhere                     -31%   -0.37 (0.17)   t=-2.2
+
+5. HOW MUCH THE ROAD-ABDUCTION RESULT LEANS ON THE SEASONAL ADJUSTMENT (road abductions, all tiers)
+   year effects only (no season)                                +14%   +0.13 (0.07)
+   year and week-of-year effects (main model)                   +50%   +0.40 (0.11)
+   year-by-quarter and week-of-year effects                     +61%   +0.48 (0.15)
+   main model, 2018 on only                                     +54%   +0.43 (0.11)
+   Raw rate in the window over the rate in the rest of the same year: 2019 1.26; 2020 0.98; 2021 1.27; 2022 1.05; 2023 1.02; 2024 1.10
+   Eid date moved by a number of weeks (log change): -24: -0.13  -20: -0.07  -16: -0.15  -12: -0.22  -8: +0.06  -4: +0.13  +0: +0.40  +4: +0.04  +8: -0.33  +12: -0.12  +16: +0.21  +20: +0.11  +24: -0.08
+   Of 16 false dates ten or more weeks away, 0 give a t-statistic as large as the true date's (3.7); the largest is 1.8
+   Reading: the raw rise is small (between -2% and +27% a year in 2019-24). The +50% appears once the season is taken out, because the window fell in
+   the rainy months, when road abductions are otherwise low. Eid stayed between June and August in every year with real counts, so this
+   rests on seven or eight years and an 11-day shift a year.
+
+6. WEEK BY WEEK, all abductions (log change, s.e., events)
+   week          -8     -7     -6     -5     -4     -3     -2     -1      0      1      2      3      4
+   highways   +0.08  -0.22  -0.30  -0.47  -0.32  -0.21  -0.25  -0.24  -1.25  -0.43  -0.13  -0.49  -0.37
+     s.e.      0.22   0.33   0.23   0.25   0.22   0.26   0.25   0.23   0.34   0.31   0.31   0.31   0.23
+     events      22     16     17     16     19     20     20     20      7     15     21     14     15
+   elsewhere  -0.03  +0.04  +0.14  -0.13  +0.19  +0.24  +0.04  -0.03  -0.40  -0.28  -0.15  +0.19  +0.09
+     s.e.      0.11   0.11   0.12   0.13   0.12   0.10   0.13   0.12   0.13   0.13   0.14   0.12   0.11
+     events      98    105    116     93    135    129     91     86     61     72     82    114    105
+   road abductions, all tiers  +0.47  +0.53  +0.44  +0.25  +0.44  +0.38  +0.12  +0.36  +0.09  -0.14  -0.11  +0.15  -0.16
+     events                       42     43     38     32     39     33     22     29     25     21     21     30     24

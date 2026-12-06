@@ -1,0 +1,4 @@
+UCDP Georeferenced Event Dataset 26.1, rows with country == Somalia, columns unchanged.
+Source: https://ucdp.uu.se/downloads/ged/ged261-csv.zip (downloaded 6 Dec 2026)
+Rows: 7232  Dates: 1989-01-01 to 2025-12-31
+Cite: Davies, Pettersson, Sollenberg & Oberg (2026) and Sundberg & Melander (2013).

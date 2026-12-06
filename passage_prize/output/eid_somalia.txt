@@ -1,0 +1,43 @@
+SOMALIA: deadly violence around Eid al-Adha, UCDP GED 26.1 (ACLED not available here)
+   7232 events, 1989 to 2025; located to within about 25 km and dated to within a week: 5978
+
+1. CHECKPOINT EVENTS: what UCDP can and cannot show
+   Events whose text mentions a checkpoint, roadblock, toll, tax or extortion: 171 of 7232
+   By year: 1996 1; 2001 1; 2003 5; 2010 13; 2011 6; 2012 1; 2013 3; 2014 14; 2015 9; 2016 22; 2017 18; 2018 16; 2019 11; 2020 10; 2021 14; 2022 8; 2023 5; 2024 7; 2025 7
+   Before 2010: 7. During the 2000-09 Saudi ban: 6. So the first ban cannot be used with checkpoint events, and tiers A and B cannot be told apart from headlines.
+   A sample of 100 notes (50 that mention a checkpoint, 50 that do not) is in output/somalia_notes_sample.csv for checking.
+
+2. CORRIDORS (fixed in advance; within 25 km)
+   Livestock: Hargeisa-Berbera; Burao-Sheikh-Berbera; Galkayo-Garowe-Bosaso; Beledweyne-Galkayo; Feeders: Tog Wajaale-Hargeisa-Burao-Las Anod-Garowe, Galkayo-Goldogob; Feeder: Galkayo-Goldogob
+   Other: Mogadishu-Afgoye-Baidoa; Mogadishu-Barawe-Kismayo (events within 15 km of central Mogadishu left out)
+   Events 1997-2025: livestock corridors 487, other corridors 1385, of which mention a checkpoint: 13 and 28
+   Livestock corridors by five years: 2000-2004: 27; 2005-2009: 65; 2010-2014: 128; 2015-2019: 135; 2020-2024: 116; 2025-2025: 16
+   Other corridors by five years:     1995-1999: 40; 2000-2004: 47; 2005-2009: 96; 2010-2014: 270; 2015-2019: 473; 2020-2024: 372; 2025-2025: 87
+
+3. PRE-EID WINDOW (weeks -8 to -1), all deadly events, Poisson with year and week-of-year effects
+   series                                                     change     log (s.e.)        t   events in window
+   Livestock corridors                                          +21%   +0.19 (0.13)   t=+1.4      80 of   487   detectable at 80% power: -31% / +45%
+   Other corridors                                               +7%   +0.07 (0.09)   t=+0.7     223 of  1385   detectable at 80% power: -23% / +30%
+      difference, livestock minus other                         +13%   +0.12 (0.16)   t=+0.7
+   Placebo, Eid al-Fitr: livestock corridors                     +5%   +0.05 (0.15)   t=+0.3      69 of   487   detectable at 80% power: -34% / +50%
+   Checkpoint mentions, anywhere in Somalia                     +27%   +0.24 (0.23)   t=+1.1      31 of   157   detectable at 80% power: -47% / +90%
+
+4. BAN YEARS AND HAJJ RESTRICTIONS (livestock corridors; pre-Eid window interacted with the period)
+   Full ban = Eid seasons 1998-1999 and 2001-2009. The ban from 2016 was suspended for the Hajj season on some accounts, so 2017-2019
+   are shown separately and are not a clean test. 2020-2021 = Hajj closed to foreign pilgrims.
+   full ban (1998-99, 2001-09)              pre-Eid in other years -0.05 (0.15); extra in these years +0.86 (0.31); events in the window in these years: 28
+   second ban, Hajj exemptions (2017-19)    pre-Eid in other years +0.20 (0.14); extra in these years -0.09 (0.34); events in the window in these years: 13
+   Hajj restricted (2020-21)                pre-Eid in other years +0.16 (0.14); extra in these years +0.32 (0.41); events in the window in these years: 9
+   The full-ban years show MORE violence before Eid, the opposite of the prediction, but on 28 events. I have not checked which episodes
+   they are; with so few, a single outbreak of fighting that happened to fall before Eid could produce this. Not a test of the idea.
+   Checkpoint study (Rift Valley Institute, IPIS, DIIS; report October 2023, maps dated 20 December 2023; 204 checkpoints): the report and
+   map pages are not reachable from this environment, and no dataset download link was found in a search. Nothing was saved.
+
+5. WEEK BY WEEK (log change, s.e., events)
+   week           -8     -7     -6     -5     -4     -3     -2     -1      0      1      2      3      4
+   livestock   +0.03  +0.64  +0.15  -0.29  +0.60  -0.17  +0.02  +0.13  +0.02  +0.37  +0.13  +0.31  +0.22
+     s.e.       0.37   0.26   0.34   0.40   0.27   0.38   0.29   0.35   0.36   0.31   0.36   0.29   0.29
+     events        8     16      9      6     15      7      9     10      9     13     10     13     12
+   other       -0.16  -0.30  +0.03  +0.18  +0.13  +0.17  +0.22  +0.15  +0.32  -0.13  +0.05  +0.26  +0.13
+     s.e.       0.19   0.29   0.21   0.19   0.23   0.20   0.23   0.23   0.16   0.20   0.21   0.18   0.20
+     events       22     19     26     31     30     31     33     31     38     24     28     35     31
