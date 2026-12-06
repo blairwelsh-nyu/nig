@@ -1,0 +1,70 @@
+LAGOS: BUILDINGS CLEARED, 2016-2023, FROM YEARLY BUILDING MAPS (first look, descriptive)
+Grid 7265 x 1469 cells of 25 m. Cells inside Lagos State with data in all eight years: 6,046,739 of 6,046,739 (100%)
+Built area (cells with built share 0.25 or more), hectares, by year: 2016 44,994, 2017 45,928, 2018 47,677, 2019 49,237, 2020 49,949, 2021 52,250, 2022 55,584, 2023 56,760
+
+Cleared area by year pair (hectares): all cleared cells / in clusters of 0.5 ha or more / number of clusters / share of built area
+  2016-2017:     763 /     12 /    9 / 0.03%
+  2017-2018:     198 /      8 /    9 / 0.02%
+  2018-2019:     133 /     15 /   15 / 0.03%
+  2019-2020:     221 /     44 /   26 / 0.09%
+  2020-2021:     112 /      9 /   13 / 0.02%
+  2021-2022:     146 /     20 /   18 / 0.04%
+  2022-2023:     393 /     33 /   38 / 0.06%
+  (the last pair, 2022-2023, has no later year to confirm that the land stayed cleared, so it is not comparable)
+
+Ten largest clusters, for checking against known clearances
+  2019-2020    8.2 ha  6.4252N 3.5149E  Eti-Osa
+  2019-2020    6.8 ha  6.6434N 3.3017E  Agege
+  2021-2022    5.9 ha  6.4760N 4.0015E  Ibeju-Lekki
+  2019-2020    5.6 ha  6.4381N 3.3477E  Apapa
+  2016-2017    4.8 ha  6.4491N 3.4868E  Eti-Osa
+  2019-2020    3.2 ha  6.4076N 3.3922E  Eti-Osa
+  2021-2022    2.6 ha  6.4514N 3.5593E  Eti-Osa
+  2018-2019    2.2 ha  6.4267N 4.0095E  Ibeju-Lekki
+  2019-2020    2.2 ha  6.4122N 4.2242E  Epe
+  2022-2023    2.0 ha  6.4360N 3.5095E  Eti-Osa
+
+Known clearances: cleared hectares within 1.5 km of the site, by year pair (site coordinates approximate, from memory)
+  Otodo Gbame (cleared Nov 2016 to Apr 2017): 2016-2017 5.4 ha
+  Tarkwa Bay (cleared Jan 2020): 2019-2020 6.0 ha
+  Ilubirin (cleared 2016-17): 2019-2020 0.8 ha, 2020-2021 0.6 ha, 2022-2023 0.5 ha
+  Oworonshoki waterfront (cleared from Jul 2023): nothing detected
+
+LGA names not matched to the vote table: []
+
+By LGA: Labour share of the Labour + APC vote (Feb 2023, Wikipedia), built hectares, cleared share of built area
+per year 2016-2022, and cleared share 2022-2023
+  AmuwoOdofin         0.81    3,416 ha   0.027%   0.097%
+  Eti-Osa             0.73    3,944 ha   0.123%   0.100%
+  Ojo                 0.65    3,034 ha   0.000%   0.000%
+  Oshodi/Isolo        0.65    1,622 ha   0.012%   0.000%
+  Ikeja               0.59    2,382 ha   0.047%   0.311%
+  Ajeromi/Ifelodun    0.58      573 ha   0.047%   0.082%
+  Kosofe              0.56    2,059 ha   0.015%   0.041%
+  Alimosho            0.53    6,881 ha   0.000%   0.000%
+  Shomolu             0.51    1,015 ha   0.000%   0.000%
+  Surulere            0.49    1,896 ha   0.005%   0.024%
+  Mainland            0.48    1,088 ha   0.049%   0.155%
+  Ifako/Ijaye         0.41    1,950 ha   0.016%   0.023%
+  Ibeju-Lekki         0.41    1,894 ha   0.133%   0.207%
+  Ikorodu             0.37    7,417 ha   0.004%   0.014%
+  Mushin              0.36      965 ha   0.025%   0.000%
+  Apapa               0.33    1,193 ha   0.199%   0.155%
+  Agege               0.31      999 ha   0.121%   0.000%
+  Badagry             0.26    3,622 ha   0.011%   0.012%
+  Epe                 0.15    1,303 ha   0.105%   0.084%
+  LagosIsland         0.10    1,086 ha   0.085%   0.095%
+
+Correlation across 20 LGAs of Labour share with the 2016-2022 cleared rate: -0.32; with the 2022-2023 rate: +0.06
+Without Ibeju-Lekki and Ifako-Ijaiye (identical rows on Wikipedia, so one is wrong): -0.33 and +0.08
+
+READING (written by hand after the run)
+  - The yearly building maps do register clearances. Two known ones appear in the right year:
+    Otodo Gbame (2016-17) and Tarkwa Bay (2019-20). The area detected is smaller than the sites were,
+    so the measure is conservative.
+  - 128 clusters of 0.5 ha or more in seven years, 141 ha in all. That is thin for a ward-level design.
+  - The maps stop on 30 June 2023. The clearances that followed the 2023 election are not in them.
+  - The LGA comparison says nothing either way: 20 units, and the correlation with Labour share is
+    -0.32 before 2022 and +0.06 for 2022-23. Ibeju-Lekki and Ifako-Ijaiye have identical rows in the
+    Wikipedia table, so one of them is wrong.
+  - Site coordinates for the known clearances are approximate and from memory.

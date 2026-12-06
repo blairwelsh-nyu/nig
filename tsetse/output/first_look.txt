@@ -1,0 +1,30 @@
+TSETSE ERADICATION AND HERDER-FARMER VIOLENCE: FIRST LOOK
+Written 6 Dec 2026.
+
+VERDICT
+  Not tested. The idea needs the map of areas cleared of tsetse between 1955 and 1978, and every
+  source that holds it is blocked from this environment (the Edinburgh thesis by Majekodunmi, 2012,
+  which reproduces maps from Davies 1977 and Jordan 1986; FAO's review chapters; journal sites).
+
+WHAT CAN BE SAID WITHOUT THE MAP
+  Herder-related ACLED events, 2000-2024 (3,096 events), by latitude:
+    south of 7N    15%      9-10N          27%
+    7-8N           27%      10-11N          6%
+    8-9N           11%      11-12N          4%
+                            north of 12N    9%
+  By state: Benue 18%, Plateau 16%, Kaduna 10%, Zamfara 6%, Taraba 6%, Nasarawa 5%.
+  Fatalities: 39% fall in the 9-10N band, 27% in 7-8N.
+
+  The campaign is described as a northern one. If the cleared area lies mostly north of 10N, it holds
+  only about a fifth of the events, and the idea would have to work through cattle numbers building up
+  in the north and spilling south later. The band that decides it is 9-10N (Plateau, southern Kaduna,
+  Bauchi), where the thesis says Fulani settled the lowland plains from the 1970s. Whether spray
+  blocks cut through that band is exactly what the map shows. Benue, the single largest state for
+  events, was to my knowledge not part of the campaign; that is from memory and unchecked.
+
+  Sources disagree on the size of the cleared area (about 200,000 km2 in some, far less in an FAO
+  chapter covering 1954-1970), and much of it was later reinfested.
+
+WHAT IS NEEDED
+  The thesis PDF, or scans of the Davies (1977) and Jordan (1986) maps, uploaded here. With a map I
+  would trace the cleared area and compare events just inside and just outside its edge.

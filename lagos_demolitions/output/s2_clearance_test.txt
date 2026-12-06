@@ -1,0 +1,57 @@
+LAGOS: SENTINEL-2 TEST FOR SEEING CLEARANCES (first look)
+  dry season 2019: scenes 20190106 (0% cloud), 20181222 (4% cloud), 20190101 (5% cloud), 20190111 (6% cloud)
+  dry season 2019: share of grid with a clear composite 100%
+  dry season 2021: scenes 20210120 (3% cloud), 20210105 (7% cloud), 20201226 (12% cloud), 20210209 (19% cloud)
+  dry season 2021: share of grid with a clear composite 100%
+  dry season 2023: scenes 20221226 (0% cloud), 20230110 (0% cloud), 20221211 (6% cloud), 20221221 (17% cloud)
+  dry season 2023: share of grid with a clear composite 100%
+  dry season 2026: scenes 20260124 (1% cloud), 20260208 (24% cloud), 20260106 (30% cloud), 20251225 (31% cloud)
+  dry season 2026: share of grid with a clear composite 99%
+
+STEP 1. Clearances known from the building maps: does Sentinel-2 change stand out?
+  seasons 2019 to 2021: cleared cells 643, stable built cells 526,046
+    change in stable built cells: median 0.22, 90th 0.40, 95th 0.50, 99th 0.96
+    change in cleared cells: median 0.42; share above the stable 95th percentile 35%, above the 99th 8%
+  seasons 2021 to 2023: cleared cells 248, stable built cells 599,998
+    change in stable built cells: median 0.16, 90th 0.41, 95th 0.56, 99th 1.26
+    change in cleared cells: median 0.48; share above the stable 95th percentile 43%, above the 99th 4%
+
+STEP 2. Dry season 2023 to dry season 2026, cells built in the June 2023 map
+  cells built in 2023 with a clear composite in both seasons: 960,871
+  99th percentile of change: 2.99 (compare with the stable-cell percentiles above)
+  clusters of 1 ha or more above it: 83, covering 272 ha
+  twenty largest (hectares, centre, LGA, change in greenness):
+     22.6 ha  6.5094N 3.3492E  Surulere         -0.06
+     19.4 ha  6.5075N 3.3309E  Surulere         -0.03
+     16.4 ha  6.4673N 3.3425E  Apapa            -0.01
+     12.1 ha  6.5394N 3.3905E  Shomolu          -0.03
+     11.1 ha  6.4997N 3.3906E  LagosIsland      -0.06
+      9.4 ha  6.6140N 3.3097E  Ikeja            -0.06
+      7.9 ha  6.4470N 3.3344E  Apapa            -0.03
+      7.6 ha  6.5238N 3.3573E  Surulere         -0.04
+      5.9 ha  6.4704N 3.1947E  Ojo              -0.08
+      5.6 ha  6.5821N 3.3032E  Oshodi/Isolo     -0.07
+      5.0 ha  6.4279N 3.4390E  Eti-Osa          -0.08
+      5.0 ha  6.5121N 3.3465E  Surulere         -0.04
+      4.9 ha  6.4832N 3.3757E  Mainland         -0.02
+      4.8 ha  6.4700N 3.3651E  LagosIsland      -0.02
+      4.4 ha  6.4705N 3.3688E  LagosIsland      -0.03
+      4.3 ha  6.4859N 3.3754E  Mainland         -0.06
+      4.2 ha  6.5613N 3.2771E  Alimosho         -0.15
+      4.0 ha  6.4553N 3.3537E  Apapa            -0.04
+      3.9 ha  6.4656N 3.3664E  Apapa            -0.02
+      3.5 ha  6.5059N 3.2935E  AmuwoOdofin      -0.07
+  by LGA, hectares in clusters: Surulere 65, Apapa 38, Mainland 29, AmuwoOdofin 23, LagosIsland 20, Shomolu 19, Alimosho 15, Eti-Osa 15, Oshodi/Isolo 14, Ojo 13, Ikeja 11, Ifako/Ijaye 2,  2, Mushin 1, Ajeromi/Ifelodun 1, Agege 1, Ikorodu 1
+
+READING (written by hand after the run)
+  - Step 1 is the test that matters and Sentinel-2 does not pass it in this simple form. Cleared cells
+    change about twice as much as stable built cells at the median, but only 35-43% of them exceed
+    the 95th percentile of stable cells. With about 600,000 stable built cells and a few hundred
+    cleared ones, a 5% false-alarm rate swamps the true clearances.
+  - Step 2 is therefore not a list of demolitions. The 99th percentile of change for 2023-2026 is
+    about three times that of the earlier pairs, which points to haze or cloud left in the 2026
+    composite (three of its four scenes are 24-31% cloudy). A few clusters sit where clearances were
+    reported in 2025-26 (the Makoko and Otumara waterfronts are near 6.50N 3.39E and 6.48N 3.38E),
+    but I have not confirmed any of them.
+  - To carry the measure past June 2023 would need something better: radar (Sentinel-1), a
+    time-series method on Sentinel-2, or a newer release of the building maps.

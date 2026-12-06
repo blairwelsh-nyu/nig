@@ -1,0 +1,85 @@
+SUPER CAMPS: BUILT AREA AROUND TOWNS THE ARMY LEFT IN 2019 AND TOWNS IT KEPT (first look, descriptive)
+Towns: 9 left, 10 kept. Lists are provisional; see the script header.
+Share of each ring with data in all eight years, by town (town / 2-5 km / 5-15 km):
+  kept  Baga          1.00 1.00 1.00
+  kept  Cross Kauwa   1.00 1.00 1.00
+  kept  Damasak       0.00 0.00 0.18
+  kept  Damboa        1.00 1.00 1.00
+  kept  Gamboru       1.00 1.00 1.00
+  kept  Malam Fatori  0.00 0.00 0.09
+  kept  Monguno       1.00 1.00 1.00
+  kept  Ngamdu        1.00 1.00 1.00
+  kept  Ngwom         1.00 1.00 1.00
+  kept  Rann          1.00 1.00 1.00
+  left  Arege         1.00 0.71 0.71
+  left  Gajiram       1.00 1.00 1.00
+  left  Gashigar      1.00 1.00 0.82
+  left  Gubio         1.00 1.00 1.00
+  left  Gudumbali     1.00 1.00 1.00
+  left  Kareto Town   1.00 1.00 0.86
+  left  Kirenawa      1.00 1.00 1.00
+  left  Kukawa        1.00 1.00 1.00
+  left  Magumeri      1.00 1.00 1.00
+
+town_0_2km: built share, each town indexed to 2019 = 100; median across towns (left n=9, kept n=8)
+  left 2016:   96  2017:  100  2018:   92  2019:  100  2020:   85  2021:   95  2022:   67  2023:   60  
+  kept 2016:   83  2017:   91  2018:   96  2019:  100  2020:  101  2021:  107  2022:  104  2023:  107  
+  pooled (sum over towns), 2019 = 100
+  left 2016:   85  2017:   89  2018:   93  2019:  100  2020:   90  2021:   96  2022:   87  2023:   88  
+  kept 2016:   83  2017:   91  2018:   95  2019:  100  2020:  103  2021:  107  2022:  105  2023:  109  
+  log change 2019-23, left minus kept: -0.86 (se 0.39)
+  log change 2016-19, left minus kept: -0.54 (se 0.40)
+
+near_2_5km: built share, each town indexed to 2019 = 100; median across towns (left n=9, kept n=8)
+  left 2016:   89  2017:   98  2018:   94  2019:  100  2020:   74  2021:   84  2022:   74  2023:  105  
+  kept 2016:   96  2017:   96  2018:  108  2019:  100  2020:   96  2021:  109  2022:  107  2023:  115  
+  pooled (sum over towns), 2019 = 100
+  left 2016:  125  2017:  115  2018:  104  2019:  100  2020:   80  2021:   82  2022:   77  2023:   97  
+  kept 2016:   73  2017:   80  2018:   94  2019:  100  2020:  101  2021:  109  2022:  109  2023:  117  
+  log change 2019-23, left minus kept: -0.69 (se 0.41)
+  log change 2016-19, left minus kept: -0.12 (se 0.37)
+
+hinter_5_15km: built share, each town indexed to 2019 = 100; median across towns (left n=9, kept n=10)
+  left 2016:  117  2017:  120  2018:   92  2019:  100  2020:   72  2021:   86  2022:   71  2023:   91  
+  kept 2016:  106  2017:  106  2018:  101  2019:  100  2020:   89  2021:   93  2022:   82  2023:   95  
+  pooled (sum over towns), 2019 = 100
+  left 2016:  117  2017:  118  2018:   98  2019:  100  2020:   78  2021:   78  2022:   78  2023:   96  
+  kept 2016:  111  2017:  110  2018:  104  2019:  100  2020:   92  2021:   98  2022:   92  2023:  104  
+  log change 2019-23, left minus kept: -0.17 (se 0.18)
+  log change 2016-19, left minus kept: +0.01 (se 0.25)
+
+By town: built share in the town ring (per cent) in 2016, 2019, 2023; hinterland ring in 2019 and 2023
+  kept  Baga          town  3.36  2.88  2.23   hinterland 0.026 0.017
+  kept  Cross Kauwa   town  0.86  0.75  0.49   hinterland 0.042 0.032
+  kept  Damasak       town   nan   nan   nan   hinterland 0.046 0.057
+  kept  Damboa        town  4.33  6.37  7.24   hinterland 0.059 0.052
+  kept  Gamboru       town 10.50 10.40 10.98   hinterland 0.048 0.044
+  kept  Malam Fatori  town   nan   nan   nan   hinterland 0.001 0.004
+  kept  Monguno       town  6.06  9.10 11.01   hinterland 0.008 0.005
+  kept  Ngamdu        town  1.88  1.91  2.06   hinterland 0.061 0.065
+  kept  Ngwom         town  0.05  0.16  0.62   hinterland 0.232 0.270
+  kept  Rann          town  0.31  1.34  1.37   hinterland 0.059 0.056
+  left  Arege         town  0.15  0.01  0.00   hinterland 0.003 0.002
+  left  Gajiram       town  1.04  2.95  3.14   hinterland 0.014 0.011
+  left  Gashigar      town  0.03  0.04  0.04   hinterland 0.032 0.035
+  left  Gubio         town  2.20  2.45  2.82   hinterland 0.050 0.051
+  left  Gudumbali     town  1.11  0.94  0.12   hinterland 0.025 0.018
+  left  Kareto Town   town  0.07  0.17  0.07   hinterland 0.056 0.063
+  left  Kirenawa      town  0.99  0.53  0.04   hinterland 0.010 0.003
+  left  Kukawa        town  1.68  1.62  0.97   hinterland 0.029 0.032
+  left  Magumeri      town  1.09  1.15  1.50   hinterland 0.066 0.060
+
+READING (written by hand after the run)
+  - The data work in Borno: built area tracks what is known (Monguno and Damboa grow, Gudumbali and
+    Kirenawa empty out). Damasak and Malam Fatori have no data in the town ring.
+  - In the town itself, places the army left shrink after 2019 while places it kept go on growing.
+    Pooled over towns the two groups move together from 2016 to 2019, then part by about 20 points.
+    Town by town the gap is -0.86 log points (se 0.39), but the 2016-19 gap is -0.54 (se 0.40), so the
+    town-level comparison is not clean; it leans on very small places such as Arege.
+  - Places where troops are known to have returned (Gubio, Magumeri, Gajiram) kept growing. The fall
+    is in places that stayed lost (Gudumbali, Kirenawa, Kukawa, Arege).
+  - In the hinterland (5-15 km) both groups lose built area after 2019 by similar amounts
+    (-0.17, se 0.18). Buildings show no sign that the countryside did better or worse under ISWAP.
+  - So buildings answer "do people follow the army", which is close to mechanical. The question that
+    matters, whether farming continued where the state left, needs cropland, not buildings.
+  - 19 towns from a provisional list. Not a result.
