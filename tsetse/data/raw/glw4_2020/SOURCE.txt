@@ -1,0 +1,5 @@
+glw4_2020_cattle_nigeria_clip.tif: cattle, FAO Gridded Livestock of the World 2020 (GLW4), 5 arc-minute cells, cut to
+lon 2-15, lat 4-14.5 by scripts/07_other_outcomes.py (negative no-data values set to 0, nothing else changed).
+Full file: gs://fao-gismgr-glw4-2020-data/DATA/GLW4-2020/MAPSET/D-DA/GLW4-2020.D-DA.CTL.tif (public, no account),
+downloaded 6 Dec 2026. The file's own description says "animals per pixel"; the values only make sense as head per km2
+(they sum to 20.7 million head for Nigeria read that way) and are used as such. Check the licence before republishing.

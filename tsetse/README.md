@@ -29,6 +29,12 @@ the cleared area become today's line of herder-farmer conflict?
   files as an argument. Writes `output/better_maps_and_suitability.txt`,
   `data/derived/naisa1979_blocks_belts.geojson`, `bourn1983_belt_classes.geojson`,
   `bourn1983_zone1978.geojson`, `lga_better_maps.csv`.
+- `scripts/07_other_outcomes.py` splits violence by type (farmer-herder clashes, raids, rustling, kidnapping,
+  banditry, jihadist, communal) and looks at other outcomes: cattle (FAO GLW4 2020, clip in
+  `data/raw/glw4_2020/`), child survival by year of birth (DHS 1990 and 2003 birth histories), land cover
+  today (ESA WorldCover 2021), and the two halves of the belt west of Zaria. Needs the unzipped DHS files and
+  the GLW4 cattle file as arguments. Writes `output/other_outcomes.txt`,
+  `data/derived/lga_other_outcomes.csv`, `data/derived/lga_landcover_2021.csv`.
 - `output/first_look.txt` is the earlier note written before the map was in hand.
 
 Status: third look, and the idea is weaker than it was. With the better-placed block map the gap in
@@ -38,5 +44,7 @@ pick out where the fly was inside Nigeria. What does hold is a description: belt
 have about half the population density and about twice the herder-related violence of other LGAs today,
 while belts the programme cleared look like everywhere else. That cannot be read as an effect of
 spraying, because the fly survived where people were few. No source gives a spraying date for each
-block; only period totals (see `data/raw/campaign_maps/SOURCE.txt`). Cluster-level survey values are
-never written to the repo.
+block; only period totals (see `data/raw/campaign_maps/SOURCE.txt`). The earlier violence measure was mostly raids
+attributed to Fulani militia, not farmer-herder clashes; split by type, the belts still infested in
+1980 stand out for banditry, raids and kidnapping (script 07). Cattle, land cover and child survival
+show nothing usable in cross-section. Cluster-level survey values are never written to the repo.

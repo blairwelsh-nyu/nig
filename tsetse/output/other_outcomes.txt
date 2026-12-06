@@ -1,0 +1,118 @@
+TSETSE: OTHER OUTCOMES, AND VIOLENCE BY TYPE (descriptive)
+
+A. VIOLENCE BY TYPE, ACLED 2010-2024
+  Events in the country: herder_any 3,029, farmer_herder 577, raid 1,837, rustling 606, kidnap 3,019, bandit 137, jihadist 6,573, communal 6,367
+  Of the 3,029 'herder-related' events used so far: farmer-herder by the note 577, raids on civilians 1,837, also called bandits 83, kidnappings 137
+
+  Events per 100,000 people, LGAs north of 7.3N, by Bourn's belt class
+    class                 n      herder_any  farmer_herder           raid       rustling         kidnap         bandit       jihadist       communal
+    cleared by programme  34            1.05           0.30           0.51           0.46           1.47           0.04           2.64           5.10
+    faded, no spraying    38            6.26           1.36           3.68           0.36           1.55           0.22           0.20           5.33
+    still there in 1980   23            4.30           0.34           2.82           1.15           5.70           0.78           0.63          22.19
+    never in a belt      388            1.79           0.31           1.11           0.51           1.70           0.08           7.07           3.82
+
+  Regressions (Poisson, population offset, rainfall, Muslim share, state fixed effects, clustered by state; log points)
+    (i) inside blocks A-C, LGAs within 100 km of the A-C edge (Na'isa map)   (ii) belt still there in 1980 against never in a belt, north of 7.3N
+    herder_any     (i) inside -0.31 (0.31) n=117, events  1008    (ii) cleared +0.15 (0.15)  faded +0.34 (0.29)  extant +0.80 (0.35)
+    farmer_herder  (i) inside -0.69 (0.69) n=100, events   118    (ii) cleared +0.43 (0.48)  faded +0.66 (0.27)  extant +0.43 (0.43)
+    raid           (i) inside -0.21 (0.34) n=115, events   673    (ii) cleared -0.12 (0.20)  faded +0.27 (0.30)  extant +0.89 (0.46)
+    rustling       (i) inside -0.72 (0.40) n=112, events   236    (ii) cleared +0.49 (0.58)  faded -0.83 (0.68)  extant -0.02 (0.32)
+    kidnap         (i) inside -0.18 (0.33) n=115, events   731    (ii) cleared +0.32 (0.23)  faded -0.32 (0.31)  extant +0.66 (0.33)
+    bandit         (i) inside -0.27 (0.28) n=61, events    74    (ii) cleared -0.14 (0.52)  faded +1.12 (0.38)  extant +1.46 (0.27)
+    jihadist       (i) inside -0.50 (0.26) n=117, events   263    (ii) cleared -0.84 (0.14)  faded -0.79 (0.39)  extant -0.04 (0.58)
+    communal       (i) inside -0.29 (0.41) n=117, events  2824    (ii) cleared +0.54 (0.16)  faded -0.05 (0.48)  extant +0.89 (0.51)
+
+B. CATTLE (FAO GLW4 2020, modelled)
+  Nigeria total in the grid: 20.7 million head
+  By block (Na'isa): A 40/km2, B 28/km2, C 31/km2, D 33/km2, E 30/km2
+  North of 7.3N, cattle per km2 and per 100 people, by Bourn's belt class
+    cleared by programme n= 34   32.1 per km2    20.7 per 100 people
+    faded, no spraying   n= 38   19.0 per km2    24.4 per 100 people
+    still there in 1980  n= 23   22.4 per km2    29.9 per 100 people
+    never in a belt      n=388   29.1 per km2    16.3 per 100 people
+  log cattle per km2 on belt class (never in a belt = 0), rainfall, Muslim share, state fixed effects: cleared -0.06 (0.04)   vanished -0.03 (0.07)   extant -0.17 (0.09)   n=479
+  extant against cleared: -0.11 (0.10);  same with log people per km2 held fixed: -0.08 (0.11)
+  within 100 km of the A-C edge, log cattle per km2: inside +0.03 (0.05)   n=117
+  within 100 km of the A-C edge, log people per km2: inside -0.10 (0.13)   n=117
+
+C. CHILD SURVIVAL BY YEAR OF BIRTH (DHS 1990 and 2003 birth histories; clusters north of 9N or in a block)
+  Clusters: A 17, BC 78, DE 37, north, no block 107; births 23,286
+  Deaths before age 1 per 1,000 births (number of births in brackets)
+    group                   1960-69        1970-74        1975-79        1980-84        1985-89        1990-94      1995-2002
+    A                   155 (   84)     88 (   91)    126 (  190)     87 (  335)    113 (  363)    110 (  173)    122 (  343)
+    BC                  210 (  200)    134 (  403)    107 (  820)    105 ( 1531)    112 ( 1560)    121 (  874)    107 ( 1666)
+    DE                  204 (  152)    167 (  281)    146 (  527)    142 (  866)    118 (  974)    103 (  388)    117 (  743)
+    north, no block     173 (  404)    121 (  647)    126 ( 1119)    113 ( 1974)    117 ( 2095)    134 ( 1118)    114 ( 2250)
+  Deaths before age 5 per 1,000 births (number of births in brackets)
+    group                   1960-69        1970-74        1975-79        1980-84        1985-89        1990-94      1995-2002
+    A                   429 (   84)    286 (   91)    284 (  190)    287 (  335)    355 (  172)    301 (  173)    278 (  162)
+    BC                  325 (  200)    253 (  403)    226 (  820)    231 ( 1531)    287 (  815)    271 (  874)    261 (  763)
+    DE                  382 (  152)    281 (  281)    260 (  527)    234 (  866)    239 (  410)    229 (  388)    236 (  339)
+    north, no block     337 (  404)    308 (  647)    279 ( 1119)    261 ( 1974)    304 (  971)    289 ( 1118)    262 ( 1052)
+  Difference-in-differences: blocks B and C (cleared mostly 1969-75) against D and E (mostly never cleared), births 1960-2002,
+  cluster and year-of-birth fixed effects, clustered by cluster. Coefficient = change in B and C relative to D and E, against births 1960-69.
+    deaths before age 1 per 1,000: 1970-74 -43 (66)  1975-79 -53 (60)  1980-84 -46 (60)  1985-89 -29 (59)  1990-94 -28 (62)  1995-2002 -53 (62)   n=10985
+      one number (born 1976 or later against born before 1969, clearance years left out): -70 (61)   n=10019
+    deaths before age 5 per 1,000: 1970-74 -1 (80)  1975-79 -3 (75)  1980-84 +41 (76)  1985-89 +7 (79)  1990-94 -13 (80)  1995-2002 -34 (85)   n=8369
+      one number (born 1976 or later against born before 1969, clearance years left out): -5 (78)   n=7403
+  The same, clusters in or near a belt the programme cleared against all other clusters north of 9N or in a block
+    deaths before age 1 per 1,000: -28 (40)   n=20154; clusters in or near a cleared belt: 54
+    deaths before age 5 per 1,000: -56 (53)   n=14844; clusters in or near a cleared belt: 54
+
+D. LAND COVER TODAY (ESA WorldCover 2021), share of land, LGAs north of 7.3N, by Bourn's belt class
+    class                  n    tree   shrub   cropland   built-up   people per km2
+    cleared by programme  34      3%     20%     54%      1%        155
+    faded, no spraying    38      8%     30%     48%      1%         78
+    still there in 1980   23     21%     26%     38%      1%         75
+    never in a belt      388     12%     13%     45%      1%        178
+  Share of land on belt class (never in a belt = 0), rainfall, Muslim share, state fixed effects; last column extant against cleared
+    tree   cleared -0.012 (0.008)   vanished -0.057 (0.021)   extant +0.004 (0.041)   extant-cleared +0.016 (0.040)
+    shrub  cleared +0.046 (0.013)   vanished +0.058 (0.028)   extant +0.091 (0.035)   extant-cleared +0.045 (0.040)
+    crop   cleared -0.052 (0.056)   vanished +0.037 (0.052)   extant -0.094 (0.063)   extant-cleared -0.041 (0.059)
+    built  cleared +0.049 (0.045)   vanished -0.017 (0.016)   extant +0.017 (0.026)   extant-cleared -0.032 (0.057)
+  Within 100 km of the A-C edge (Na'isa map), same controls: tree inside -0.015 (0.013), shrub inside -0.011 (0.030), crop inside +0.069 (0.067), built inside -0.033 (0.025)
+
+E. ONE BELT, TWO HALVES: the belt west of Zaria (Bourn's belt 27). LGAs with 30% or more of their land in the belt, by the larger half.
+  cleared half: n=5 (Giwa [Kad], Igabi [Kad], Kachia [Kad], KadunaNorth [Kad], KadunaSouth [Kad])
+      people per km2 222; cattle per km2 31; tree 10%, shrub 30%, cropland 43%; rain 1201 mm
+      events per 100,000: herder_any 2.4, farmer_herder 0.1, raid 1.6, rustling 1.9, kidnap 4.3, bandit 0.2, jihadist 1.2, communal 19.4
+  extant half: n=7 (BirninGwari [Kad], Chikun [Kad], Dandume [Kat], Faskari [Kat], Funtua [Kat], Sabuwa [Kat], Maru [Zam])
+      people per km2 96; cattle per km2 31; tree 9%, shrub 30%, cropland 44%; rain 1036 mm
+      events per 100,000: herder_any 4.4, farmer_herder 0.1, raid 3.3, rustling 2.4, kidnap 8.7, bandit 0.9, jihadist 1.1, communal 44.8
+
+READING (written by hand after the run)
+  How violence was measured until now
+  - "Herder-related" meant any ACLED event, 2010-2024, with an actor or associated actor named Fulani,
+    pastoralist or herder: 3,029 events. By the event notes only 577 of them (19%) mention farmers,
+    farmland, crops or grazing. 1,837 (61%) are attacks on civilians attributed to "Fulani ethnic
+    militia", which is also how ACLED records much of the north-western raiding. So the measure was
+    mostly raids, not farmer-herder clashes.
+  By type
+  - Belts still infested in 1980 stand out for banditry (+1.46, se 0.27; only 137 events in the country
+    carry the word), raids on civilians (+0.89, se 0.46) and kidnapping (+0.66, se 0.33). They do not
+    stand out for farmer-herder clashes (+0.43, se 0.43) or cattle rustling (-0.02).
+  - Farmer-herder clashes proper are highest in belts that faded without spraying (+0.66, se 0.27),
+    which are Middle Belt farming country. Belts the programme cleared are not different from land
+    never in a belt for any type except communal-militia violence (+0.54, se 0.16).
+  - At the edge of blocks A-C nothing is significant for any type. The nearest are cattle rustling
+    (-0.72, se 0.40) and jihadist violence (-0.50, se 0.26).
+  Cattle
+  - No difference by belt class or at the edge. But this grid is a model that spreads state totals by
+    land cover and climate, so it cannot show a campaign effect within a state. A real test needs
+    counts: the cattle-tax (jangali) returns by district before the campaign and the 1990 aerial
+    livestock survey after it.
+  Child survival
+  - No power. Only 200 births before 1970 in blocks B and C and 152 in D and E. Infant deaths fell 70
+    per 1,000 more in B and C (se 61); under-five deaths show nothing (-5, se 78). Two survey rounds
+    with coordinates are not enough, and no later round reaches back before 1970 for births.
+  Land cover today
+  - Raw: cleared belts are 54% cropland, 3% trees, 155 people per km2; belts still there in 1980 are
+    38% cropland, 21% trees, 75 people per km2. With state fixed effects, rainfall and Muslim share
+    none of the land-cover gaps is significant; only the density gap is (script 06).
+  One belt, two halves
+  - In the belt west of Zaria, the half Bourn draws as cleared (Giwa, Igabi, Kachia, Kaduna North and
+    South) has 222 people per km2, 4.3 kidnappings and 1.6 raids per 100,000. The half still infested
+    in 1980 (Birnin Gwari, Chikun, Dandume, Faskari, Funtua, Sabuwa, Maru) has 96, 8.7 and 3.3. Land
+    cover, cattle and farmer-herder clashes are the same in both. But the cleared half contains
+    Kaduna city, there are 5 and 7 LGAs, and the dividing line is Bourn's guess placed to about 20 km.
+    This is the comparison worth doing properly with a dated map of where spraying stopped.
