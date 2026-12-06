@@ -35,6 +35,10 @@ the cleared area become today's line of herder-farmer conflict?
   today (ESA WorldCover 2021), and the two halves of the belt west of Zaria. Needs the unzipped DHS files and
   the GLW4 cattle file as arguments. Writes `output/other_outcomes.txt`,
   `data/derived/lga_other_outcomes.csv`, `data/derived/lga_landcover_2021.csv`.
+- `scripts/08_nigeria_watch_clashes.py` measures farmer-herder clashes with Nigeria Watch events tagged
+  "cattle grazing" (fatal events, 2006-2026) and repeats the comparisons. The event records are not in the
+  repo (the site's legal notice forbids republishing without consent); `scripts/nigeria_watch/` holds the two
+  small scripts that fetched them from the public pages. Writes `output/nigeria_watch_clashes.txt` only.
 - `output/first_look.txt` is the earlier note written before the map was in hand.
 
 Status: third look, and the idea is weaker than it was. With the better-placed block map the gap in
@@ -47,4 +51,6 @@ spraying, because the fly survived where people were few. No source gives a spra
 block; only period totals (see `data/raw/campaign_maps/SOURCE.txt`). The earlier violence measure was mostly raids
 attributed to Fulani militia, not farmer-herder clashes; split by type, the belts still infested in
 1980 stand out for banditry, raids and kidnapping (script 07). Cattle, land cover and child survival
-show nothing usable in cross-section. Cluster-level survey values are never written to the repo.
+show nothing usable in cross-section. With Nigeria Watch's cleaner
+measure of farmer-herder clashes the edge still shows nothing after controls, and clashes are highest
+in belts that faded without spraying (the Middle Belt), not in cleared or surviving belts (script 08). Cluster-level survey values are never written to the repo.

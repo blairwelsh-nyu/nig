@@ -1,0 +1,74 @@
+TSETSE: FARMER-HERDER CLASHES FROM NIGERIA WATCH (events tagged 'cattle grazing'; fatal events only)
+Events 1,392, deaths 9,051, 2006-2026; placed in an LGA: 1,359 (98%)
+Events by year: 2006 6, 2007 8, 2008 8, 2009 14, 2010 9, 2011 17, 2012 20, 2013 43, 2014 22, 2015 26, 2016 29, 2017 78, 2018 219, 2019 97, 2020 96, 2021 112, 2022 104, 2023 126, 2024 97, 2025 160, 2026 101
+Other causes on the same events: cattle grazing 1392, land issue 1182, crime 150, market issue 4, road accident 4, religious issue 3
+Events by state (top 12): benue 410, plateau 212, nasarawa 101, taraba 68, delta 65, kaduna 64, kogi 37, enugu 37, adamawa 35, fct 32, oyo 30, edo 28
+
+1. HOW IT COMPARES WITH ACLED, across the 774 LGAs (2010-2024 for both)
+  correlation of Nigeria Watch cattle-grazing events with ACLED farmer_herder  0.74   (rank correlation 0.57)
+  correlation of Nigeria Watch cattle-grazing events with ACLED raid           0.86   (rank correlation 0.51)
+  correlation of Nigeria Watch cattle-grazing events with ACLED herder_any     0.86   (rank correlation 0.59)
+  correlation of Nigeria Watch cattle-grazing events with ACLED rustling       0.05   (rank correlation 0.05)
+  correlation of Nigeria Watch cattle-grazing events with ACLED kidnap         0.03   (rank correlation 0.24)
+  correlation of Nigeria Watch cattle-grazing events with ACLED communal       0.05   (rank correlation 0.28)
+  LGAs with any Nigeria Watch cattle-grazing event: 286; with any ACLED farmer-herder event by the note: 213
+
+2. PER 100,000 PEOPLE, 2006-2026 (ACLED columns are 2010-2024)
+  By block (Na'isa):
+    block A                  n= 27  events  0.29  deaths   0.90  (ACLED farmer-herder  0.36, raids  0.02)
+    block B                  n= 44  events  0.52  deaths   6.91  (ACLED farmer-herder  0.34, raids  0.81)
+    block C                  n= 51  events  0.09  deaths   0.55  (ACLED farmer-herder  0.04, raids  0.15)
+    block D                  n= 20  events  1.58  deaths  14.13  (ACLED farmer-herder  0.55, raids  4.38)
+    block E                  n= 15  events  0.10  deaths   0.18  (ACLED farmer-herder  0.21, raids  0.64)
+    north of 7.3N, no block  n=326  events  1.19  deaths   7.85  (ACLED farmer-herder  0.45, raids  1.48)
+  By Bourn's belt class, LGAs north of 7.3N:
+    cleared by programme     n= 34  events  0.30  deaths   2.12  (ACLED farmer-herder  0.30, raids  0.51)
+    faded, no spraying       n= 38  events  3.91  deaths  30.53  (ACLED farmer-herder  1.36, raids  3.68)
+    still there in 1980      n= 23  events  1.01  deaths  11.17  (ACLED farmer-herder  0.34, raids  2.82)
+    never in a belt          n=388  events  0.74  deaths   4.64  (ACLED farmer-herder  0.31, raids  1.11)
+  Within 100 km of the edge of blocks A-C:
+    outside                  n= 51  events  1.87  deaths  14.24  (ACLED farmer-herder  0.63, raids  3.90)
+    inside                   n= 67  events  0.29  deaths   3.94  (ACLED farmer-herder  0.14, raids  0.47)
+  The belt west of Zaria:
+    cleared half             n=  5  events  0.27  deaths   5.75  (ACLED farmer-herder  0.09, raids  1.64)
+    extant half              n=  7  events  0.40  deaths   5.23  (ACLED farmer-herder  0.14, raids  3.28)
+
+3. REGRESSIONS (Poisson, population offset, clustered by state; log points)
+  Nigeria Watch cattle-grazing events
+    edge of blocks A-C, within 100 km: no controls                                  inside -1.86 (0.83)   n=118
+    edge of blocks A-C, within 100 km: rainfall, Muslim share, state fixed effects  inside +0.30 (0.60)   n=100
+    edge of blocks A-C, within 100 km: + suitability index                          inside +0.67 (0.57)   n=100
+    belt class against never in a belt, rainfall, Muslim share, state fixed effects: cleared +0.11 (0.33)   vanished +0.48 (0.28)   extant +0.67 (0.44)   n=479
+  Nigeria Watch cattle-grazing deaths
+    edge of blocks A-C, within 100 km: no controls                                  inside -1.29 (0.82)   n=118
+    edge of blocks A-C, within 100 km: rainfall, Muslim share, state fixed effects  inside +0.17 (0.54)   n=100
+    edge of blocks A-C, within 100 km: + suitability index                          inside +0.66 (0.60)   n=100
+    belt class against never in a belt, rainfall, Muslim share, state fixed effects: cleared +0.00 (0.17)   vanished +0.60 (0.29)   extant +1.14 (0.66)   n=479
+  Same edge regression by period (events), rainfall, Muslim share, state fixed effects
+    2006-2016: inside +0.23 (1.33)   events in sample 31   n=78
+    2017-2026: inside +0.32 (0.58)   events in sample 299   n=92
+
+READING (written by hand after the run)
+  - Nigeria Watch tags 1,392 fatal events as caused by cattle grazing, 2006-2026, with 9,051 deaths; 98%
+    could be placed in an LGA. Across LGAs it tracks ACLED's Fulani-actor events closely (correlation
+    0.86) and is unrelated to rustling, kidnapping and communal violence, so it is a clean measure of
+    farmer-herder violence. It is concentrated in the Middle Belt: Benue 410 events, Plateau 212,
+    Nasarawa 101, Taraba 68. Three quarters of the events are from 2017 on.
+  - The edge of the cleared blocks: the raw gap is large (1.87 events per 100,000 just outside, 0.29
+    just inside) but it is entirely between states. With state fixed effects, rainfall and Muslim
+    share it is +0.30 (se 0.60) for events and +0.17 (se 0.54) for deaths. Same answer as ACLED: no
+    effect at the edge.
+  - Belt classes, against land never in a belt: belts the programme cleared are no different (+0.11,
+    se 0.33; deaths 0.00, se 0.17). Belts that faded without spraying have more clashes (+0.48, se
+    0.28) and more deaths (+0.60, se 0.29). Belts still there in 1980 are similar in size but
+    noisier (+0.67, se 0.44; deaths +1.14, se 0.66).
+  - So farmer-herder clashes proper sit where the fly retreated on its own, in the Middle Belt, not
+    at the edge of the sprayed area and not especially in the belts that survived (those stand out
+    for banditry and kidnapping, script 07). The raw rate in faded belts is 3.9 events per 100,000
+    against 0.7 on land never in a belt and 0.3 in cleared belts.
+  - The two halves of the belt west of Zaria do not differ on clashes (0.27 and 0.40 per 100,000).
+  - Limits: fatal events only; press coverage of the rural north is thin by Nigeria Watch's own
+    account, which could by itself lower counts in the north-east blocks; state of the event is
+    taken from the title and the LGA from the record, matched by name.
+  - Nigeria Watch's event records are kept outside this repo (their legal notice forbids
+    republishing without consent). Only the group-level results above are stored here.
