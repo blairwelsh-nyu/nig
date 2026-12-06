@@ -75,3 +75,7 @@ The candidate is the New Nigerian (Kaduna daily), 1966-2001, open access at East
 not examined: the site refuses automated access (Cloudflare block, 6 December 2026), so it has to be searched by
 hand in a browser or with East View's permission. Archivi.ng lists only PM News, TheNEWS and The Republic, its
 robots file closes search to automated clients and its terms forbid scraping, so it is not a source for this.
+Blair searched the New Nigerian by hand (`output/new_nigerian_search_counts.txt`): 365 results for 'herdsmen' in
+1966-2001, 85 of them before 1980, and one result for a farmer-herder clash in the 1970s. Too thin; the newspaper
+route to a pre-spraying measure of clashes is closed. In Nigeria the campaign has no usable violence outcome
+measured before it.
