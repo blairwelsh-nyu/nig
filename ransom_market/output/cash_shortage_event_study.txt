@@ -1,0 +1,43 @@
+ACLED Nigeria events: 41901 | abduction events: 6228 | weeks in model: 229
+
+A. Change during the cash shortage, relative to the usual level for that year and week of year
+   series                                                           shortage     run-up      after  events in shortage weeks
+   Abductions                                            -45% (-0.59, SE 0.13)      -28%        0%   74
+   Abductions, six north-west states                     -55% (-0.80, SE 0.23)      -46%      -20%   30
+   Abductions, Borno/Yobe/Adamawa                        -53% (-0.75, SE 0.38)      -58%       35%   4
+   Abductions, rest of Nigeria                           -28% (-0.32, SE 0.25)        8%        9%   40
+   Abductions by rebel groups (Boko Haram, ISWAP)        -66% (-1.09, SE 0.66)      -65%       25%   3
+   Abductions by militias and unidentified gunmen        -41% (-0.53, SE 0.13)      -22%       -0%   70
+   Attacks on civilians without abduction                  2% ( 0.02, SE 0.23)        3%       12%   126
+   Armed clashes without abduction                         1% ( 0.01, SE 0.11)       12%       -7%   121
+   Reported deaths (all events)                          -13% (-0.14, SE 0.19)      -27%       -6%   1044
+   Livestock theft mentioned, no abduction               -67% (-1.11, SE 1.17)       97%      -14%   4
+   Looting / property destruction                         51% ( 0.41, SE 0.39)       30%       65%   38
+   Armed robbery mentioned, no abduction                  24% ( 0.21, SE 0.45)       86%       -4%   7
+   Protests and riots mentioning cash or naira         12468% ( 4.83, SE 0.98)     -100%      208%   49
+   Other protests and riots                              -18% (-0.20, SE 0.22)       -5%       29%   110
+
+B. Election placebo: abduction events in the six weeks around the 2019 elections (23 Feb, 9 Mar 2019)
+   2019: 45 events in 30 Jan-12 Mar (7.5 a week) against 28 in the 12 weeks before (2.3 a week): 221%
+   2023: 74 events in 30 Jan-12 Mar (12.3 a week) against 250 in the 12 weeks before (20.8 a week): -41%
+
+C. Where cash protests and riots happened (30 Jan-12 Mar 2023), by state, and the abduction drop there
+   cash protest/riot events: 49 in 13 states; top: {'Ogun': 9, 'Lagos': 8, 'Delta': 7, 'Ondo': 5, 'Oyo': 4, 'Rivers': 4, 'Federal Capital Territory': 3, 'Akwa Ibom': 3}
+   abductions, states with 3+ cash protests/riots     -45% (SE 0.31)
+   abductions, other states                           -45% (SE 0.13)
+
+D. Ransom amounts parsed from abduction narratives (largest figure per event and kind), millions of naira
+   events with a demanded amount: 462 | with a paid amount: 172
+          n  median   p25    p75
+half                            
+2021 H1   5    25.0  10.0   30.0
+2021 H2  68    30.0  13.8   52.5
+2022 H1  68    22.5  10.0   60.0
+2022 H2  73    20.0   8.0   50.0
+2023 H1  43    12.6   6.5   45.0
+2023 H2  59    20.0  10.0   50.0
+2024 H1  47    30.0  15.0   62.5
+2024 H2  26    25.0  10.0   38.8
+2025 H1  38    17.5  10.0  100.0
+   demanded amounts inside the shortage window: n=6, median 40.0
+   abduction narratives mentioning ransom in kind (food, motorcycles, phone credit), by year: {2020: 2, 2021: 7, 2022: 30, 2023: 15, 2024: 18, 2025: 2}
