@@ -298,5 +298,6 @@ for h in ["cleared half", "extant half"]:
         f"cropland {np.average(s.crop, weights=s.area_km2):.0%}; rain {s.rain_mm.mean():.0f} mm")
     say("      events per 100,000: " + ", ".join(f"{k} {1e5 * s[k].sum() / p_:.1f}" for k in T))
 
+d = d.merge(dd[["GID_2", "half"]].rename(columns={"half": "belt27_half"}), on="GID_2")
 d.drop(columns=["muslim", "rain", "abc_in"]).round(4).to_csv(os.path.join(HERE, "data", "derived", "lga_other_outcomes.csv"), index=False)
 open(os.path.join(HERE, "output", "other_outcomes.txt"), "w").write("\n".join(OUT) + "\n")
