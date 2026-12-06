@@ -72,4 +72,6 @@ years in the herding zone; belts the programme cleared respond like land never i
 Nigeria Watch events in twenty years); the one consistent interaction is in Middle Belt belts that faded without
 spraying; and the placebo checks are not clean. What the idea still lacks is an outcome measured before spraying.
 The candidate is the New Nigerian (Kaduna daily), 1966-2001, open access at East View's Global Press Archive;
-not yet examined because the host is not reachable from this environment.
+not examined: the site refuses automated access (Cloudflare block, 6 December 2026), so it has to be searched by
+hand in a browser or with East View's permission. Archivi.ng lists only PM News, TheNEWS and The Republic, its
+robots file closes search to automated clients and its terms forbid scraping, so it is not a source for this.
