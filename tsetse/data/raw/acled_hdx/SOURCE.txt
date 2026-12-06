@@ -1,0 +1,7 @@
+ACLED monthly summaries of political violence events, from the Humanitarian Data Exchange.
+Downloaded 6 December 2026 (files dated 2 December 2026). Not stored here: ACLED data are under
+ACLED's Terms of Use and Attribution Policy (https://acleddata.com/terms-of-use/).
+Ghana (country level):        https://data.humdata.org/dataset/ghana-acled-conflict-data
+Burkina Faso (province level): https://data.humdata.org/dataset/burkina-faso-acled-conflict-data
+File used in each: "..._political_violence_events_and_fatalities_by_month-year_as-of-02dec2026.xlsx".
+UCDP Georeferenced Event Dataset, Global version 26.1: https://ucdp.uu.se/downloads/ (not stored here).

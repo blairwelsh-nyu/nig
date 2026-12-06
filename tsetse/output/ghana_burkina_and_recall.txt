@@ -1,0 +1,37 @@
+TSETSE: GHANA AND BURKINA FASO FIRST LOOK, AND A RECALL CHECK FOR NIGERIA
+
+A1. ACLED political violence events per year (battles, explosions, violence against civilians)
+  Ghana, whole country:        2003 11, 2004 6, 2005 3, 2006 3, 2007 5, 2008 11, 2009 17, 2010 8, 2011 5, 2012 27, 2013 32, 2014 21, 2015 40, 2016 39
+  Burkina Faso, whole country: 2003 1, 2004 3, 2005 0, 2006 6, 2007 0, 2008 6, 2009 0, 2010 0, 2011 13, 2012 13, 2013 8, 2014 22, 2015 22, 2016 41
+  Boucle du Mouhoun region (the campaign area), events by period: 1997-2005 0, 2006-08 1, 2009-13 2, 2014-17 10, 2018-26 1245
+  rest of Burkina Faso:                                           1997-2005 19, 2006-08 11, 2009-13 32, 2014-17 172, 2018-26 8995
+
+A2. UCDP GED 26.1 (events with at least one death)
+  Ghana: 79 events 1991-2025; inside the Upper West intervention area: 0
+  Burkina Faso: first event in 2014; events before 2014: 0
+
+B. NIGERIA, 2003 DHS: women in clusters inside blocks A-C, by when they came to live there
+  inside blocks A-C: 56 clusters, 1365 women, 220 Fulani
+    always lived there       Fulani   83   others   678
+    moved in before 1976     Fulani    9   others    11
+    moved in 1976 or later   Fulani  125   others   450
+  north of 7.3N, outside blocks A-C: 150 clusters, 3335 women, 263 Fulani
+    always lived there       Fulani  157   others  1589
+    moved in before 1976     Fulani    3   others    49
+    moved in 1976 or later   Fulani   98   others  1368
+
+READING (written by hand after the run)
+- Ghana and Burkina Faso do not solve the problem. The campaigns are recent enough to have conflict
+  data on both sides, but there is almost no violence in the record to compare. ACLED has 8 events
+  in all of Ghana in 2010 and none in Burkina Faso; the Boucle du Mouhoun has 3 events in 2006-13.
+  UCDP has no event at all inside Ghana's intervention area in 35 years.
+- Burkina Faso's violence starts in 2017-18 and is the jihadist war. Comparing campaign and other
+  regions after 2018 would be comparing where the insurgency spread, not the effect of the fly.
+- What could still work there is a different kind of outcome: low-level farmer-herder disputes
+  counted by the administration (Burkina Faso's territorial administration yearbook has a chapter
+  on conflicts; not yet opened, coverage before 2013 unknown), or survey measures. Event data cannot.
+- Nigeria, recall: of 1,365 women in the 56 clusters inside blocks A-C in 2003, only 20 (9 Fulani)
+  moved in before 1976. Recall in the surveys we hold cannot reach back before spraying. Fulani
+  women there are more often recent arrivals (125 of 220 since 1976) than Fulani women elsewhere in
+  the north (98 of 263), but women mostly move at marriage, so this is not evidence of herders
+  settling after the fly went.

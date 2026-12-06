@@ -49,6 +49,10 @@ the cleared area become today's line of herder-farmer conflict?
   year fixed effects (after McGuirk and Nunn 2025). Rainfall is CHIRPS by admin-2 unit from WFP
   (`data/raw/wfp_rainfall/SOURCE.txt`; the 158 MB file is not stored). Writes
   `data/derived/lga_wet_season_rain_1981_2026.csv` and `output/drought_and_fly_barrier.txt`.
+- `scripts/11_ghana_burkina_and_recall.py` counts recorded violence around the 2006-13 campaigns in Ghana's
+  Upper West and Burkina Faso's Boucle du Mouhoun (ACLED summaries from HDX, UCDP GED), and checks whether
+  recall in the 2003 Nigeria DHS dates arrivals in the sprayed blocks back to before spraying. Writes
+  `output/ghana_burkina_and_recall.txt`.
 - `output/first_look.txt` is the earlier note written before the map was in hand.
 
 Status: third look, and the idea is weaker than it was. With the better-placed block map the gap in
@@ -79,3 +83,7 @@ Blair searched the New Nigerian by hand (`output/new_nigerian_search_counts.txt`
 1966-2001, 85 of them before 1980, and one result for a farmer-herder clash in the 1970s. Too thin; the newspaper
 route to a pre-spraying measure of clashes is closed. In Nigeria the campaign has no usable violence outcome
 measured before it.
+
+Ghana and Burkina Faso (script 11): the campaigns there are recent, but almost no violence was recorded around
+them (3 ACLED events in the Boucle du Mouhoun in 2006-13; none in Ghana's intervention area in UCDP), so event
+data cannot carry a before-and-after design there either. Survey recall in Nigeria does not reach before 1976.
