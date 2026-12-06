@@ -1,0 +1,7 @@
+hvstat_africa_data_v1.0.csv (not committed, 23 MB)
+  HarvestStat Africa v1.0, subnational crop area, production and yield.
+  Downloaded 6 Dec 2026 from HDX dataset "harveststat-africa":
+  https://data.humdata.org/dataset/7fa9576d-3ccb-4a99-91e8-7c5650d86539/resource/acaf06d1-0d22-44ef-8c24-9aa5af560e16/download/hvstat_africa_data_v1.0.csv
+  Cite: Lee et al. (2025), Scientific Data, https://doi.org/10.1038/s41597-025-05001-z
+  Licence on HDX is listed as "Other"; check before redistributing.
+  sha256 a07348a0f96b18bd00abcf004f6c583c6a63ecf4a962e845f21b2e8bafea3119
