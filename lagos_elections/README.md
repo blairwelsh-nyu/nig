@@ -20,3 +20,5 @@ it will publish polling-unit spreadsheets. So the design could be run forwards, 
 before the votes, instead of rebuilt from the 2023 scans. Still not obtained for 2023: February votes
 (typed files exist at Nigeria 2.0 but the host is not reachable from this environment) and March votes
 (no typed file found again today). Nothing new was built.
+
+**Update, 11 December 2026 (sources opened).** The two GitHub projects and four election sites were checked; see `output/access_check_2026-12-11.txt`. In short: one project is an index of 12,806 Lagos result-sheet photographs with votes read for only 20 of them; the other is code whose data file (11,911 Lagos units with votes and coordinates) is not included; the Nigeria 2.0 site did not answer; and there is still no typed file for the March 2023 governorship election. Two platforms built for 2027 (Electrack and NEIS) say they will publish typed polling-unit results, Electrack under CC BY 4.0.

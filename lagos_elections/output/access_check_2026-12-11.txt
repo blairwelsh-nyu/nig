@@ -1,0 +1,71 @@
+Lagos elections: what the newly opened sources hold (checked 11 December 2026)
+
+Nothing from these sources is stored in this repository. Counts below are of
+polling units, not people.
+
+1. GitHub, kcemenike/ng2023-presidential-results (last change 19 July 2026)
+   What it is: an index of the result-sheet photographs for the February 2023
+   presidential election, by state > LGA > ward > unit. Not a table of votes.
+   Lagos: 12,806 sheets listed (9,117 jpg, 3,689 pdf), each with the INEC unit
+   code and unit name.
+   Votes read from the sheets: 20 Lagos units (500 in the whole country). Each
+   reading has registered voters, accredited voters, votes for 18 parties, and
+   a note on legibility.
+   The photographs themselves sit on Google Drive behind an access key that the
+   project's own README says expired on 26 July 2026. Not requested.
+   Licence: no licence file. README says "Use for research and analysis."
+   There is a file named guber.json, but it lists no polling units.
+
+2. GitHub, JoseyMiles/ANALYSIS-OF-2023-PRESIDENTIAL-ELECTION-IN-LAGOS-STATE-NIGERIA
+   (single upload, 28 July 2024)
+   What it is: analysis code only. The data file it reads
+   (cleaned_Lagos_geocode.csv) is not in the project.
+   From the output saved inside the notebook, that file had 11,911 Lagos units
+   with: unit code, unit name, latitude, longitude, accredited voters,
+   registered voters, votes for APC, LP, PDP and NNPP, and flags for whether
+   the sheet was found, stamped, corrected, invalid, unclear or unsigned.
+   Two cautions, from the notebook itself and from write-ups of the same
+   exercise in other states:
+   - the first two rows shown are marked "results found" but have zero votes
+     for all four parties, so zeros may stand for unreadable sheets;
+   - the coordinates were probably produced by looking up the unit name in a
+     geocoder, not taken from INEC, so their quality is unknown.
+   The column names look like those of the Nigeria 2.0 volunteer transcription
+   (item 3), which is the likely origin.
+
+3. forensic.nigeria2.com (Nigeria 2.0 volunteer transcription, February 2023)
+   Access was approved, but the site did not answer on two attempts
+   (no response, then a gateway error). Not retried after that. Terms not read.
+
+4. electrack.ng
+   A platform for the 2027 elections. No 2023 data.
+   The home page says each update of its map will come as spreadsheet files
+   (unit results, a comparison with INEC's uploaded sheets, collation forms,
+   INEC's declared figures, differences), free to reuse with credit under
+   CC BY 4.0, and that the final dataset will be frozen and archived with a
+   citation after the election. Coverage will depend on where its observer
+   groups are. No robots file. Live results are on a separate address
+   (results.electrack.ng) that this session is not allowed to reach.
+
+5. neis.ng
+   Its robots file refuses Anthropic's agents by name, so only the home page
+   was read and nothing further was fetched.
+   The home page lists the 2026 Osun and Ekiti governorship elections and the
+   2027 general election, says public unit results stay open, and carries
+   "All rights reserved". No mention of 2023.
+
+6. www.inecelectionresults.ng (INEC's own result-sheet portal)
+   The public address returns only an empty application shell. Sheets need an
+   account. Not pursued.
+
+READING
+- 2023, February (presidential): a typed Lagos file with about 11,900 units
+  exists, but no copy is in reach. The two routes are the Nigeria 2.0 site
+  (down or refusing today) or asking the notebook's author for the file.
+- 2023, March (governorship): still no typed file anywhere. The only route is
+  reading about 13,000 handwritten sheets from INEC's portal, which needs an
+  account and paid machine reading.
+- 2027: two independent platforms say they will publish typed unit results for
+  both the 16 January presidential and the 6 February governorship elections,
+  one of them under an open licence. If they deliver, the data problem that
+  stopped the 2023 version does not arise for 2027.
