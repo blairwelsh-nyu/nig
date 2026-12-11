@@ -22,3 +22,5 @@ before the votes, instead of rebuilt from the 2023 scans. Still not obtained for
 (no typed file found again today). Nothing new was built.
 
 **Update, 11 December 2026 (sources opened).** The two GitHub projects and four election sites were checked; see `output/access_check_2026-12-11.txt`. In short: one project is an index of 12,806 Lagos result-sheet photographs with votes read for only 20 of them; the other is code whose data file (11,911 Lagos units with votes and coordinates) is not included; the Nigeria 2.0 site did not answer; and there is still no typed file for the March 2023 governorship election. Two platforms built for 2027 (Electrack and NEIS) say they will publish typed polling-unit results, Electrack under CC BY 4.0.
+
+**Update, 11 December 2026 (outside Lagos, and INEC's site).** INEC's published re-run lists give counts by LGA and do not name polling units, so they cannot serve as a unit-level outcome. INEC does publish clean unit-level registers (registered voters, cards collected) for the November 2023 governorship elections in Imo (4,758 units), Kogi (3,508) and Bayelsa (2,244), but no votes. Details in `output/access_check_2026-12-11.txt`.

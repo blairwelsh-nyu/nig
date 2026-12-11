@@ -92,3 +92,32 @@ BEYOND LAGOS (same day, from web searches only; nothing downloaded)
   lists Osun and Ekiti 2026 at unit level but was not read (robots file).
   Edo has 4,519 units and Osun 3,763, against 13,325 in Lagos, so reading the
   sheets for one such state would be a much smaller job.
+
+INEC'S OWN SITE (inecnigeria.org, opened later the same day)
+The site has been rebuilt. Addresses of 2023 documents on the old site no
+longer work, and the Wayback Machine did not connect from this session.
+No robots file. Files were read, not stored in this repository.
+- Re-run lists: the 2023 page carries only the regulation on how re-runs are
+  conducted, not the list of places. The one list on the site is for
+  23 March 2019. It gives counts by state, constituency and LGA (for example
+  Kano governorship: 29 LGAs, 76 wards, 208 units, 128,831 registered voters)
+  and says "INEC offices in the States involved will give the details of
+  affected Polling Units". So INEC's published re-run lists are summaries.
+  They do not name the units. The 2023 file is titled "Summary" and is very
+  likely the same. This rules out re-runs as a unit-level outcome unless the
+  state offices' lists can be found.
+- Unit-level registers that are on the site, as clean typed tables (unit code,
+  registered voters, voter cards collected):
+    Imo, November 2023 governorship:     4,758 units, 27 LGAs, 305 wards,
+                                         2,419,922 registered
+    Kogi, November 2023 governorship:    3,508 units, 21 LGAs, 239 wards,
+                                         1,932,654 registered
+    Bayelsa, November 2023 governorship: 2,244 units, 8 LGAs, 105 wards,
+                                         1,056,862 registered
+    Osun, August 2026 governorship:      listed, not opened
+  These give the denominator for turnout. They hold no votes.
+- "Registered voters and PVCs collected for the 2023 general election" and
+  "Polling units with no registered voters" are listed on the 2023 page with
+  no file attached.
+- Votes: none at unit level anywhere on this site. The site points to the
+  result-sheet portal for those.
