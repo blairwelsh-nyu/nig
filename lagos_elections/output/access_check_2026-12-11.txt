@@ -69,3 +69,26 @@ READING
   both the 16 January presidential and the 6 February governorship elections,
   one of them under an open licence. If they deliver, the data problem that
   stopped the 2023 version does not arise for 2027.
+
+BEYOND LAGOS (same day, from web searches only; nothing downloaded)
+- February 2023, all states: the Nigeria 2.0 volunteer transcription is
+  described as covering every state, three files per state (validated, unsure,
+  no sheet found). Its site still did not connect from this session on a third
+  attempt. A news consortium (VEZA/CCIJ, March 2025) also reports an archive of
+  169,353 scanned sheets, and a master's thesis at Pan-Atlantic University
+  reports analysing 123,918 units. So the "who won this unit in February"
+  side can in principle be measured in any state.
+- The election three weeks later (18 March 2023): no typed unit-level file was
+  found for any state. Same gap as Lagos.
+- A unit-level outcome that does exist: INEC's lists for the re-run elections
+  of 15 April 2023, said to cover 2,660 polling units in 185 LGAs across 24
+  states where voting had failed. Not opened: INEC's site (inecnigeria.org) is
+  not on this session's allowed list. Caution: re-runs were ordered only where
+  the failed units could change the winner, so the list is a selected subset of
+  all failed units, and it mixes February and March failures.
+- Later single-state governorship elections (Kogi, Imo, Bayelsa in November
+  2023; Edo in September 2024; Ondo in November 2024; Anambra in November 2025;
+  Ekiti and Osun in 2026): no typed unit-level file found for 2023-2025. NEIS
+  lists Osun and Ekiti 2026 at unit level but was not read (robots file).
+  Edo has 4,519 units and Osun 3,763, against 13,325 in Lagos, so reading the
+  sheets for one such state would be a much smaller job.
