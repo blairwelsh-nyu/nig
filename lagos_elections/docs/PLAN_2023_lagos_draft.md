@@ -185,13 +185,13 @@ What each can show. A jump at zero is hard to explain by voters staying home, be
 side of zero have nearly the same voters. With H3 it points to action against opposition voters in units
 known to have been lost. A slope without a jump is equally consistent with demobilisation, and the paper
 will say so. Without a direct measure of intimidation, the claim is "targeting on revealed results". The
-direct measure is the 2027 survey.
+direct measure would be a survey, which is outside this plan and would be registered separately if run.
 
 Scope of the causal claim. Model 1 is a regression discontinuity and is causal for one thing: the effect
 of a unit being narrowly lost, not narrowly won, on what happens there three weeks later. It says nothing
 causal about opposition strongholds, which sit far from zero and are where most accounts of March 2023
 place the intimidation. Models 2 and 3 describe the strongholds and are not causal. The jump also includes
-voters' own reactions to their unit's result; H3, H8, H10 and the 2027 survey are what attribute it to
+voters' own reactions to their unit's result; H3, H8 and H10 are what attribute it to
 party action. Two assumptions are stated, not proved: that party actors think in units won and lost, and
 that February results near zero were not tipped by local machines (the density and balance checks bear on
 the second).
