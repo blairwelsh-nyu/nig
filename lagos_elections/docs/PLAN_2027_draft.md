@@ -69,7 +69,12 @@ All units on the commission's list are in the sample. None is dropped for bad da
 - Margin (running variable): state party's share of valid votes in January minus the best-placed rival's
   share, in the unit. Positive means the state party carried the unit.
 - Opposition share: one minus the state party's share of the two leading parties' votes in January.
-- Turnout: accredited voters divided by registered voters, each election.
+- Turnout: total votes cast (valid plus rejected, from the sheet) divided by registered voters taken from the
+  commission's published register, each election. **[decide]** This replaces accredited over registered as
+  read from the sheet. Reason: on the mock-exercise sheets Blair opened on 12 December, the party table and
+  its total are large and clear, while the small box holding registered and accredited voters is the hardest
+  part to read (overwritten on one sheet, blurred on the other). Accredited voters are still read and used
+  as a check.
 - Outcome 1: turnout in February minus turnout in January.
 - Outcome 2: no usable February result for a unit that had a January result.
 - Secondary, descriptive only: state party's February share. It is not a test of coercion, because who turns

@@ -44,3 +44,21 @@ READING
 - Turnout needs accredited and registered voters per unit. Both are written on the sheet. Registered
   voters per unit are also published by INEC before each election as typed tables.
 - Not established: whether the portal's terms permit saving sheets in bulk; whether sheets stay up.
+
+WHAT THE PORTAL SHOWS AFTER SIGN-IN (from screenshots Blair sent on 12 December; images not stored here)
+- The 28 November mock presidential exercise is listed: 16,822 sheets submitted out of 17,675 expected
+  (95.17%), last upload 4 December. So the mock covered about a tenth of the country's units.
+- Units are listed by ward with their code and two links (quick view, open). What opens is a photograph
+  of the paper form, taken by hand at an angle. No typed figures appear in the screenshots.
+- The form (EC 8A) has the state, LGA, ward and unit names and codes printed on it, a serial number and
+  a barcode; a table of parties with votes in figures and in words and a total; and a small box at top
+  right with eight handwritten counts (registered, accredited, ballots issued, unused, spoiled, rejected,
+  total valid, total used).
+- Two sheets read by eye (both in one ward of Zamfara): the party table and total were clear on both
+  (7 valid votes on one, 0 on the other; figures matched words; ballots issued minus unused matched).
+  The registered-voters figure was overwritten on one and too blurred to read with confidence on the other.
+- The form carries the presiding officer's handwritten name and agents' signatures. Names are not
+  transcribed or stored under the handling rule; only counts are.
+- Mock sheets have tiny counts, so they do not test how well multi-digit handwriting is read. Sheets from
+  a real election (Osun, August 2026, if the portal still lists it) are the right pilot.
+- Still not established: the portal's terms on saving sheets, and any way to get sheets in bulk.
