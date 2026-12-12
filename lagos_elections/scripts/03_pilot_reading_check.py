@@ -12,17 +12,22 @@ Checks fixed before the readings were seen:
               accredited at least valid + rejected; registered at least accredited
   agreement   reader A and reader B give the same number, field by field
   settled     both readers agree on every party row and the total, and the rows sum to the total
-Usage: python -I 03_pilot_reading_check.py <pilot folder>
-Writes output/pilot_reading_check.txt.
+Usage: python -I 03_pilot_reading_check.py <pilot folder> [party rows on the form, default 15]
+       [output file name, default pilot_reading_check.txt] [title line]
+The last three were added on 12 Dec 2026 so that the 2023 Lagos forms (16 and 18 party rows) can be
+scored by the same checks. Writes output/<output file name>.
 """
 import csv, glob, io, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)); PROJ = os.path.dirname(HERE)
 D = sys.argv[1]
+NROWS = int(sys.argv[2]) if len(sys.argv) > 2 else 15
+OUTNAME = sys.argv[3] if len(sys.argv) > 3 else "pilot_reading_check.txt"
+TITLE = sys.argv[4] if len(sys.argv) > 4 else "READING PILOT: OSUN GOVERNORSHIP ELECTION, 15 AUGUST 2026"
 COLS = ["name", "code", "registered", "accredited", "issued", "unused", "spoiled", "rejected", "valid_box", "used"] + \
-       [f"v{i}" for i in range(1, 16)] + ["total_table", "words", "altered", "legible", "note"]
+       [f"v{i}" for i in range(1, NROWS + 1)] + ["total_table", "words", "altered", "legible", "note"]
 BOX = ["registered", "accredited", "issued", "unused", "spoiled", "rejected", "valid_box", "used"]
-V = [f"v{i}" for i in range(1, 16)]
+V = [f"v{i}" for i in range(1, NROWS + 1)]
 out = io.StringIO()
 def P(*a): print(*a); print(*a, file=out)
 
@@ -47,7 +52,7 @@ def num(x):
 def pct(a, b): return f"{a} of {b} ({100*a/b:.0f}%)" if b else "none"
 
 R = {}
-P("READING PILOT: OSUN GOVERNORSHIP ELECTION, 15 AUGUST 2026")
+P(TITLE)
 P(f"Sheets in the sample: {len(names)} (random units in 15 random wards; photographs from INEC's portal)\n")
 for rd in ("A", "B"):
     rows, bad = load(rd); R[rd] = rows
@@ -55,6 +60,8 @@ for rd in ("A", "B"):
     P(f"Reader {rd}: rows returned for {pct(len(got), len(names))}; rows with the wrong number of columns: {len(bad)}")
     if bad: P("   ", bad[:5])
     x = [rows[n] for n in got]
+    nf = sum(1 for r in x if r['code'].upper() == 'NOTEC8A')
+    if nf: P(f"  photographs the reader said are not a result sheet: {nf}")
     P(f"  unit code on the sheet matches the portal's filing: {pct(sum(1 for r in x if r['code'] == r['name']), len(x))}")
     P(f"  a count marked unreadable (?): {pct(sum(1 for r in x if any(r[c] == '?' for c in BOX + V + ['total_table'])), len(x))}")
     P(f"  legibility 1 / 2 / 3: {sum(r['legible']=='1' for r in x)} / {sum(r['legible']=='2' for r in x)} / {sum(r['legible']=='3' for r in x)}"
@@ -87,7 +94,7 @@ for c in ["code"] + BOX + ["total_table"]:
     P(f"  {c:12s} {pct(sum(R['A'][n][c] == R['B'][n][c] for n in both), len(both))}")
 cells = [(n, c) for n in both for c in V]
 same = sum((num(R['A'][n][c]) or 0) == (num(R['B'][n][c]) or 0) for n, c in cells)
-P(f"  party rows   {pct(same, len(cells))} of single rows; all 15 rows of a sheet: "
+P(f"  party rows   {pct(same, len(cells))} of single rows; all party rows of a sheet: "
   f"{pct(sum(all((num(R['A'][n][c]) or 0) == (num(R['B'][n][c]) or 0) for c in V) for n in both), len(both))}")
 
 def settled(n):
@@ -141,5 +148,5 @@ if tn:
     reg = sorted(num(R['A'][n]['registered']) for n in tv)
     P(f"Registered voters per unit: median {reg[len(reg)//2]}, range {reg[0]} to {reg[-1]}")
 os.makedirs(os.path.join(PROJ, "output"), exist_ok=True)
-open(os.path.join(PROJ, "output", "pilot_reading_check.txt"), "w").write(out.getvalue())
+open(os.path.join(PROJ, "output", OUTNAME), "w").write(out.getvalue())
 open(os.path.join(D, "unsettled.txt"), "w").write("\n".join(dis) + "\n")

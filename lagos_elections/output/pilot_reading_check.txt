@@ -32,7 +32,7 @@ Agreement between the two readers (120 sheets read by both)
   valid_box    117 of 120 (98%)
   used         118 of 120 (98%)
   total_table  117 of 120 (98%)
-  party rows   1795 of 1800 (100%) of single rows; all 15 rows of a sheet: 116 of 120 (97%)
+  party rows   1795 of 1800 (100%) of single rows; all party rows of a sheet: 116 of 120 (97%)
 
 Settled without a person (readers agree on every party row and the total, and rows sum to it): 90 of 120 (75%)
 Turnout inputs agreed (registered, accredited, valid, rejected): 110 of 120 (92%)
