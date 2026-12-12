@@ -1,0 +1,53 @@
+READING PILOT: PRESIDENTIAL ELECTION IN LAGOS, 25 FEBRUARY 2023
+Sheets in the sample: 53 (random units in 15 random wards; photographs from INEC's portal)
+
+Reader A: rows returned for 53 of 53 (100%); rows with the wrong number of columns: 0
+  unit code on the sheet matches the portal's filing: 51 of 53 (96%)
+  a count marked unreadable (?): 2 of 53 (4%)
+  legibility 1 / 2 / 3: 14 / 27 / 12; sheets with a visible alteration: 26 of 53 (49%); words disagree with figures: 1
+  party rows sum to the table total: 50 of 51 (98%)
+  table total equals box #7: 49 of 51 (96%)
+  issued minus unused equals used: 40 of 51 (78%)
+  spoiled + rejected + valid equals used: 35 of 42 (83%)
+  accredited at least valid + rejected: 46 of 48 (96%);  registered at least accredited: 51 of 51 (100%)
+
+Reader B: rows returned for 52 of 53 (98%); rows with the wrong number of columns: 1
+    [('B_batch_0.csv', '24-03-04-101', 32)]
+  unit code on the sheet matches the portal's filing: 50 of 52 (96%)
+  a count marked unreadable (?): 2 of 52 (4%)
+  legibility 1 / 2 / 3: 6 / 35 / 11; sheets with a visible alteration: 29 of 52 (56%); words disagree with figures: 3
+  party rows sum to the table total: 49 of 51 (96%)
+  table total equals box #7: 49 of 51 (96%)
+  issued minus unused equals used: 35 of 50 (70%)
+  spoiled + rejected + valid equals used: 34 of 39 (87%)
+  accredited at least valid + rejected: 42 of 44 (95%);  registered at least accredited: 50 of 51 (98%)
+
+Agreement between the two readers (52 sheets read by both)
+  code         51 of 52 (98%)
+  registered   38 of 52 (73%)
+  accredited   50 of 52 (96%)
+  issued       44 of 52 (85%)
+  unused       43 of 52 (83%)
+  spoiled      46 of 52 (88%)
+  rejected     43 of 52 (83%)
+  valid_box    52 of 52 (100%)
+  used         49 of 52 (94%)
+  total_table  52 of 52 (100%)
+  party rows   915 of 936 (98%) of single rows; all party rows of a sheet: 47 of 52 (90%)
+
+Settled without a person (readers agree on every party row and the total, and rows sum to it): 45 of 52 (87%)
+Turnout inputs agreed (registered, accredited, valid, rejected): 31 of 52 (60%)
+  on those sheets, votes cast as a share of registered voters: median 22%, range 7% to 60%
+  accredited voters equal votes cast exactly on 27 of 31 (87%)
+
+Sheets a person would need to look at: 7
+
+Added after seeing the first results
+Why the unsettled sheets were unsettled:
+    5  readers differ on a party row
+    1  table total left blank or unreadable (both readers)
+    1  rows do not sum to the written total (both readers agree on what is written)
+Looser rule (readers agree on every party row, and the rows sum to the table total or to box #7, whichever both readers agree on): 46 of 52 (88%)
+  sheets a person would need to look at under the looser rule: 6
+Spread of votes cast as a share of registered (31 sheets, 13 wards): standard deviation 13.4 points overall, 9.8 points within wards
+Registered voters per unit: median 506, range 42 to 1466
