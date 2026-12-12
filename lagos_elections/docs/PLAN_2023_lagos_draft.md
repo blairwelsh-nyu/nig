@@ -1,9 +1,32 @@
-# Revealed opposition and targeted suppression: plan for the 2023 Lagos elections
+# The dual use of granular results: plan for the 2023 Lagos elections (discovery sample)
 
 DRAFT for Blair, 12 December 2026. Not registered. Items marked **[decide]** need a decision before it is.
 
 This is the backward-looking half of the project. The forward-looking half is `PLAN_2027_draft.md`. The two
 use the same measures and models wherever the data allow, so that 2027 is a replication of 2023.
+
+Scope, decided by Blair on 12 December 2026: Lagos 2023 is the discovery sample. No other state is read for
+2023. Generality comes from 2027, where the same test is registered for every state that meets a stated
+rule (see the 2027 plan).
+
+## 0. Argument
+
+Counting and reporting votes in small units stops fraud at the aggregation stage. The same disaggregated
+counts make a local defeat visible and attributable: to a place, and to the party agents responsible for
+it. Manipulation then moves from the count to the voter. The claim is about counting and reporting at the
+unit level, not about the public portal: parties see unit results through their own agents in any case.
+
+Why a threshold. A party cannot observe what its unit agents and ward leaders do, only what their units
+return. "Did you deliver your unit" is the yardstick, so an agent has reason to act on a unit lost by two
+votes and not on one won by two. Demobilisation of the losing presidential candidate's supporters predicts
+no such break. The jump at zero is therefore both the test of the mechanism and the answer to the main
+rival explanation.
+
+Literatures to engage (citations from memory; to be checked in a proper search before registration):
+substitution between forms of fraud when one is made harder (Ichino and Schuendeln 2012; Callen and Long
+2015; Asunka et al. 2019); monitoring of brokers and voters through polling-station aggregates (Rueda
+2017; Larreguy, Marshall and Querubin 2016; Rundlett and Svolik 2016); and pre-election and election-day
+coercion (Collier and Vicente 2014; Bratton 2008; Mares and Young 2016).
 
 ## 1. Setting
 
@@ -44,10 +67,22 @@ the best-placed other candidate.
   not fall there. This separates suppression of opposition voters from APC withdrawing its own effort.
 - H4 (unit or place). If H1 holds among units sharing a compound, specific units were picked out. If it
   holds between compounds but not within them, whole locations were.
-- H5 (ethnic composition). The jump in H1 is larger in local government areas with a larger Igbo share of
+- H5 (ethnic composition, included at Blair's instruction). The jump in H1 is larger in local government areas with a larger Igbo share of
   residents. See section 5 for the measure, which is not yet fixed.
 - H6 (stakes). The jump in H1 is larger in State Assembly constituencies where the February vote was close
   between APC and its nearest rival.
+
+Added on 12 December after review comments. Blair set the framing these follow from; the specific tests
+are Claude's proposals **[decide: confirm or strike each]**.
+
+- H7 (granularity). The jump in H1 is larger in smaller units, where the count says more about each voter.
+  Lagos has 4,854 units created in the 2021 expansion alongside 8,471 older ones, so size varies widely.
+- H8 (a binary target: bunching). Among units lost in February, March margins bunch just above zero. A
+  party responding smoothly to opposition strength produces no bunching.
+- H9 (a binary target: wards). Ward leaders answer for wards. Ward-wide March outcomes jump where the
+  ward's February margin crosses zero.
+- H10 (someone to hold responsible). The jump in H1 is larger where an APC agent signed the February
+  sheet. Presence of a signature is coded yes or no; no name is recorded.
 
 The main rival explanation is unchanged from the 2027 plan: supporters of a candidate who lost nationally
 may stay home three weeks later without anyone threatening them. Section 7 says what can separate the two.
@@ -110,8 +145,7 @@ All 13,325 Lagos units. A unit enters the discontinuity only if it has a usable 
 margin comes from it. Units without one are counted and described (in March 2023, 470 lacked a February
 sheet, 200 of them in Eti-Osa).
 
-**[decide]** Lagos only, or Lagos plus other 2023 governorship states chosen by a written rule. This draft is
-written for Lagos only.
+Lagos only (decided 12 December 2026; see the scope note at the top).
 
 ## 7. Estimation
 
@@ -126,15 +160,41 @@ Fixed now; anything added later is reported as exploratory.
 3. Within compound. Model 2 with compound fixed effects, clustered by compound. The within-compound spread
    of opposition share is reported first; if units in a compound barely differ, the test is called
    uninformative.
-4. Heterogeneity (H5, H6). Model 1 estimated separately above and below the median of the LGA Igbo share,
-   and separately for close and other constituencies, with the difference between the two jumps and its
-   standard error.
+4. Heterogeneity (H5, H6, H7, H10). Model 1 estimated separately above and below the median of the LGA
+   Igbo share; for close and other constituencies; above and below the median of registered voters; and
+   with and without an APC agent's signature in February. Each is reported as the difference between the
+   two jumps with its standard error.
+5. Within compound at the cutoff. Model 1 on units that share a compound, with compound fixed effects.
+   The number of compounds holding units on both sides of zero is reported first; if it is small the test
+   is called uninformative.
+6. Bunching (H8). Density test at zero on the March margin, for units lost in February and, as a
+   comparison, for units won in February.
+7. Wards (H9). Model 1 with the ward as the unit: ward February margin as the running variable, ward
+   turnout change as the outcome, standard errors clustered by LGA. There are 245 wards, so this is a
+   weak test and is reported as such.
+
+Lumpy margins. Median votes cast per unit is near 100, so the margin moves in steps and exact ties occur.
+The margin is also computed in votes. Exact ties are counted and left out of model 1. Model 1 is repeated
+with the adjustment for mass points in the running variable, and leaving out units within one vote of zero.
+
+Exploratory only: whether the unit's February sheet was on the public portal by 4 March 2023 (12,855 of
+13,325 were). This cannot identify an effect of publication, because agents held paper copies and because
+470 units, 200 of them in one LGA, is too few and too clustered.
 
 What each can show. A jump at zero is hard to explain by voters staying home, because units just either
 side of zero have nearly the same voters. With H3 it points to action against opposition voters in units
 known to have been lost. A slope without a jump is equally consistent with demobilisation, and the paper
 will say so. Without a direct measure of intimidation, the claim is "targeting on revealed results". The
 direct measure is the 2027 survey.
+
+Scope of the causal claim. Model 1 is a regression discontinuity and is causal for one thing: the effect
+of a unit being narrowly lost, not narrowly won, on what happens there three weeks later. It says nothing
+causal about opposition strongholds, which sit far from zero and are where most accounts of March 2023
+place the intimidation. Models 2 and 3 describe the strongholds and are not causal. The jump also includes
+voters' own reactions to their unit's result; H3, H8, H10 and the 2027 survey are what attribute it to
+party action. Two assumptions are stated, not proved: that party actors think in units won and lost, and
+that February results near zero were not tipped by local machines (the density and balance checks bear on
+the second).
 
 ## 8. Data problems, handled in the open
 
@@ -174,7 +234,9 @@ official tallies need no review.]**
 
 | Step | Who |
 |---|---|
-| Scope: Lagos only, or more states | Blair |
+| Scope | Decided: Lagos only for 2023 |
+| Confirm or strike H7 to H10 | Blair |
+| Literature search to check the citations in section 0 | Claude |
 | Ethnic composition measure, or drop H5 | Blair, options from Claude |
 | Download the volunteer February file; look for the 2023 register by polling unit | Blair, Claude |
 | Where the full download and reading run (about 60 GB per election; about 530 million tokens) | Blair |

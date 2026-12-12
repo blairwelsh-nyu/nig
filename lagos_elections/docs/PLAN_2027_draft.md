@@ -1,9 +1,16 @@
-# Does revealed opposition invite coercion? Plan for the 2027 Nigerian elections
+# The dual use of granular results: plan for the 2027 Nigerian elections (registered replication)
 
 DRAFT for Blair, 12 December 2026. Not registered. Items marked **[decide]** need a decision before it is.
 
 This carries the design in `HANDOFF_lagos_revealed_opposition.md` forward to 2027. Where it departs from
 that brief, the change and the reason are given in section 11.
+
+Scope and framing, decided by Blair on 12 December 2026. Lagos is the core: Lagos 2023 is the discovery
+sample (`PLAN_2023_lagos_draft.md`, which also sets out the argument and the literatures in its section 0),
+Lagos 2027 is the registered replication, and a survey in Lagos after 6 February measures intimidation
+directly. Generality comes from registering the same test, before 16 January, in every state that meets
+the rule in section 4. The claim is about counting and reporting votes at the unit level, which makes a
+local defeat visible and attributable, not about the public portal.
 
 ## 1. Setting
 
@@ -33,6 +40,12 @@ party's presidential candidate received fewer votes there in January than the be
   it holds between compounds but not within them, whole locations are.
 - H4 (reach). In Lagos, H1 is stronger for units close to motor parks, a rough proxy for where
   transport-union enforcers are present. Other states: not tested unless a comparable list exists.
+- H5 (surprise). The jump in H1 appears in states where the governor's party lost or nearly lost the
+  presidential vote in January, and is absent in states where it won comfortably and in the eight states
+  with no governorship election.
+- The 2023 plan's tests of whose votes fall, unit size, bunching of February margins above zero, ward
+  thresholds and agent presence (its H3 and H7 to H10) are carried over unchanged, subject to the same
+  decisions there.
 
 The main rival explanation for H1 is not coercion. Supporters of a presidential candidate who lost
 nationally may simply stay home three weeks later. Section 6 says which tests can and cannot tell these apart.
@@ -58,12 +71,30 @@ the reading rules that came out of them are set out in `PLAN_2023_lagos_draft.md
 
 ## 4. Sample
 
-**[decide]** Recommended: Lagos (13,325 units in 2023) plus up to three other states, chosen by a rule
-written down before 16 January, not by what happens on the day. A candidate rule: governorship contested on
-6 February, at least 3,000 units, and the state party's candidate lost the state in the 2023 presidential
-vote. Lagos alone is the fallback if reading capacity is short.
+Decided in outline on 12 December 2026; the numbers in the rule are still open.
 
-All units on the commission's list are in the sample. None is dropped for bad data; see section 7.
+- Lagos: all units (13,325 in 2023), whatever happens in January.
+- Test states: every state with a governorship election on 6 February where the governor's party's
+  presidential candidate lost the state on 16 January, or won it by less than a stated margin
+  **[decide: the margin; 5 points of valid votes is the working figure]**. The official state totals
+  declared after 16 January decide membership; nothing else does.
+- Placebo states: states with a governorship election where the governor's party won the January vote by
+  more than that margin, and the eight states with no governorship election.
+
+The rule uses January results, so the list of states is not known when the plan is registered. The rule
+is what is registered.
+
+Reading capacity. The number of test states cannot be known in advance, so a cap is registered too
+**[decide]**: all units are read in Lagos; in every other test or placebo state a random sample of wards,
+drawn by a seed fixed in the registered plan, with every unit in a drawn ward read. The share of wards is
+set so that total reading outside Lagos does not exceed a stated number of units (working figure: 40,000
+per election, about three times Lagos).
+
+Capture. On each election night and the days after, unit lists and upload times are saved for all states.
+Sheets are downloaded for Lagos and for sampled wards once the state lists are known. The 2023 sheets
+were still on the portal in December 2026, so other sheets can be fetched later if needed.
+
+No unit is dropped for bad data; see section 7.
 
 ## 5. Measures
 
@@ -102,9 +133,18 @@ either side of zero have nearly the same mix of voters; it points to someone act
 slope with no jump (model 2) is consistent with coercion aimed at an area's reputation and equally with
 losers' supporters staying home. This plan cannot separate those two and will say so.
 
-Comparison that does not rely on the jump **[decide: keep or drop]**: eight states hold no governorship
-election on 6 February, only assembly votes. If the slope in model 2 is as steep there as in states where the
-governorship is at stake, demobilisation is the simpler reading.
+5. Test against placebo states (H5). Model 1 pooled over test states with state fixed effects, and the
+   same over placebo states; the difference between the two jumps with its standard error. The slope of
+   model 2 is compared in the same way: if it is as steep where no governorship is at stake,
+   demobilisation is the simpler reading.
+
+Survey (Lagos only). After 6 February, voters around a sample of units close to a margin of zero in
+January are asked about threats, party agents and thugs at the unit, vote buying, and why they did
+or did not vote, with indirect formats for sensitive items; party unit agents and ward executives are
+asked how they are assessed, including a paired vignette (a unit lost by two votes against one won by
+two). Sample size, instrument and analysis are registered separately once the ethics application is
+approved **[Blair: application to be submitted now, since fieldwork cannot wait for review after the
+vote]**.
 
 ## 7. Data problems, handled in the open
 
@@ -142,7 +182,9 @@ that public official tallies need no review.]**
 
 - Forward-looking and registered in advance, because the March 2023 unit figures were never typed by anyone.
 - "Labour share" becomes "share against the state party", so the design carries to states other than Lagos.
-- The 2019 comparison is dropped (no unit data found). The no-governorship states take its place, if kept.
+- The 2019 comparison is dropped (no unit data found). Placebo states take its place.
+- Sample: Lagos plus states chosen by a rule on January's state results, not a fixed list.
+- Framing: the dual use of unit-level counting, not publication on the portal.
 - The figure and estimates of the brief's step 3 are unchanged in form.
 
 ## 12. Timetable
