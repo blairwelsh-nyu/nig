@@ -77,3 +77,21 @@ LATER THE SAME DAY: NO SIGN-IN IS NEEDED (Blair, and the site's own page code)
   the photograph. Not confirmed: it has to be seen on a unit that has one.
 - The page gets its lists from a separate data address and sends an application key that is written in
   the page's public code. Fetching from that address directly was not done.
+
+
+2023 LAGOS SHEETS STILL ON THE PORTAL (checked 12 Dec 2026, evening)
+Eight list requests to the portal's data address, one at a time; no sheet was downloaded.
+  - Governorship, 18 March 2023, Lagos (portal id 6407dc6cce35006e9216e6e4): 13,325 units listed,
+    13,322 with a result sheet. All 20 LGAs and 245 wards are listed.
+  - Presidential, 25 February 2023 (portal id 63f8f25b594e164f8146a213): 176,846 units nationwide,
+    167,443 with a sheet. Lagos count not yet taken.
+  - Three randomly drawn Lagos wards (174 units, governorship): every unit had a sheet; 165 are PDF
+    files and 9 are JPEG images; median size 3.8 MB, mean 4.5 MB. At that size the Lagos governorship
+    sheets come to roughly 60 GB.
+  - The "updated" time on most 2023 records was overwritten on 8 April 2024 (a storage move, by the
+    look of it), so it cannot be used as the upload time. The sheet's file name carries a Unix time
+    (for example ...-1679164594.pdf is 18 March 2023, 18:36 UTC), which may be the upload time; not
+    yet checked against the February times saved in March 2023 by the GitHub project.
+  - The 2023 sheets are stored on docs.inecelectionresults.net, which this environment does not yet
+    allow, so no 2023 sheet has been opened. Whether the two-reader pipeline reads 2023 sheets (PDF,
+    2023 layout, 18 party rows or so) as well as it read the 2026 Osun sheets is untested.
