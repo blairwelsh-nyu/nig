@@ -70,7 +70,9 @@ smaller against larger units, and with against without an APC agent's signature 
 [a density test for bunching of March margins just above zero among units lost in February; the
 discontinuity at ward level]. The causal claim is limited to units near a tie. A power calculation will
 be filed as an amendment after February is transcribed and before March is. A replication of the same
-test in the 2027 elections is registered separately.
+test in the 2027 elections is registered separately. The result sheets do not measure intimidation
+directly. We plan surveys of voters in a sample of these units, if feasible, to measure it; each survey
+will be registered separately before fieldwork.
 
 **9. Title**
 

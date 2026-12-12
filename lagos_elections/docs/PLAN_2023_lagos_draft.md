@@ -184,8 +184,14 @@ Exploratory only: whether the unit's February sheet was on the public portal by 
 What each can show. A jump at zero is hard to explain by voters staying home, because units just either
 side of zero have nearly the same voters. With H3 it points to action against opposition voters in units
 known to have been lost. A slope without a jump is equally consistent with demobilisation, and the paper
-will say so. Without a direct measure of intimidation, the claim is "targeting on revealed results". The
-direct measure would be a survey, which is outside this plan and would be registered separately if run.
+will say so.
+
+Direct measure of intimidation. The sheets measure turnout and vote counts, not intimidation. The project
+plans a direct measure: surveys of voters in a sample of Lagos units, run if feasible, asking about
+intimidation at and around the polling unit. Each survey is registered in its own plan before fieldwork,
+and its sample is drawn from the units in this plan so that survey answers can be set against the unit's
+February result. If no survey is run, the claim from this plan alone is "targeting on revealed results",
+and the paper will use that wording.
 
 Scope of the causal claim. Model 1 is a regression discontinuity and is causal for one thing: the effect
 of a unit being narrowly lost, not narrowly won, on what happens there three weeks later. It says nothing

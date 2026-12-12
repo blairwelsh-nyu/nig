@@ -137,9 +137,11 @@ losers' supporters staying home. This plan cannot separate those two and will sa
    model 2 is compared in the same way: if it is as steep where no governorship is at stake,
    demobilisation is the simpler reading.
 
-Surveys are not part of this plan (Blair, 12 December 2026). A survey of voters or of party agents, if
-either is run, gets its own registered plan. Without a direct measure the claim here is "targeting on
-revealed results", not "intimidation".
+Direct measure of intimidation (Blair, 12 December 2026). The sheets measure turnout and vote counts, not
+intimidation. The project plans a direct measure: surveys in Lagos, run if feasible, asking voters about
+intimidation at and around their polling unit. Each survey is registered in its own plan before
+fieldwork, with its sample drawn from the units in this plan. If no survey is run, the claim from this
+plan alone is "targeting on revealed results", not "intimidation".
 
 ## 7. Data problems, handled in the open
 
