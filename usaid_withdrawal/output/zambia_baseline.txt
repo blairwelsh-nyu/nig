@@ -1,0 +1,35 @@
+Zambia: baseline voting in USAID-run and CDC-run provinces
+CDC provinces  : EASTERN, LUSAKA, SOUTHERN, WESTERN
+USAID provinces: CENTRAL, COPPERBELT, LUAPULA, MUCHINGA, NORTH-WESTERN, NORTHERN
+
+2016: 156 constituencies, 1 not matched to a province by name
+2021: 156 constituencies, 0 not matched to a province by name
+
+UPND (Hichilema) share of valid presidential votes, per cent, by province
+               upnd_2016  upnd_2021  change agency  stations_2026  registered_2026
+province                                                                          
+EASTERN             16.4       39.0    22.6    CDC           1690          1129444
+LUSAKA              37.2       54.6    17.4    CDC           1766          1430889
+WESTERN             81.6       84.5     2.9    CDC           1234           629352
+SOUTHERN            91.8       93.5     1.7    CDC           1725          1103275
+LUAPULA             14.3       32.3    18.0  USAID           1124           694681
+MUCHINGA            13.5       32.3    18.8  USAID            748           435536
+NORTHERN            21.8       38.1    16.3  USAID           1182           722403
+COPPERBELT          34.9       57.5    22.5  USAID           1934          1296446
+CENTRAL             54.5       62.5     8.0  USAID           1235           820079
+NORTH-WESTERN       86.8       89.5     2.7  USAID            891           524195
+
+CDC  : UPND 56.7% in 2016, 65.9% in 2021 (change +9.2); 6,415 polling stations and 4,292,960 registered voters in 2026
+USAID: UPND 37.9% in 2016, 52.6% in 2021 (change +14.7); 7,114 polling stations and 4,493,340 registered voters in 2026
+
+READING (written by hand)
+- The two groups are close to equal in size, and each holds both strongholds of
+  the ruling party (Southern and Western on the CDC side, North-Western on the
+  USAID side) and weak areas (Eastern; Luapula, Muchinga, Northern).
+- But they are not alike on average. The ruling party was 19 points stronger in
+  the CDC provinces in 2016 and gained 5.5 points less there between 2016 and
+  2021. A plain comparison of the two groups in 2026 would pick this up.
+- With only ten provinces, the comparison has to be made close to the province
+  borders where the agency changes (for example Western against North-Western,
+  Eastern against Muchinga, Lusaka against Central), using results below
+  constituency level.
