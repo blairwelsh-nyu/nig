@@ -1,0 +1,30 @@
+WOODLAND AND POPULATION BY DISTANCE TO THE BOUNDARY OF LARGE RESERVES (six bandit states; descriptive)
+negative = inside the reserve. Woodland: tree cover or shrubland, ESA WorldCover 2020. Population: WorldPop 2015.
+
+ km from line   cells  woodland %  people per sq km
+  -10 to  -9    1262        63.7              31.5
+   -9 to  -8    1315        62.5              32.8
+   -8 to  -7    1903        61.6              32.0
+   -7 to  -6    1997        59.0              33.9
+   -6 to  -5    2588        55.6              36.5
+   -5 to  -4    3506        52.0              39.3
+   -4 to  -3    4064        47.0              44.4
+   -3 to  -2    6286        41.3              52.5
+   -2 to  -1    5158        36.6              63.6
+   -1 to   0    5744        32.5              79.8
+    0 to   1    5816        28.4              98.5
+    1 to   2    5728        25.9             106.5
+    2 to   3    8264        24.6             108.6
+    3 to   4    6658        23.5             112.9
+    4 to   5    7354        23.1             113.5
+    5 to   6    6976        22.8             121.5
+    6 to   7    6614        22.4             128.3
+    7 to   8    7599        22.9             137.3
+    8 to   9    6464        22.8             147.1
+    9 to  10    7426        23.2             144.4
+
+Within 3 km inside the line: woodland 37.0%, 64.9 people per sq km
+Within 3 km outside the line: woodland 26.1%, 105.0 people per sq km
+
+Notes: boundaries are the simplified shapes the database serves and may be off by a kilometre or more, which
+blurs any break. The population map is modelled partly from land cover, so the two columns are not independent.

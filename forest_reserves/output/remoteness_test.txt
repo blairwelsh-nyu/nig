@@ -1,0 +1,71 @@
+FOREST RESERVES: DO THEY ADD ANYTHING BEYOND REMOTENESS AND BUSH? (descriptive)
+Blocks (5 km): 11,541 in 140 LGAs; events 2018-25 9,855, abductions 1,911, events 2010-17 460
+Large reserves cover 14.8% of the six states. Unreserved woodland patches of 100 sq km or more: 32, covering 11.2% (woodland of any kind outside reserves: 15.5%)
+Woodland share inside large reserves 47%, outside 21%
+
+Block means by distance to a large reserve
+band      blocks  pop/km2  pop 25km (000)  road km  town km  wood %  wood10 %  ev/100k 18-25
+inside      1691     54.2             228     11.9     31.9      47        41           23.3
+0-5         1353    114.0             300      8.9     28.6      24        29           49.1
+5-10        1438    135.5             312      8.1     26.3      23        25           39.7
+10-20       2541    137.8             333      7.8     24.9      23        23           39.5
+20-40       2993    167.6             391      6.7     20.4      20        20           24.1
+40+         1525    224.9             518      4.9     22.1      13        13           10.6
+
+Same, by distance to large unreserved woodland
+inside      1306     55.4             210     10.8     28.5      75        62           32.4
+0-5         1658     86.5             230      9.3     25.8      36        43           43.2
+5-10        1041    105.1             255      8.5     23.9      26        29           27.7
+10-20       1651    136.5             274      7.6     22.9      22        22           25.3
+20-40       2185    116.3             318      7.4     25.2      17        17           25.5
+40+         3700    224.6             535      6.5     24.6       6         7           28.0
+
+Events 2018-25: rate ratios against blocks 40+ km away (95% interval), Poisson, clustered by LGA
+               res inside             res 0-5            res 5-10           res 10-20           res 20-40
+M1      3.02 (1.59- 5.75)   6.69 (3.82-11.70)   5.48 (3.21- 9.36)   5.50 (3.40- 8.89)   3.41 (2.13- 5.46)
+M2      2.50 (1.40- 4.48)   5.22 (3.07- 8.88)   4.28 (2.50- 7.33)   4.49 (2.75- 7.32)   3.12 (1.94- 5.03)
+M3      2.56 (1.40- 4.69)   5.02 (2.94- 8.56)   4.23 (2.47- 7.25)   4.51 (2.77- 7.36)   3.20 (1.99- 5.14)
+M4      3.07 (1.65- 5.73)   5.26 (3.11- 8.89)   4.23 (2.47- 7.24)   4.44 (2.74- 7.21)   3.12 (1.95- 4.99)
+M5      0.64 (0.31- 1.30)   1.12 (0.61- 2.04)   0.85 (0.46- 1.58)   0.91 (0.54- 1.53)   0.80 (0.51- 1.26)
+M4 unreserved woodland bands:   inside 1.90 (0.91-3.97)  0-5 1.48 (0.86-2.54)  5-10 0.99 (0.56-1.74)  10-20 0.97 (0.58-1.61)  20-40 0.83 (0.60-1.15)
+M5 unreserved woodland bands:   inside 2.04 (0.86-4.84)  0-5 1.79 (0.97-3.30)  5-10 1.02 (0.55-1.87)  10-20 1.41 (0.86-2.31)  20-40 1.08 (0.71-1.63)
+M3 other terms (coef, se): lpop 1.489 (0.073); lpop25 -1.234 (0.146); d_road -0.011 (0.012); d_town -0.002 (0.005); wood -0.979 (0.435); wood10 1.080 (0.559)
+
+Abductions 2018-25: rate ratios against blocks 40+ km away (95% interval), Poisson, clustered by LGA
+               res inside             res 0-5            res 5-10           res 10-20           res 20-40
+M1      3.32 (1.50- 7.34)   8.34 (4.38-15.87)   6.68 (3.68-12.12)   7.94 (4.61-13.67)   4.07 (2.41- 6.88)
+M2      2.98 (1.48- 6.01)   6.84 (3.83-12.21)   5.35 (2.96- 9.66)   6.57 (3.79-11.41)   3.68 (2.13- 6.36)
+M3      3.01 (1.43- 6.32)   6.52 (3.62-11.75)   5.33 (2.94- 9.64)   6.68 (3.83-11.63)   3.84 (2.21- 6.67)
+M4      4.10 (1.94- 8.65)   6.99 (3.94-12.41)   5.20 (2.88- 9.40)   6.43 (3.72-11.10)   3.67 (2.13- 6.31)
+M5      0.73 (0.31- 1.72)   1.30 (0.69- 2.44)   0.89 (0.45- 1.76)   1.13 (0.65- 1.96)   0.84 (0.53- 1.33)
+M4 unreserved woodland bands:   inside 3.58 (1.68-7.64)  0-5 2.17 (1.14-4.14)  5-10 1.12 (0.61-2.06)  10-20 1.10 (0.62-1.93)  20-40 0.87 (0.62-1.21)
+M5 unreserved woodland bands:   inside 3.84 (1.79-8.22)  0-5 2.69 (1.25-5.80)  5-10 1.35 (0.68-2.67)  10-20 2.17 (1.28-3.68)  20-40 1.29 (0.90-1.84)
+M3 other terms (coef, se): lpop 1.592 (0.078); lpop25 -1.350 (0.183); d_road -0.021 (0.012); d_town -0.005 (0.006); wood -1.114 (0.545); wood10 1.420 (0.690)
+
+Events 2010-17: rate ratios against blocks 40+ km away (95% interval), Poisson, clustered by LGA
+               res inside             res 0-5            res 5-10           res 10-20           res 20-40
+M1      1.05 (0.34- 3.24)   2.81 (1.38- 5.72)   1.88 (0.86- 4.09)   1.65 (0.82- 3.31)   1.78 (0.89- 3.58)
+M2      1.04 (0.35- 3.09)   2.82 (1.40- 5.69)   1.75 (0.78- 3.90)   1.55 (0.77- 3.13)   1.74 (0.87- 3.49)
+M3      1.11 (0.36- 3.44)   2.62 (1.25- 5.48)   1.79 (0.76- 4.22)   1.60 (0.77- 3.32)   1.87 (0.90- 3.88)
+M4      1.06 (0.29- 3.88)   2.44 (1.13- 5.26)   1.57 (0.73- 3.34)   1.52 (0.74- 3.11)   1.98 (1.00- 3.92)
+M5      0.52 (0.13- 2.19)   1.47 (0.47- 4.56)   0.75 (0.21- 2.73)   0.79 (0.25- 2.43)   1.20 (0.44- 3.27)
+M4 unreserved woodland bands:   inside 1.06 (0.14-8.04)  0-5 2.26 (0.73-7.01)  5-10 0.94 (0.28-3.16)  10-20 2.29 (0.97-5.41)  20-40 1.49 (0.71-3.11)
+M5 unreserved woodland bands:   inside 1.50 (0.16-14.25)  0-5 2.48 (0.65-9.51)  5-10 0.66 (0.15-2.92)  10-20 1.55 (0.56-4.32)  20-40 1.10 (0.44-2.74)
+M3 other terms (coef, se): lpop 1.502 (0.097); lpop25 -0.539 (0.183); d_road 0.016 (0.021); d_town -0.011 (0.009); wood -2.044 (0.986); wood10 2.318 (1.149)
+
+Added after seeing the results above: the same models on precisely located events only, to see whether the
+loss of the gradient within LGAs (M5) comes from events being placed at district towns.
+
+Events 2018-25, geo_precision 1 only: rate ratios against blocks 40+ km away (95% interval), Poisson, clustered by LGA
+               res inside             res 0-5            res 5-10           res 10-20           res 20-40
+M1      2.93 (1.69- 5.07)   5.91 (3.76- 9.27)   5.08 (3.23- 8.01)   4.90 (3.21- 7.48)   3.06 (1.98- 4.73)
+M2      2.59 (1.56- 4.28)   4.93 (3.19- 7.64)   4.27 (2.72- 6.70)   4.32 (2.83- 6.59)   2.91 (1.90- 4.46)
+M3      2.57 (1.54- 4.31)   4.60 (2.98- 7.11)   4.16 (2.65- 6.53)   4.31 (2.83- 6.57)   2.95 (1.93- 4.52)
+M4      3.17 (1.88- 5.35)   4.76 (3.09- 7.35)   4.16 (2.66- 6.51)   4.28 (2.82- 6.50)   2.94 (1.93- 4.48)
+M5      0.94 (0.53- 1.67)   1.42 (0.85- 2.36)   1.17 (0.71- 1.94)   1.29 (0.82- 2.03)   1.04 (0.72- 1.52)
+M4 unreserved woodland bands:   inside 2.50 (1.36-4.58)  0-5 1.28 (0.81-2.02)  5-10 0.91 (0.56-1.48)  10-20 1.19 (0.77-1.83)  20-40 0.94 (0.69-1.29)
+M5 unreserved woodland bands:   inside 3.07 (1.64-5.74)  0-5 1.79 (1.07-3.02)  5-10 1.33 (0.83-2.11)  10-20 1.72 (1.16-2.56)  20-40 1.31 (0.99-1.74)
+M3 other terms (coef, se): lpop 1.097 (0.057); lpop25 -0.717 (0.128); d_road -0.022 (0.009); d_town -0.000 (0.004); wood -1.179 (0.320); wood10 1.422 (0.474)
+
+Notes: events sit where ACLED places them, usually the nearest named settlement. Population is 2015. The woodland
+map is 2020. Distances are block means. Nothing here separates what reserves do from where they were put.
