@@ -143,8 +143,16 @@ January are asked about threats, party agents and thugs at the unit, vote buying
 or did not vote, with indirect formats for sensitive items; party unit agents and ward executives are
 asked how they are assessed, including a paired vignette (a unit lost by two votes against one won by
 two). Sample size, instrument and analysis are registered separately once the ethics application is
-approved **[Blair: application to be submitted now, since fieldwork cannot wait for review after the
-vote]**.
+approved.
+
+Timing of the survey. Blair's board usually takes up to 12 weeks. An application submitted by 19 December
+2026 would be decided by about 13 March 2027; one submitted by 9 January, by about 3 April. Fieldwork is
+planned for 5 April to 31 May 2027, eight to sixteen weeks after the vote. That is after the January
+margins are read and the sample is drawn, and after Ramadan (about 8 February to 9 March; dates to be
+checked). The application describes the sample by rule (units within a stated distance of a zero margin
+in January), since the units themselves cannot be known until then. Any Nigerian ethics approval runs in
+parallel **[Blair: which body, and its turnaround]**. The module for party agents and ward executives
+does not depend on the 2027 result and can be fielded in the same window or later.
 
 ## 7. Data problems, handled in the open
 
@@ -198,4 +206,6 @@ that public official tallies need no review.]**
 | 16 to 20 January | January sheets captured with times; margin computed and frozen | Claude |
 | Before 6 February | Power filled in; any change to the plan registered as an amendment | Both |
 | 6 to 12 February | February sheets captured | Claude |
-| March | Reading, hand check, estimates | Both |
+| By 9 January at the latest | Ethics application for the Lagos survey submitted (12 weeks' review) | Blair, text from Claude if wanted |
+| March | Reading, hand check, estimates; survey sample drawn from January margins | Both |
+| 5 April to 31 May | Survey fieldwork in Lagos | Blair's field partner |
