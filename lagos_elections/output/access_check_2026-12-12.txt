@@ -62,3 +62,18 @@ WHAT THE PORTAL SHOWS AFTER SIGN-IN (from screenshots Blair sent on 12 December;
 - Mock sheets have tiny counts, so they do not test how well multi-digit handwriting is read. Sheets from
   a real election (Osun, August 2026, if the portal still lists it) are the right pilot.
 - Still not established: the portal's terms on saving sheets, and any way to get sheets in bulk.
+
+LATER THE SAME DAY: NO SIGN-IN IS NEEDED (Blair, and the site's own page code)
+- Blair reports that the unit lists and the quick view of each sheet open without an account. The quick
+  view shows the unit name and code, ward, LGA, the time the sheet was created, and the photograph.
+- The Osun governorship election of August 2026 is listed on the portal, so real sheets are available
+  for a reading pilot.
+- Neither the portal nor the commission's main site has a robots file. The portal's notice says "By
+  continuing to the result section, you agree to the Terms of Use as defined by INEC" and points to the
+  commission's main site, where no terms-of-use page was found (only privacy and cookie policies, and
+  "All Rights Reserved"). The privacy policy says nothing on automated access.
+- The page's code shows a field for an accreditation number per unit and a separate request for a unit's
+  accreditation. So the portal may show the device's count of accredited voters as a typed number beside
+  the photograph. Not confirmed: it has to be seen on a unit that has one.
+- The page gets its lists from a separate data address and sends an application key that is written in
+  the page's public code. Fetching from that address directly was not done.
