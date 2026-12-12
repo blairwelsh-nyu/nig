@@ -105,6 +105,41 @@ if tn:
     P(f"  accredited voters equal votes cast exactly on {pct(acc, len(tn))}")
 dis = [n for n in both if not settled(n)]
 P(f"\nSheets a person would need to look at: {len(dis)}")
+
+# ---- Added after seeing the first results (12 Dec 2026); the figures above are unchanged ----
+P("\nAdded after seeing the first results")
+def why(n):
+    a, b = R["A"][n], R["B"][n]
+    va = [num(a[c]) or 0 for c in V]; vb = [num(b[c]) or 0 for c in V]
+    if va != vb: return "readers differ on a party row"
+    if a["total_table"] != b["total_table"]: return "readers differ on the table total"
+    if num(a["total_table"]) is None: return "table total left blank or unreadable (both readers)"
+    return "rows do not sum to the written total (both readers agree on what is written)"
+wc = {}
+for n in dis: wc[why(n)] = wc.get(why(n), 0) + 1
+P("Why the unsettled sheets were unsettled:")
+for k, v in sorted(wc.items(), key=lambda x: -x[1]): P(f"  {v:3d}  {k}")
+def settled2(n):
+    a, b = R["A"][n], R["B"][n]
+    va = [num(a[c]) or 0 for c in V]; vb = [num(b[c]) or 0 for c in V]
+    if va != vb: return False
+    tot = a["total_table"] == b["total_table"] and num(a["total_table"]) == sum(va)
+    box = a["valid_box"] == b["valid_box"] and num(a["valid_box"]) == sum(va)
+    return tot or box
+st2 = [n for n in both if settled2(n)]
+P(f"Looser rule (readers agree on every party row, and the rows sum to the table total or to box #7, "
+  f"whichever both readers agree on): {pct(len(st2), len(both))}")
+P(f"  sheets a person would need to look at under the looser rule: {len(both) - len(st2)}")
+if tn:
+    import statistics as S
+    tv = {n: 100 * (num(R['A'][n]['valid_box']) + num(R['A'][n]['rejected'])) / num(R['A'][n]['registered']) for n in tn if num(R['A'][n]['registered'])}
+    wards = {}
+    for n, v in tv.items(): wards.setdefault("-".join(R['A'][n]['code'].split("-")[:3]), []).append(v)
+    dev = [v - S.mean(vs) for vs in wards.values() if len(vs) > 1 for v in vs]
+    P(f"Spread of votes cast as a share of registered ({len(tv)} sheets, {len(wards)} wards): "
+      f"standard deviation {S.pstdev(tv.values()):.1f} points overall, {S.pstdev(dev):.1f} points within wards")
+    reg = sorted(num(R['A'][n]['registered']) for n in tv)
+    P(f"Registered voters per unit: median {reg[len(reg)//2]}, range {reg[0]} to {reg[-1]}")
 os.makedirs(os.path.join(PROJ, "output"), exist_ok=True)
 open(os.path.join(PROJ, "output", "pilot_reading_check.txt"), "w").write(out.getvalue())
 open(os.path.join(D, "unsettled.txt"), "w").write("\n".join(dis) + "\n")

@@ -1,0 +1,53 @@
+READING PILOT: OSUN GOVERNORSHIP ELECTION, 15 AUGUST 2026
+Sheets in the sample: 120 (random units in 15 random wards; photographs from INEC's portal)
+
+Reader A: rows returned for 120 of 120 (100%); rows with the wrong number of columns: 0
+  unit code on the sheet matches the portal's filing: 120 of 120 (100%)
+  a count marked unreadable (?): 0 of 120 (0%)
+  legibility 1 / 2 / 3: 79 / 38 / 3; sheets with a visible alteration: 45 of 120 (38%); words disagree with figures: 5
+  party rows sum to the table total: 92 of 98 (94%)
+  table total equals box #7: 92 of 98 (94%)
+  issued minus unused equals used: 95 of 117 (81%)
+  spoiled + rejected + valid equals used: 95 of 107 (89%)
+  accredited at least valid + rejected: 107 of 117 (91%);  registered at least accredited: 119 of 119 (100%)
+
+Reader B: rows returned for 120 of 120 (100%); rows with the wrong number of columns: 0
+  unit code on the sheet matches the portal's filing: 120 of 120 (100%)
+  a count marked unreadable (?): 1 of 120 (1%)
+  legibility 1 / 2 / 3: 58 / 55 / 7; sheets with a visible alteration: 54 of 120 (45%); words disagree with figures: 14
+  party rows sum to the table total: 90 of 98 (92%)
+  table total equals box #7: 91 of 98 (93%)
+  issued minus unused equals used: 92 of 117 (79%)
+  spoiled + rejected + valid equals used: 91 of 105 (87%)
+  accredited at least valid + rejected: 105 of 117 (90%);  registered at least accredited: 118 of 118 (100%)
+
+Agreement between the two readers (120 sheets read by both)
+  code         120 of 120 (100%)
+  registered   117 of 120 (98%)
+  accredited   116 of 120 (97%)
+  issued       118 of 120 (98%)
+  unused       116 of 120 (97%)
+  spoiled      115 of 120 (96%)
+  rejected     118 of 120 (98%)
+  valid_box    117 of 120 (98%)
+  used         118 of 120 (98%)
+  total_table  117 of 120 (98%)
+  party rows   1795 of 1800 (100%) of single rows; all 15 rows of a sheet: 116 of 120 (97%)
+
+Settled without a person (readers agree on every party row and the total, and rows sum to it): 90 of 120 (75%)
+Turnout inputs agreed (registered, accredited, valid, rejected): 110 of 120 (92%)
+  on those sheets, votes cast as a share of registered voters: median 47%, range 24% to 83%
+  accredited voters equal votes cast exactly on 93 of 110 (85%)
+
+Sheets a person would need to look at: 30
+
+Added after seeing the first results
+Why the unsettled sheets were unsettled:
+   19  table total left blank or unreadable (both readers)
+    4  readers differ on a party row
+    4  rows do not sum to the written total (both readers agree on what is written)
+    3  readers differ on the table total
+Looser rule (readers agree on every party row, and the rows sum to the table total or to box #7, whichever both readers agree on): 110 of 120 (92%)
+  sheets a person would need to look at under the looser rule: 10
+Spread of votes cast as a share of registered (110 sheets, 15 wards): standard deviation 10.4 points overall, 8.3 points within wards
+Registered voters per unit: median 625, range 86 to 1324
