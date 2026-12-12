@@ -92,6 +92,16 @@ Eight list requests to the portal's data address, one at a time; no sheet was do
     look of it), so it cannot be used as the upload time. The sheet's file name carries a Unix time
     (for example ...-1679164594.pdf is 18 March 2023, 18:36 UTC), which may be the upload time; not
     yet checked against the February times saved in March 2023 by the GitHub project.
-  - The 2023 sheets are stored on docs.inecelectionresults.net, which this environment does not yet
-    allow, so no 2023 sheet has been opened. Whether the two-reader pipeline reads 2023 sheets (PDF,
-    2023 layout, 18 party rows or so) as well as it read the 2026 Osun sheets is untested.
+  - Correction, same evening. Each 2023 record names three addresses for its sheet. The first
+    ("url", on docs.inecelectionresults.net) is dead: that domain has lapsed and answers every address
+    with a parking page. The portal's own page opens the second ("document_url", on
+    irev-results.lon1.digitaloceanspaces.com), and that one works. Records for February 2023 are
+    mixed: in 15 sampled Lagos wards, 502 presidential sheets are JPEG images on the portal's cache,
+    245 are PDF files on the working address above, and 56 of 803 (7%) are listings with no file
+    behind them.
+  - Pilot fetch, 2023 Lagos: 60 randomly drawn units in 15 randomly drawn wards. Governorship sheet
+    saved for 60 of 60; presidential sheet saved for 53 of 60 (the other 7 are listings with no
+    file). Sheets are kept outside this repository.
+  - First impression from looking at thumbnails: the 2023 photographs are rougher than Osun 2026.
+    Many are sideways or upside down, several are dim, and the forms differ (16 party rows for
+    governor, 18 for president; the eight counts sit in a full-width list, not a box at top right).

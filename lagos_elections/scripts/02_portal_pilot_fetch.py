@@ -16,6 +16,9 @@ repository. Only counts are ever transcribed from them.
 Usage:
   python -I 02_portal_pilot_fetch.py <saved main script of the portal> <election id> <output folder>
          [--wards 25] [--sheets 200] [--seed 20261212] [--pause 2.0]
+         [--state 25]            ask for one state's wards (needed for a nationwide election)
+         [--same-units FILE]     fetch only the units listed in an earlier run's units.csv, so that
+                                 two elections can be compared unit by unit
 Writes into the output folder: lga.json, ward_<id>.json, sheets/<unit code>.<ext>, manifest.csv
 (one row per request: what, status, bytes, time) and units.csv (unit code, names, upload time,
 accreditation number if the portal gives one, sheet file).
@@ -35,7 +38,10 @@ import urllib.request
 UA = "research-data-collection/1.0 (academic; python-urllib)"
 BASE = "https://dolphin-app-sleqh.ondigitalocean.app/api/v1/"
 BUCKET = "https://etransmission-result-docs.s3.eu-west-2.amazonaws.com/"
-SHEET_HOSTS = {"etransmission-result-docs.s3.eu-west-2.amazonaws.com", "inc-s3-cache.incportals.com"}  # where the portal keeps sheets
+SHEET_HOSTS = {"etransmission-result-docs.s3.eu-west-2.amazonaws.com", "inc-s3-cache.incportals.com",
+               "irev-results.lon1.digitaloceanspaces.com"}  # where the portal keeps sheets (the last holds 2023)
+# Not docs.inecelectionresults.net: the 2023 records also name it, but the domain has lapsed and
+# answers every address with a parking page. The portal's own page opens document_url first.
 MAX_LIST_REQUESTS = 80      # LGA and ward lists
 MAX_SHEETS = 250
 
@@ -43,6 +49,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("mainjs"); ap.add_argument("election"); ap.add_argument("out")
 ap.add_argument("--wards", type=int, default=25); ap.add_argument("--sheets", type=int, default=200)
 ap.add_argument("--seed", type=int, default=20261212); ap.add_argument("--pause", type=float, default=2.0)
+ap.add_argument("--state", type=int); ap.add_argument("--same-units")
 a = ap.parse_args()
 if not re.fullmatch(r"[0-9a-f]{24}", a.election):
     sys.exit("election id must be 24 hex characters")
@@ -107,7 +114,8 @@ p = os.path.join(a.out, "lga.json")
 if os.path.exists(p):
     lga = json.load(open(p))
 else:
-    lga = api(f"elections/{a.election}/lga", "lga list"); json.dump(lga, open(p, "w"))
+    path = f"elections/{a.election}/lga" + (f"/state/{a.state}" if a.state else "")
+    lga = api(path, "lga list"); json.dump(lga, open(p, "w"))
 wards = wards_in(lga)
 if not wards:  # wards not nested: ask LGA by LGA
     ids = []
@@ -137,19 +145,29 @@ print(f"units with a sheet in sampled wards: {len(units)}")
 
 # 3. sheets for a random sample of units
 rows = []
-for code in rng.sample(sorted(units), min(a.sheets, len(units))):
+if a.same_units:
+    want = [r["pu_code"] for r in csv.DictReader(open(a.same_units))]
+    chosen = [c for c in want if c in units]
+    print(f"units asked for: {len(want)}; of those with a sheet in this election: {len(chosen)}")
+else:
+    chosen = rng.sample(sorted(units), min(a.sheets, len(units)))
+for code in chosen[:a.sheets]:
     u = units[code]; doc = u["document"]
     url = doc.get("document_url") or doc.get("url") or ""
     if not url:
         continue
     if not url.startswith("http"):
         url = BUCKET + url.lstrip("/")
+    if urllib.parse.urlparse(url).path in ("", "/"):  # a record with no file behind it (seen for February 2023)
+        rows.append([code, u.get("name", ""), "", "", "", "", "skipped: listed but no file"]); continue
     if urllib.parse.urlparse(url).scheme != "https" or urllib.parse.urlparse(url).hostname not in SHEET_HOSTS:
         rows.append([code, u.get("name", ""), "", "", "", "", "skipped: sheet is on another host"]); continue
     ext = os.path.splitext(urllib.parse.urlparse(url).path)[1].lower() or ".bin"
     f = os.path.join(a.out, "sheets", code.replace("/", "-") + ext)
     if not os.path.exists(f):
         body, _ = fetch(url, {}, f"sheet {code}")
+        if not (body[:4] == b"%PDF" or body[:2] == b"\xff\xd8" or body[:4] == b"\x89PNG"):
+            sys.exit(f"stopped: sheet {code} is not a PDF or an image ({len(body)} bytes); nothing saved")
         open(f, "wb").write(body)
     pu = u.get("polling_unit") or {}
     rows.append([code, u.get("name", ""), (pu.get("ward") or {}).get("name", ""), (pu.get("lga") or {}).get("name", ""),
