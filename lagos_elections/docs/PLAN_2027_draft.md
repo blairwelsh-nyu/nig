@@ -43,7 +43,7 @@ nationally may simply stay home three weeks later. Section 6 says which tests ca
 |---|---|---|
 | Unit list with codes, ward, LGA | Commission's register tables, published before each election | Typed tables exist for recent state elections; 2027 not yet seen |
 | Registered voters per unit | Same tables | As above |
-| January and February results per unit (votes by party, accredited voters, total cast, rejected) | Scanned result sheets (Form EC8A) on the commission's portal; typed files promised by Electrack (CC BY 4.0) | Sheets need a portal account. Typed files not guaranteed. See `output/access_check_2026-12-12.txt` |
+| January and February results per unit (votes by party, accredited voters, total cast, rejected) | Scanned result sheets (Form EC8A) on the commission's portal; typed files promised by Electrack (CC BY 4.0) | Sheets need no account (checked 12 Dec). Typed files not guaranteed. See `output/access_check_2026-12-12.txt` |
 | Time each sheet appeared, and whether it was later replaced | Portal metadata | Was available for February 2023. To be captured from the first hours |
 | Compound shared by units | Built from unit names within a ward (method and manual check in `output/first_look.txt`, item 6) | Built for Lagos 2023: 984 locations with 2+ units, 2,251 units |
 | Motor parks, Lagos | OpenStreetMap | 41 mapped, too thin. **[decide: drop H4, or build a better list by hand]** |
@@ -52,8 +52,9 @@ nationally may simply stay home three weeks later. Section 6 says which tests ca
 Reading the sheets. If no complete typed file exists, sheets are read by machine, twice, with rules fixed in
 advance: party figures must sum to the stated total, figures must match the words, and total cast must not
 exceed accredited voters. Sheets failing a rule or where the two readings differ go to a person. A random
-sample of 500 sheets per election is typed by hand and the error rate is reported **[decide: budget; a pilot
-on about 200 Osun or mock-exercise sheets comes first]**.
+sample of 500 sheets per election is typed by hand and the error rate is reported **[decide: budget]**.
+Pilots on 120 Osun 2026 sheets and 113 Lagos 2023 sheets have been run (`output/pilot_reading_check*.txt`);
+the reading rules that came out of them are set out in `PLAN_2023_lagos_draft.md`, section 4.
 
 ## 4. Sample
 
@@ -148,9 +149,9 @@ that public official tallies need no review.]**
 
 | By | Step | Who |
 |---|---|---|
-| 19 December | Portal account; see what the mock exercise shows; read the terms | Blair |
+| Done | No portal account is needed; mock exercise seen; no terms page exists | Blair, Claude |
 | 19 December | Decisions marked above; email to Electrack | Blair |
-| 23 December | Unit list for chosen states; compound identifier; reading pilot on about 200 sheets | Claude, pilot with Blair's approval |
+| 23 December | Unit list for chosen states; compound identifier (reading pilots done) | Claude |
 | 9 January | Plan registered (OSF or EGAP) | Blair, text from this draft |
 | 16 to 20 January | January sheets captured with times; margin computed and frozen | Claude |
 | Before 6 February | Power filled in; any change to the plan registered as an amendment | Both |
