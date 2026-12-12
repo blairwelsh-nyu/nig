@@ -1,0 +1,99 @@
+Kenya, 2024: viral-load samples by the agency behind the supporting partner (my classification)
+agency
+CDC           793763
+USAID         487380
+DoD            71486
+none/other     14867
+
+population matched for 46 of 47 counties; missing: ['Trans Nzoia']
+
+Counties by lead agency (USAID share of samples >= 60% / <= 40%; under 2 samples per 1,000 people = little support)
+  CDC or DoD         18: Bomet, Homa Bay, Kericho, Kiambu, Kirinyaga, Kisii, Kisumu, Kitui, Lamu, Machakos, Makueni, Migori, Muranga, Nairobi, Nandi, Narok, Nyeri, Siaya
+  USAID              23: Baringo, Bungoma, Busia, Elgeyo Marakwet, Embu, Isiolo, Kajiado, Kakamega, Kilifi, Kwale, Laikipia, Meru, Nakuru, Nyamira, Nyandarua, Samburu, Taita Taveta, Tana River, Trans Nzoia, Turkana, Uasin Gishu, Vihiga, West Pokot
+  little US support   4: Garissa, Mandera, Marsabit, Wajir
+  mixed               2: Mombasa, Tharaka Nithi
+
+Outcome figures from the Controller of Budget's 2025/26 annual report
+  wage-bill growth = total county compensation of employees, 2025/26 against 2024/25 (per cent)
+  the 2024/25 figure is the one quoted in the 2025/26 report, rounded to Kshs 10 million
+
+                    n  growth_median  growth_mean  health_wage_share  health_wage_per_head  samples_per_1000
+lead                                                                                                        
+CDC or DoD         18            7.2          6.2               48.2                2289.5              19.2
+USAID              23            4.3          8.4               46.9                2395.9              18.4
+little US support   4            5.6         10.0               39.8                2698.5               0.3
+mixed               2            9.3          9.3               53.7                3955.2              30.9
+
+all counties with both figures: n=43
+  correlation of wage-bill growth with USAID-supported patients per 1,000: -0.05; with CDC-supported: +0.10; with all: +0.05
+dropping growth outside -20..+30% (likely misprints): n=40
+  correlation of wage-bill growth with USAID-supported patients per 1,000: -0.21; with CDC-supported: -0.07; with all: -0.19
+
+Counties with the largest and smallest wage-bill growth
+                              lead  usaid_per_1000  cdc_per_1000  comp_prev_text  comp_employees  comp_growth
+county                                                                                                       
+Machakos                CDC or DoD             0.0          15.6          7340.0          6368.7        -13.2
+Kisumu                  CDC or DoD            16.1          82.5          5950.0          5542.0         -6.9
+Laikipia                     USAID            16.3           1.3          3500.0          3313.7         -5.3
+Bomet                   CDC or DoD             0.0           0.0          3750.0          3586.7         -4.4
+Embu                         USAID            12.7           2.9          3690.0          3559.1         -3.5
+Nairobi                 CDC or DoD            12.7          27.8         18380.0         17817.0         -3.1
+Kwale                        USAID            17.0           1.6          4120.0          3994.9         -3.0
+Busia                        USAID            40.7           3.5          3640.0          3618.4         -0.6
+Vihiga                       USAID            26.0           5.8          3120.0          3130.5          0.3
+Kakamega                     USAID            22.6           4.7          6920.0          6987.0          1.0
+Baringo                      USAID             8.7           0.0          3960.0          4015.1          1.4
+Nyamira                      USAID            29.4           0.0          3450.0          3505.6          1.6
+Turkana                      USAID             7.3           0.0          6080.0          6216.0          2.2
+Nyeri                   CDC or DoD             0.0          26.9          4510.0          4620.9          2.5
+Meru                         USAID             9.0           4.5          5290.0          5441.6          2.9
+Lamu                    CDC or DoD             0.0           0.0          1930.0          1988.6          3.0
+Taita Taveta                 USAID            19.8           3.9          3570.0          3707.7          3.9
+Kilifi                       USAID            17.2           3.6          4640.0          4857.7          4.7
+Mandera          little US support             0.1           0.0          5030.0          5273.5          4.8
+West Pokot                   USAID             6.3           0.0          3350.0          3514.3          4.9
+Homa Bay                CDC or DoD             0.0         100.6          5880.0          6199.0          5.4
+Wajir            little US support             0.1           0.0          4940.0          5215.3          5.6
+Tharaka Nithi                mixed            10.7           7.5          3000.0          3172.7          5.8
+Kajiado                      USAID            18.1           1.0          5260.0          5589.6          6.3
+Kericho                 CDC or DoD             0.0           0.4          3770.0          4010.4          6.4
+Elgeyo Marakwet              USAID            11.0           0.0          2980.0          3176.7          6.6
+Nandi                   CDC or DoD             0.0           0.0          3700.0          3965.7          7.2
+Muranga                 CDC or DoD             0.0          17.7          4640.0          4997.1          7.7
+Kiambu                  CDC or DoD             0.1          17.9          7880.0          8510.2          8.0
+Tana River                   USAID             2.7           0.1          2390.0          2639.9         10.5
+Kitui                   CDC or DoD             0.0          16.1          5320.0          5892.8         10.8
+Migori                  CDC or DoD             0.0          71.2          3740.0          4143.4         10.8
+Narok                   CDC or DoD             0.0           1.0          5550.0          6166.7         11.1
+Makueni                 CDC or DoD             0.0          16.3          4900.0          5464.6         11.5
+Uasin Gishu                  USAID            33.7           0.1          4860.0          5459.8         12.3
+Mombasa                      mixed            23.3          18.5          6940.0          7833.9         12.9
+Kisii                   CDC or DoD             0.0          34.2          5640.0          6492.6         15.1
+Garissa          little US support             1.4           0.0          4550.0          5443.5         19.6
+Nyandarua                    USAID            14.4           3.3          2620.0          3142.1         19.9
+Isiolo                       USAID             3.0           0.4          2070.0          2539.8         22.7
+Nakuru                       USAID            20.0           1.6          6470.0          8513.5         31.6
+Siaya                   CDC or DoD             0.0         117.9          3340.0          4435.9         32.8
+Bungoma                      USAID            16.7           2.1          4700.0          7533.3         60.3
+
+Viral-load samples received at laboratories, by county group (2026 is to about 12 December)
+                     2022    2023    2024    2025    2026  2023 as share of 2024  2025 as share of 2024  2026 as share of 2024
+lead                                                                                                                          
+CDC or DoD         628654  777474  881742  744451  444576                   0.88                   0.84                   0.50
+USAID              283957  366577  425970  307013  247108                   0.86                   0.72                   0.58
+little US support     241    1262    1603    1347    1314                   0.79                   0.84                   0.82
+mixed               47872   62121   59675   49396   29591                   1.04                   0.83                   0.50
+
+Median county, year as share of 2024
+            r2023  r2025  r2026
+lead                           
+CDC or DoD   0.88   0.87   0.56
+USAID        0.87   0.76   0.56
+
+Samples by the agency behind the partner, 2024 and 2025
+              2024    2025  2025 as share of 2024
+agency                                           
+CDC         793763  679335                   0.86
+DoD          71486   60682                   0.85
+USAID       487380  346933                   0.71
+none/other   14867   14179                   0.95

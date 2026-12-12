@@ -1,0 +1,260 @@
+year,county,partner,facilities_sending,samples_received,tests_valid
+2024,Baringo,Tujenge Jamii,0,5788,5774
+2024,Baringo,No Partner,0,34,34
+2024,Baringo,USAID Tujenge Jamii,0,7,7
+2024,Bomet,HJF-South Rift Valley,0,13078,12967
+2024,Bomet,No Partner,0,272,270
+2024,Bungoma,USAID Dumisha Afya,0,27313,27085
+2024,Bungoma,KCCB ACTS,1,3467,3457
+2024,Bungoma,USAID AMPATH Uzima,0,550,539
+2024,Bungoma,No Partner,0,288,287
+2024,Bungoma,LVCT PRISONS,0,77,77
+2024,Bungoma,Jamii Tekelezi  Program,0,40,40
+2024,Busia,USAID Dumisha Afya,0,36272,35977
+2024,Busia,KCCB ACTS,1,2998,2965
+2024,Busia,No Partner,0,225,212
+2024,Busia,LVCT PRISONS,1,150,149
+2024,Busia,USAID AMPATH Uzima,0,138,135
+2024,Busia,Fahari ya Jamii project,0,0,0
+2024,Elgeyo Marakwet,USAID AMPATH Uzima,0,5008,4993
+2024,Elgeyo Marakwet,No Partner,0,0,0
+2024,Elgeyo Marakwet,EGPAF ZUIA,0,0,0
+2024,Embu,Jamii Tekelezi  Program,0,7702,7617
+2024,Embu,CHAK CHAP STAWISHA,0,1416,1405
+2024,Embu,LVCT Dhibiti,1,180,180
+2024,Embu,LVCT PRISONS,0,166,166
+2024,Embu,No Partner,0,31,31
+2024,Embu,Afya Jijini project,0,0,0
+2024,Embu,EGPAF ZUIA,0,0,0
+2024,Garissa,Aphia Plus Imarisha,0,1000,952
+2024,Garissa,EGPAF ZUIA,0,151,149
+2024,Garissa,No Partner,0,105,102
+2024,Homa Bay,LVCT VUKISHA 95,0,86044,96840
+2024,Homa Bay,KCCB ACTS,0,23155,26258
+2024,Homa Bay,EGPAF Timiza,0,2766,3176
+2024,Homa Bay,COUNTY GOVERNMENT OF HOMA BAY,0,1916,2201
+2024,Homa Bay,No Partner,0,174,181
+2024,Homa Bay,EGPAF-TIMIZA90 (Homabay),0,4,4
+2024,Homa Bay,IRDO Tuungane 3,0,0,0
+2024,Homa Bay,KCCB-KARP,0,0,0
+2024,Homa Bay,UCSF - FACES,0,0,0
+2024,Isiolo,Aphia Plus Imarisha,0,805,766
+2024,Isiolo,LVCT PRISONS,0,102,82
+2024,Isiolo,No Partner,0,47,43
+2024,Isiolo,EGPAF ZUIA,0,5,5
+2024,Kajiado,Fahari ya Jamii project,0,20184,20122
+2024,Kajiado,KCCB ACTS,1,621,621
+2024,Kajiado,LVCT PRISONS,1,543,541
+2024,Kajiado,No Partner,0,0,0
+2024,Kakamega,USAID Nuru ya Mtoto,0,42135,41828
+2024,Kakamega,KCCB ACTS,0,8118,8086
+2024,Kakamega,LVCT PRISONS,0,733,723
+2024,Kakamega,No Partner,0,183,182
+2024,Kakamega,USAID Boresha Jamii,0,154,153
+2024,Kakamega,USAID AMPATH Uzima,0,7,7
+2024,Kakamega,LVCT,0,4,4
+2024,Kericho,HJF-South Rift Valley,0,17772,17698
+2024,Kericho,LVCT PRISONS,1,338,336
+2024,Kericho,No Partner,0,119,119
+2024,Kiambu,LVCT Dhibiti,0,30751,30032
+2024,Kiambu,KCCB ACTS,0,10999,10818
+2024,Kiambu,CHAK CHAP Uzima,0,1139,1119
+2024,Kiambu,CHAK-CDC HIV-AIDS Program,0,256,255
+2024,Kiambu,Aphia Plus HCM,0,147,139
+2024,Kiambu,No Partner,0,102,102
+2024,Kiambu,UON CRISSP+,0,42,39
+2024,Kiambu,EGPAF ZUIA,0,37,36
+2024,Kiambu,LVCT PRISONS,0,23,22
+2024,Kiambu,DREAM Kenya Trust,0,21,20
+2024,Kiambu,Fahari ya Jamii project,0,0,0
+2024,Kiambu,HJF-Nairobi,0,0,0
+2024,Kiambu,LVCT,0,0,0
+2024,Kilifi,Stawisha Pwani,0,24984,24742
+2024,Kilifi,Mkomani Clinic Society,1,4917,4902
+2024,Kilifi,No Partner,0,1115,1112
+2024,Kilifi,LVCT PRISONS,0,328,326
+2024,Kilifi,Fahari ya Jamii project,0,0,0
+2024,Kirinyaga,LVCT Dhibiti,0,9988,9973
+2024,Kirinyaga,KCCB ACTS,0,3186,3183
+2024,Kirinyaga,No Partner,0,646,641
+2024,Kirinyaga,LVCT PRISONS,0,20,20
+2024,Kirinyaga,UON CRISSP+,0,0,0
+2024,Kirinyaga,LVCT,0,0,0
+2024,Kisii,LVCT VUKISHA 95,0,37721,37391
+2024,Kisii,KCCB ACTS,1,5305,5186
+2024,Kisii,LVCT PRISONS,0,190,187
+2024,Kisii,No Partner,0,130,130
+2024,Kisii,LVCT,0,54,54
+2024,Kisumu,CIHEB ENTRENCH,0,72668,79075
+2024,Kisumu,KCCB ACTS,0,22130,24310
+2024,Kisumu,USAID Nuru ya Mtoto,0,18470,20187
+2024,Kisumu,HJF Kisumu West,0,12655,12616
+2024,Kisumu,UCSF Clinical Kisumu,1,541,587
+2024,Kisumu,No Partner,0,188,187
+2024,Kisumu,USAID Boresha Jamii,0,164,181
+2024,Kisumu,Fahari ya Jamii project,0,0,0
+2024,Kisumu,Aphia Plus HCM,0,0,0
+2024,Kitui,CIHEB PACT IMARA,0,14753,14620
+2024,Kitui,CHAK CHAP STAWISHA,0,3177,3212
+2024,Kitui,CHAK-CDC HIV-AIDS Program,0,282,294
+2024,Kitui,No Partner,0,182,163
+2024,Kitui,LVCT PRISONS,0,37,36
+2024,Kitui,UON CRISSP+,0,0,0
+2024,Kitui,EGPAF ZUIA,0,0,0
+2024,Kwale,Stawisha Pwani,0,14768,14563
+2024,Kwale,Mkomani Clinic Society,1,1390,1381
+2024,Kwale,No Partner,0,252,248
+2024,Laikipia,Tujenge Jamii,0,8453,8418
+2024,Laikipia,CHAK CHAP STAWISHA,0,597,596
+2024,Laikipia,No Partner,0,198,199
+2024,Laikipia,LVCT PRISONS,0,69,69
+2024,Laikipia,HJF-Nairobi,0,0,0
+2024,Laikipia,Jamii Tekelezi  Program,0,0,0
+2024,Lamu,No Partner,0,1065,1035
+2024,Machakos,CIHEB PACT IMARA,0,20446,19704
+2024,Machakos,CHAK CHAP STAWISHA,0,1588,1505
+2024,Machakos,LVCT PRISONS,0,205,205
+2024,Machakos,No Partner,0,87,82
+2024,Machakos,Aphia Plus HCM,0,10,10
+2024,Machakos,EGPAF ZUIA,0,0,0
+2024,Makueni,CIHEB PACT IMARA,0,14792,14748
+2024,Makueni,AIDS Healthcare Foundation (AHF),0,1616,1597
+2024,Makueni,CHAK CHAP STAWISHA,0,1271,1257
+2024,Makueni,No Partner,0,270,273
+2024,Mandera,Aphia Plus Imarisha,0,61,61
+2024,Mandera,No Partner,0,1,0
+2024,Marsabit,Aphia Plus Imarisha,0,142,122
+2024,Marsabit,No Partner,0,94,77
+2024,Marsabit,Fahari ya Jamii project,0,0,0
+2024,Meru,Jamii Tekelezi  Program,0,13070,12930
+2024,Meru,CHAK CHAP STAWISHA,0,6682,6699
+2024,Meru,Afya Jijini project,0,876,872
+2024,Meru,LVCT PRISONS,0,201,199
+2024,Meru,No Partner,0,66,66
+2024,Meru,Stawisha Pwani,0,0,0
+2024,Meru,CHAK-CDC HIV-AIDS Program,0,0,0
+2024,Meru,Fahari ya Jamii project,0,0,0
+2024,Meru,EGPAF ZUIA,0,0,0
+2024,Migori,CIHEB ENTRENCH,0,61238,60672
+2024,Migori,KCCB ACTS,0,15611,15534
+2024,Migori,MIGORI COUNTY HEALTH MANAGEMENT TEAM,0,2674,2634
+2024,Migori,No Partner,0,78,81
+2024,Migori,Fahari ya Jamii project,0,0,0
+2024,Migori,Jamii Tekelezi  Program,0,0,0
+2024,Mombasa,Stawisha Pwani,0,27922,27708
+2024,Mombasa,Mkomani Clinic Society,0,20069,19979
+2024,Mombasa,LVCT PRISONS,0,1500,1486
+2024,Mombasa,HJF-Nairobi,0,1357,1349
+2024,Mombasa,CHAK-CDC HIV-AIDS Program,1,837,837
+2024,Mombasa,No Partner,0,501,496
+2024,Mombasa,EGPAF ZUIA,0,233,235
+2024,Mombasa,Fahari ya Jamii project,0,0,0
+2024,Mombasa,AIDS Healthcare Foundation (AHF),0,0,0
+2024,Muranga,LVCT Dhibiti,0,17889,17820
+2024,Muranga,KCCB ACTS,0,663,661
+2024,Muranga,No Partner,0,188,186
+2024,Muranga,LVCT PRISONS,0,110,108
+2024,Muranga,Fahari ya Jamii project,0,0,0
+2024,Nairobi,UMB CONNECT,0,69796,69220
+2024,Nairobi,Fahari ya Jamii project,0,55550,55442
+2024,Nairobi,Coptic Hospital,0,43168,41633
+2024,Nairobi,CHAK CHAP Uzima,0,7417,7682
+2024,Nairobi,AIDS Healthcare Foundation (AHF),0,3545,3539
+2024,Nairobi,LVCT PRISONS,0,1776,1782
+2024,Nairobi,No Partner,0,1438,1428
+2024,Nairobi,Lea Toto Program,0,297,297
+2024,Nairobi,Aphia Plus HCM,0,35,35
+2024,Nairobi,CIHEB ENTRENCH,0,22,20
+2024,Nairobi,UMB PACT Kamili,0,8,8
+2024,Nairobi,UON-CoEHM,0,0,0
+2024,Nairobi,HJF-Nairobi,0,0,0
+2024,Nairobi,EGPAF ZUIA,0,0,0
+2024,Nairobi,USAID AMPATH Uzima,0,0,0
+2024,Nairobi,EDARP,0,0,0
+2024,Nairobi,IRDO Tuungane 3,0,0,0
+2024,Nairobi,UON CRISSP+,0,0,0
+2024,Nairobi,LVCT,0,0,0
+2024,Nakuru,Tujenge Jamii,0,43197,42840
+2024,Nakuru,KCCB ACTS,1,2700,2695
+2024,Nakuru,LVCT PRISONS,0,622,620
+2024,Nakuru,No Partner,0,519,516
+2024,Nakuru,HOPE Worldwide,0,50,50
+2024,Nakuru,HJF-South Rift Valley,0,0,0
+2024,Nakuru,HJF-Nairobi,0,0,0
+2024,Nakuru,EGPAF ZUIA,0,0,0
+2024,Nandi,HJF-South Rift Valley,0,13789,13696
+2024,Nandi,No Partner,0,89,87
+2024,Nandi,LVCT PRISONS,0,17,17
+2024,Nandi,USAID AMPATH Uzima,0,3,3
+2024,Narok,HJF-South Rift Valley,0,12834,12648
+2024,Narok,KCCB ACTS,0,1149,1141
+2024,Narok,LVCT PRISONS,0,32,32
+2024,Narok,No Partner,0,1,1
+2024,Nyamira,USAID Nuru ya Mtoto,0,17740,17662
+2024,Nyamira,USAID Boresha Jamii,0,80,80
+2024,Nyamira,No Partner,0,35,35
+2024,Nyandarua,Jamii Tekelezi  Program,0,9173,9120
+2024,Nyandarua,CHAK CHAP STAWISHA,0,2062,2061
+2024,Nyandarua,LVCT PRISONS,0,42,42
+2024,Nyandarua,No Partner,0,2,2
+2024,Nyandarua,KCCB ACTS,0,0,0
+2024,Nyeri,LVCT Dhibiti,0,14573,14550
+2024,Nyeri,KCCB ACTS,1,3307,3301
+2024,Nyeri,NYERI COUNTY DEPARTMENT OF HEALTH SERVICES,0,2455,2475
+2024,Nyeri,LVCT PRISONS,0,105,105
+2024,Nyeri,No Partner,0,84,84
+2024,Nyeri,Afya Jijini project,0,0,0
+2024,Nyeri,EGPAF ZUIA,0,0,0
+2024,Nyeri,HOPE Worldwide,0,0,0
+2024,Nyeri,UMB PACT Kamili,0,0,0
+2024,Samburu,Tujenge Jamii,0,2245,2240
+2024,Samburu,No Partner,0,6,6
+2024,Samburu,EGPAF ZUIA,0,0,0
+2024,Samburu,USAID Tujenge Jamii,0,0,0
+2024,Siaya,CHS-SHINDA,0,67069,78147
+2024,Siaya,Siaya MOH CoAg,0,37443,43383
+2024,Siaya,KCCB ACTS,0,12263,12213
+2024,Siaya,IRDO Tuungane 3,0,272,288
+2024,Siaya,LVCT PRISONS,1,97,161
+2024,Siaya,No Partner,0,47,44
+2024,Taita Taveta,Stawisha Pwani,0,6755,6626
+2024,Taita Taveta,Mkomani Clinic Society,1,1213,1229
+2024,Taita Taveta,LVCT PRISONS,0,111,108
+2024,Taita Taveta,No Partner,0,75,74
+2024,Taita Taveta,EGPAF ZUIA,0,0,0
+2024,Tana River,Aphia Plus Imarisha,0,847,835
+2024,Tana River,No Partner,0,65,65
+2024,Tana River,LVCT,0,21,20
+2024,Tharaka Nithi,Jamii Tekelezi  Program,0,4138,4037
+2024,Tharaka Nithi,CHAK CHAP STAWISHA,1,2121,2111
+2024,Tharaka Nithi,CHAK CHAP Uzima,0,636,630
+2024,Tharaka Nithi,LVCT Dhibiti,0,211,203
+2024,Tharaka Nithi,No Partner,0,80,76
+2024,Tharaka Nithi,Afya Jijini project,0,51,50
+2024,Trans Nzoia,USAID AMPATH Uzima,0,21066,21028
+2024,Trans Nzoia,LVCT PRISONS,0,289,289
+2024,Trans Nzoia,No Partner,0,225,225
+2024,Trans Nzoia,AMPATH Plus,0,12,12
+2024,Turkana,Imarisha Jamii,0,11056,11026
+2024,Turkana,No Partner,0,241,241
+2024,Turkana,LVCT PRISONS,0,46,46
+2024,Turkana,EGPAF-TIMIZA90 (Turkana),0,0,0
+2024,Uasin Gishu,USAID AMPATH Uzima,0,39212,39098
+2024,Uasin Gishu,No Partner,0,132,133
+2024,Uasin Gishu,LVCT PRISONS,1,104,104
+2024,Uasin Gishu,HJF-South Rift Valley,0,1,1
+2024,Uasin Gishu,Fahari ya Jamii project,0,0,0
+2024,Uasin Gishu,HJF-Nairobi,0,0,0
+2024,Vihiga,USAID Nuru ya Mtoto,0,15366,15255
+2024,Vihiga,Coptic Hospital,1,2724,2714
+2024,Vihiga,KCCB ACTS,0,690,756
+2024,Vihiga,USAID Boresha Jamii,0,2,2
+2024,Vihiga,No Partner,0,2,2
+2024,Vihiga,Aphia Plus Western,0,0,0
+2024,Vihiga,Aphia Plus HCM,0,0,0
+2024,Wajir,Aphia Plus Imarisha,0,48,48
+2024,Wajir,No Partner,0,1,1
+2024,Wajir,Fahari ya Jamii project,0,0,0
+2024,West Pokot,USAID AMPATH Uzima,0,3911,3901
+2024,West Pokot,LVCT PRISONS,0,15,15
+2024,West Pokot,No Partner,0,2,5
