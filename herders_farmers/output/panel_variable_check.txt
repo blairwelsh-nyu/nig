@@ -1,0 +1,67 @@
+HOUSEHOLD PANEL SURVEY: WHAT IS RECORDED (from the public variable lists, not the data)
+
+Wave 1, 2010-11 (catalogue 1002): 2,596 variables in 99 files
+  herbicide used on plot         yes,  16 variables; first: sect11c_plantingw1.s11cq10 "Have you used herbicide on [PLOT]since the new year?" (rows in file: 5887)
+  organic fertiliser on plot     not found
+  inorganic fertiliser on plot   yes,   1 variables; first: sect11d_plantingw1.s11dq1 "Have you used any fertilizer on [PLOT] since beginning of new year?" (rows in file: 5790)
+  animal traction on plot        yes,   4 variables; first: sect11c_plantingw1.s11cq19 "Did you use any animals for traction on your plot in the last 12 month" (rows in file: 5887)
+  grazing or crop residue        not found
+  land dispute                   not found
+  damage by livestock            not found
+  conflict or violence           not found
+  theft of crops or livestock    yes,   4 variables; first: sect11h_plantingw1.s11hq20a "How much of [CROP] was lost to rotting, insects, rodents, theft (Quant" (rows in file: 11766)
+  coordinates (offset)           yes,   2 variables; first: NGA_HouseholdGeovariables_Y1.lat_dd_mod "EA Latitude Modified" (rows in file: 5000)
+
+Wave 2, 2012-13 (catalogue 1952): 3,016 variables in 103 files
+  herbicide used on plot         yes,  15 variables; first: sect11c2_plantingw2.s11c2q10 "HAVE YOU USED HERBICIDE ON PLOT SINCE THE NEW YEAR?" (rows in file: 5796)
+  organic fertiliser on plot     not found
+  inorganic fertiliser on plot   yes,   1 variables; first: sect11d_plantingw2.s11dq1 "HAVE YOU USED ANY FERTILIZER ON [PLOT]?" (rows in file: 5769)
+  animal traction on plot        yes,   4 variables; first: sect11c2_plantingw2.s11c2q19 "DID YOU USE ANY ANIMALS FOR TRACTION ON PLOT?" (rows in file: 5796)
+  grazing or crop residue        not found
+  land dispute                   yes,  10 variables; first: sect11b2_plantingw2.s11b2q4 "How likely is that someone will dispute your ownership over [PLOT]?" (rows in file: 5802)
+  damage by livestock            not found
+  conflict or violence           not found
+  theft of crops or livestock    not found
+  coordinates (offset)           yes,   2 variables; first: NGA_HouseholdGeovars_Y2.LAT_DD_MOD "EA Latitude (offset)" (rows in file: 4803)
+
+Wave 3, 2015-16 (catalogue 2734): 2,907 variables in 104 files
+  herbicide used on plot         yes,  15 variables; first: secta11c2_harvestw3.s11c2q10 "HAVE YOU USED HERBICIDE ON PLOT SINCE THE NEW YEAR?" (rows in file: 5916)
+  organic fertiliser on plot     yes,   9 variables; first: secta11d_harvestw3.s11dq1 "HAVE YOU USED ORGANIC OR INORGANIC FERTILIZER ON [PLOT]?" (rows in file: 5916)
+  inorganic fertiliser on plot   yes,  55 variables; first: secta11d_harvestw3.s11dq1 "HAVE YOU USED ORGANIC OR INORGANIC FERTILIZER ON [PLOT]?" (rows in file: 5916)
+  animal traction on plot        yes,   4 variables; first: secta11c2_harvestw3.s11c2q19 "DID YOU USE ANY ANIMALS FOR TRACTION ON PLOT?" (rows in file: 5916)
+  grazing or crop residue        not found
+  land dispute                   not found
+  damage by livestock            not found
+  conflict or violence           yes,   1 variables; first: sectc6a2_harvestw3.c6aq12d "A member of this community will be a victim of violence in the next 12" (rows in file: 500)
+  theft of crops or livestock    not found
+  coordinates (offset)           yes,   2 variables; first: NGA_HouseholdGeovars_Y3.LAT_DD_MOD "EA Latitude (offset)" (rows in file: 4613)
+
+Wave 4, 2018-19 (catalogue 3557): 2,917 variables in 97 files
+  herbicide used on plot         yes,   3 variables; first: secta11c2_harvestw4.s11c2q10 "Did HH use herbicide on [PLOT] during the 2018/2019 agricultural seaso" (rows in file: 8293)
+  organic fertiliser on plot     yes,   3 variables; first: secta11c2_harvestw4.s11dq36 "Did HH use any organic fertilizer on [PLOT]?" (rows in file: 8293)
+  inorganic fertiliser on plot   yes,   7 variables; first: secta11c2_harvestw4.s11dq1a "Did HH use any inorganic fertilizer on [PLOT] during the 2018/2019 ag " (rows in file: 8293)
+  animal traction on plot        yes,   5 variables; first: secta11c2_harvestw4.s11c2q19 "Did HH use any animals for traction on [PLOT]?" (rows in file: 8293)
+  grazing or crop residue        not found
+  land dispute                   not found
+  damage by livestock            yes,   2 variables; first: sect11j_plantingw4.s11jq20 "Did HH have to compensate any farmer/HH for damage caused by [LIVESTOC" (rows in file: 3877)
+  conflict or violence           not found
+  theft of crops or livestock    not found
+  coordinates (offset)           yes,   2 variables; first: nga_householdgeovars_y4.lat_dd_mod "Latitude Modified" (rows in file: 5116)
+
+Wave 5, 2023-24 (catalogue 6410): 4,278 variables in 108 files
+  herbicide used on plot         yes,   8 variables; first: secta11c2_harvestw5.s11c2q1 "Did HH use herbicide on [PLOT] during the 2023/2024 agricultural seaso" (rows in file: 6041)
+  organic fertiliser on plot     yes,   5 variables; first: secta11c2_harvestw5.s11c2q11 "Did HH use any organic fertilizer on [PLOT]? (2023/24 ag season)" (rows in file: 6041)
+  inorganic fertiliser on plot   yes,  16 variables; first: secta11c2_harvestw5.s11c2q5 "Did HH use inorganic fertilizer on [PLOT] during the 2023/2024 agricul" (rows in file: 6041)
+  animal traction on plot        yes,  12 variables; first: secta11c2_harvestw5.s11c2q14 "Did HH use any animals for traction on [PLOT] in the 2023/24 ag season" (rows in file: 6041)
+  grazing or crop residue        not found
+  land dispute                   not found
+  damage by livestock            yes,   2 variables; first: sect11j_plantingw5.s11jq21 "Did HH have to compensate any farmer/HH for damage caused by [LIVESTOC" (rows in file: 2963)
+  conflict or violence           yes,   2 variables; first: sect1b_plantingw5.s1bq3b__1 "Main reasons [NAME] was forced to move?: ARMED CONFLICT" (rows in file: 27421)
+  theft of crops or livestock    yes,   7 variables; first: sect1d_plantingw5.s1dq8d__8 "Unexpected shock?: Theft of crops cash, livestock or other property" (rows in file: 27421)
+  coordinates (offset)           yes,   2 variables; first: nga_householdgeovariables_y5.lat_mod "Reference latitude, anonymized to maintain confidentiality of place" (rows in file: 4883)
+
+Wave 5 conditions of use (quoted):
+  Before being granted access to the dataset, all users have to formally agree:
+  1. To make no copies of any files or portions of files to which s/he is granted access except those authorized by the data depositor.
+  2. Not to use any technique in an attempt to learn the identity of any person, establishment, or sampling unit not identified on public use data files.
+  3. To hold in strictest confidence the identification of any establishment or individual that may be inadvertently revealed in any documents or discussion, or analysis. Such inadvertent identification revealed in her/his analysis will be immediately brought to the attention of the data depositor.

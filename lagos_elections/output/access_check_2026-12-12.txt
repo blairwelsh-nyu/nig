@@ -1,0 +1,46 @@
+2027 elections: will polling-unit data be obtainable? (checked 12 December 2026)
+
+Nothing from these sources is stored in this repository.
+
+WHAT THE LAW AND THE RULES SAY (read from the text published by PLAC:
+"Electoral Act 2026 including INEC Regulations and Guidelines for the Conduct of Elections 2026")
+- Electoral Act 2026, section 60(3): the Presiding Officer "shall electronically transmit the results
+  from each polling unit to IREV portal" after Form EC8A is signed and stamped. Proviso: if
+  transmission fails "as a result of communication failure", the signed paper form is the primary record.
+- Regulations, clause 40: the Presiding Officer shall (i) use the BVAS to transmit "the validated Polling
+  Unit results (Form EC8A). Validation shall be conducted primarily through the e-EC8A", and (ii) use the
+  BVAS to transmit "a scanned copy of the result of the Polling Unit" to the portal.
+- Regulations, clause on accreditation: the Presiding Officer records the total accredited voters "in the
+  Form EC8A Series and the e-EC8A in the BVAS".
+  So this cycle INEC collects two things per unit: a scanned sheet, and an electronic form with figures.
+- Neither text says the electronic figures will be shown to the public. Press summaries (not opened; hosts
+  not allowed here) say a National Assembly panel and PLAC queried INEC on 1 December 2026 about the new
+  form, and that INEC describes it as a verification tool.
+
+DATES (press, several outlets): presidential and National Assembly 16 January 2027; governorship and
+state assemblies 6 February 2027.
+
+HOW THE SYSTEM PERFORMED THIS YEAR (press summaries only)
+- Osun governorship, 15 August 2026: reports of 3,292 of 3,763 units uploaded, later "more than 92.53%".
+- Mock exercise, 28 November 2026: observers (Yiaga Africa) reported the portal listing 176,846 units
+  against INEC's 177,299, one presiding officer refusing to upload, and missing metadata on some sheets.
+
+ROUTES TO THE DATA
+1. INEC's portal (www.inecelectionresults.ng). Scanned sheets, visible after sign-in. The public address
+   returns an empty application shell here, so its terms were not read. Needs an account: Blair's decision.
+2. Electrack. Home page promises spreadsheet files of unit results, including its own reading of the
+   sheets INEC uploads, under CC BY 4.0, frozen and archived after the election. Its live results address
+   (results.electrack.ng) answered "401" on 12 December: sign-in required, nothing public yet. Whether it
+   covered Osun or the mock exercise is not known. Coverage of its own observers depends on partner groups.
+3. NEIS. Robots file refuses Anthropic's agents; not read.
+4. Reading the scanned sheets ourselves. Lagos: 13,325 units x 2 elections. All 28 governorship states: far
+   more. Feasible for one or a few states, with a paid reading step and a hand-checked sample.
+
+READING
+- Scanned sheets for most units are very likely to exist on INEC's portal within days of each vote, and
+  a person with an account can see them. That part is no longer the doubt it was in 2023.
+- Typed figures are not guaranteed from anyone. INEC holds them (the electronic form) but has not said it
+  will publish them. Electrack says it will; it has no record I could verify.
+- Turnout needs accredited and registered voters per unit. Both are written on the sheet. Registered
+  voters per unit are also published by INEC before each election as typed tables.
+- Not established: whether the portal's terms permit saving sheets in bulk; whether sheets stay up.
