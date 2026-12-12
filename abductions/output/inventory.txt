@@ -1,0 +1,13 @@
+ACLED file: 47648 events, 1999-01-01 to 2025-12-06
+nigeria.csv.zip on working branch: False; on origin/main: True
+DHS household recodes: ['NGHR53DT.zip', 'NGHR6ADT.zip', 'NGHR7BDT.zip', 'NGHR8BDT.zip']
+DHS birth recodes: ['NGBR53DT.zip', 'NGBR6ADT.zip', 'NGBR7BDT.zip', 'NGBR8BDT.zip']
+DHS GPS files: ['NGGE7BFL.zip', 'NGGE8AFL.zip']
+DHS covariate files: ['NGGC7BFL.zip', 'NGGC8AFL.zip']
+DHS individual recodes: none
+DHS household member recodes: none
+DHS full bundles: ['NG_1990_DHS_10152026_2059_261966.zip', 'NG_2003_DHS_10152026_2059_261966.zip']
+Afrobarometer files: ['NIG_r1.csv.xlsx', 'NIG_r2.csv.xlsx', 'NIG_r3.csv.xlsx', 'NIG_r4.csv.xlsx', 'NIG_r5.csv.xlsx', 'NIG_r6.csv.xlsx']
+CHIRPS: 168 monthly files, 2005 to 2018
+Nigeria Watch nigeria_watch_list.csv: 21603 rows, 2006-06-01 to 2016-12-31
+Nigeria Watch nigeria_watch_details.csv: 521 rows, 2006-07-01 to 2016-12-31

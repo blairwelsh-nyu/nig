@@ -1,0 +1,85 @@
+Large abductions (15+): 845; dropped for geo_precision 3: 2
+   used: 843; flagged as a count spread over several places: 111
+   by group and period: {'F': {'to 2013': 2, '2014-18': 13, '2019-23': 97, '2024-25': 100}, 'M': {'to 2013': 0, '2014-18': 3, '2019-23': 2, '2024-25': 2}, 'U': {'to 2013': 5, '2014-18': 21, '2019-23': 320, '2024-25': 278}}
+
+A. Clusters and usual-resident girls aged 10-19, by nearest-event class (exclusive, in this order: F, M, U, not yet treated)
+  buffer 20 km
+                                  clusters  girls   boys
+    round class_20                                      
+    2018  F: women or girls             95   1744   1808
+          M: all male (no F)            20    214    256
+          U: sex not stated only       226   3050   2887
+          none in window               950  13478  13586
+          not yet treated               91   1212   1284
+    2024  F: women or girls             79   1532   1550
+          M: all male (no F)            17    200    218
+          U: sex not stated only       260   3413   3369
+          none in window               928  13408  13130
+          not yet treated               96   1326   1264
+  buffer 30 km
+                                  clusters  girls   boys
+    round class_30                                      
+    2018  F: women or girls            141   2536   2623
+          M: all male (no F)            30    333    357
+          U: sex not stated only       296   3855   3653
+          none in window               795  11447  11645
+          not yet treated              120   1527   1543
+    2024  F: women or girls            129   2325   2239
+          M: all male (no F)            32    375    405
+          U: sex not stated only       319   4125   4193
+          none in window               767  11227  10957
+          not yet treated              133   1827   1737
+  buffer 40 km
+                                  clusters  girls  boys
+    round class_40                                     
+    2018  F: women or girls            186   3334  3375
+          M: all male (no F)            45    483   514
+          U: sex not stated only       373   4723  4570
+          none in window               647   9544  9694
+          not yet treated              131   1614  1668
+    2024  F: women or girls            177   3021  2863
+          M: all male (no F)            41    475   527
+          U: sex not stated only       399   5080  5226
+          none in window               633   9462  9192
+          not yet treated              130   1841  1723
+
+   Lethal violence without abduction (10+ deaths) in the window, clusters within the buffer and outside any large-abduction buffer:
+     20 km: 2018: 254 clusters (of 462 near such violence), 2024: 276 clusters (of 480 near such violence)
+     30 km: 2018: 324 clusters (of 666 near such violence), 2024: 330 clusters (of 674 near such violence)
+     40 km: 2018: 359 clusters (of 858 near such violence), 2024: 357 clusters (of 849 near such violence)
+
+B. Other counts
+  20 km, 2018: F15 (15+ females stated) 38 clusters, 683 girls | F without spread-count events 93 clusters | F in the six north-west and Niger states 70 clusters | 2018 clusters already near a 2014-18 large abduction: 40, of which in F areas 6
+  20 km, 2024: F15 (15+ females stated) 34 clusters, 627 girls | F without spread-count events 79 clusters | F in the six north-west and Niger states 62 clusters | 
+  30 km, 2018: F15 (15+ females stated) 62 clusters, 1108 girls | F without spread-count events 139 clusters | F in the six north-west and Niger states 94 clusters | 2018 clusters already near a 2014-18 large abduction: 66, of which in F areas 12
+  30 km, 2024: F15 (15+ females stated) 58 clusters, 1034 girls | F without spread-count events 128 clusters | F in the six north-west and Niger states 89 clusters | 
+  40 km, 2018: F15 (15+ females stated) 96 clusters, 1777 girls | F without spread-count events 183 clusters | F in the six north-west and Niger states 120 clusters | 2018 clusters already near a 2014-18 large abduction: 97, of which in F areas 30
+  40 km, 2024: F15 (15+ females stated) 89 clusters, 1615 girls | F without spread-count events 176 clusters | F in the six north-west and Niger states 107 clusters | 
+
+C. Power. Girls 10-19 with attendance recorded: 39577; share attending 59.8%; cluster intraclass correlation 0.397; mean girls per cluster 14.4; design effect 6.30
+   (unweighted; survey weights do not enter the power calculation)
+   Within state and round (as with state-by-round fixed effects): intraclass correlation 0.245, design effect 4.28, residual variance 0.192 against 0.240; the detectable changes for girls' attendance below shrink by a factor of 0.74
+  buffer 20 km
+    F areas against all other clusters without a large abduction girls n (2018 treated, control; 2024 treated, control) = [1744, 14690, 1532, 14734]; smallest detectable change: girls' attendance 12.7 points; girl-boy gap 6.7 points
+    F areas against not-yet-treated only                         girls n (2018 treated, control; 2024 treated, control) = [1744, 1212, 1532, 1326]; smallest detectable change: girls' attendance 18.3 points; girl-boy gap 9.2 points
+    F areas against areas of other large abductions              girls n (2018 treated, control; 2024 treated, control) = [1744, 3264, 1532, 3613]; smallest detectable change: girls' attendance 14.7 points; girl-boy gap 7.7 points
+    M areas against all other clusters without a large abduction girls n (2018 treated, control; 2024 treated, control) = [214, 14690, 200, 14734]; smallest detectable change: girls' attendance 34.1 points; girl-boy gap 15.0 points
+    M areas against not-yet-treated only                         girls n (2018 treated, control; 2024 treated, control) = [214, 1212, 200, 1326]; smallest detectable change: girls' attendance 36.6 points; girl-boy gap 16.3 points
+    U areas against all other clusters without a large abduction girls n (2018 treated, control; 2024 treated, control) = [3050, 14690, 3413, 14734]; smallest detectable change: girls' attendance 9.5 points; girl-boy gap 5.1 points
+    U areas against not-yet-treated only                         girls n (2018 treated, control; 2024 treated, control) = [3050, 1212, 3413, 1326]; smallest detectable change: girls' attendance 16.2 points; girl-boy gap 8.1 points
+  buffer 30 km
+    F areas against all other clusters without a large abduction girls n (2018 treated, control; 2024 treated, control) = [2536, 12974, 2325, 13054]; smallest detectable change: girls' attendance 10.8 points; girl-boy gap 6.2 points
+    F areas against not-yet-treated only                         girls n (2018 treated, control; 2024 treated, control) = [2536, 1527, 2325, 1827]; smallest detectable change: girls' attendance 15.5 points; girl-boy gap 8.2 points
+    F areas against areas of other large abductions              girls n (2018 treated, control; 2024 treated, control) = [2536, 4188, 2325, 4500]; smallest detectable change: girls' attendance 12.4 points; girl-boy gap 6.8 points
+    M areas against all other clusters without a large abduction girls n (2018 treated, control; 2024 treated, control) = [333, 12974, 375, 13054]; smallest detectable change: girls' attendance 26.3 points; girl-boy gap 10.5 points
+    M areas against not-yet-treated only                         girls n (2018 treated, control; 2024 treated, control) = [333, 1527, 375, 1827]; smallest detectable change: girls' attendance 28.6 points; girl-boy gap 11.8 points
+    U areas against all other clusters without a large abduction girls n (2018 treated, control; 2024 treated, control) = [3855, 12974, 4125, 13054]; smallest detectable change: girls' attendance 8.8 points; girl-boy gap 4.7 points
+    U areas against not-yet-treated only                         girls n (2018 treated, control; 2024 treated, control) = [3855, 1527, 4125, 1827]; smallest detectable change: girls' attendance 14.2 points; girl-boy gap 7.1 points
+  buffer 40 km
+    F areas against all other clusters without a large abduction girls n (2018 treated, control; 2024 treated, control) = [3334, 11158, 3021, 11303]; smallest detectable change: girls' attendance 9.8 points; girl-boy gap 5.6 points
+    F areas against not-yet-treated only                         girls n (2018 treated, control; 2024 treated, control) = [3334, 1614, 3021, 1841]; smallest detectable change: girls' attendance 14.6 points; girl-boy gap 8.1 points
+    F areas against areas of other large abductions              girls n (2018 treated, control; 2024 treated, control) = [3334, 5206, 3021, 5555]; smallest detectable change: girls' attendance 10.9 points; girl-boy gap 6.1 points
+    M areas against all other clusters without a large abduction girls n (2018 treated, control; 2024 treated, control) = [483, 11158, 475, 11303]; smallest detectable change: girls' attendance 22.7 points; girl-boy gap 9.3 points
+    M areas against not-yet-treated only                         girls n (2018 treated, control; 2024 treated, control) = [483, 1614, 475, 1841]; smallest detectable change: girls' attendance 25.2 points; girl-boy gap 11.0 points
+    U areas against all other clusters without a large abduction girls n (2018 treated, control; 2024 treated, control) = [4723, 11158, 5080, 11303]; smallest detectable change: girls' attendance 8.3 points; girl-boy gap 4.6 points
+    U areas against not-yet-treated only                         girls n (2018 treated, control; 2024 treated, control) = [4723, 1614, 5080, 1841]; smallest detectable change: girls' attendance 13.7 points; girl-boy gap 7.4 points

@@ -1,0 +1,158 @@
+Sample sizes and weighted means, per cent (all clusters with coordinates)
+  1 school attendance, 10-19         n = {2018: 39519, 2024: 39410}  mean 2018 64.1, 2023-24 58.6 | boys 67.3 -> 61.0, girls 60.9 -> 56.3
+  2 ever married, 15-19              n = {2018: 16757, 2024: 15789}  mean 2018 15.1, 2023-24 12.1 | boys 3.6 -> 3.6, girls 26.0 -> 20.2
+  3 any birth, women 15-19           n = {2018: 8433, 2024: 8047}  mean 2018 15.9, 2023-24 11.3
+  4 four or more antenatal visits    n = {2018: 16996, 2024: 13657}  mean 2018 56.5, 2023-24 53.4
+  5 facility delivery                n = {2018: 19752, 2024: 15993}  mean 2018 40.5, 2023-24 43.3
+
+A. Cell means for the main case: F areas against comparison clusters, 30 km (weighted, per cent)
+  1 school attendance, 10-19
+    round              2018  2024  change
+    F area, boys       66.0  56.9    -9.1
+    F area, girls      52.5  53.6     1.1
+    comparison, boys   67.0  62.8    -4.1
+    comparison, girls  61.6  57.7    -3.8
+  2 ever married, 15-19
+    round              2018  2024  change
+    F area, boys        3.9   2.6    -1.3
+    F area, girls      38.9  25.9   -13.1
+    comparison, boys    3.5   3.8     0.4
+    comparison, girls  25.6  20.0    -5.6
+
+B. Buffer 20 km. Changes 2018 to 2023-24 in each kind of area relative to comparison clusters, percentage points (standard error)
+  F women or girls among abducted
+    1 school attendance, 10-19         no controls        boys  -1.3 (5.4)  girls  +9.8 (6.0)  girls minus boys +11.1 (3.5)   n=65322, girls in area=3276
+    1 school attendance, 10-19         state-by-round FE  boys  -1.5 (6.3)  girls  +7.7 (6.8)  girls minus boys  +9.2 (3.4)   n=65322, girls in area=3276
+    2 ever married, 15-19              no controls        boys  -2.0 (1.1)  girls  -7.3 (5.9)  girls minus boys  -5.3 (5.8)   n=26934, girls in area=1359
+    2 ever married, 15-19              state-by-round FE  boys  -1.1 (3.3)  girls  -5.4 (6.4)  girls minus boys  -4.4 (5.8)   n=26934, girls in area=1359
+    3 any birth, women 15-19           no controls        change  -1.2 (3.1)   n=13599, in area=1353
+    3 any birth, women 15-19           state-by-round FE  change  +1.1 (4.9)   n=13599, in area=1353
+    4 four or more antenatal visits    no controls        change  +9.1 (5.7)   n=25684, in area=2568
+    4 four or more antenatal visits    state-by-round FE  change  +0.7 (6.1)   n=25684, in area=2568
+    5 facility delivery                no controls        change  +2.6 (5.1)   n=29898, in area=2946
+    5 facility delivery                state-by-round FE  change  -1.8 (5.8)   n=29898, in area=2946
+  M all male
+    1 school attendance, 10-19         no controls        boys  -0.7 (6.3)  girls  -3.7 (10.8)  girls minus boys  -3.0 (7.9)   n=59576, girls in area=414
+    1 school attendance, 10-19         state-by-round FE  boys -13.3 (8.2)  girls -14.4 (6.1)  girls minus boys  -1.1 (6.4)   n=59576, girls in area=414
+    2 ever married, 15-19              no controls        boys  -4.6 (3.7)  girls  +1.6 (7.7)  girls minus boys  +6.2 (10.1)   n=24562, girls in area=167
+    2 ever married, 15-19              state-by-round FE  boys  -8.4 (6.2)  girls  +0.4 (4.7)  girls minus boys  +8.9 (9.1)   n=24562, girls in area=167
+    3 any birth, women 15-19           no controls        change  +1.6 (6.2)   n=12412, in area=166
+    3 any birth, women 15-19           state-by-round FE  change  +1.4 (3.4)   n=12412, in area=166
+    4 four or more antenatal visits    no controls        change  -6.7 (16.0)   n=23453, in area=337
+    4 four or more antenatal visits    state-by-round FE  change -18.7 (6.5)   n=23453, in area=337
+    5 facility delivery                no controls        change  -0.5 (23.8)   n=27364, in area=412
+    5 facility delivery                state-by-round FE  change  -6.0 (4.2)   n=27364, in area=412
+  U sex not stated
+    1 school attendance, 10-19         no controls        boys  -8.9 (4.3)  girls -10.4 (4.4)  girls minus boys  -1.5 (2.5)   n=71407, girls in area=6463
+    1 school attendance, 10-19         state-by-round FE  boys  -2.2 (3.7)  girls  -2.4 (3.7)  girls minus boys  -0.2 (2.3)   n=71407, girls in area=6463
+    2 ever married, 15-19              no controls        boys  -1.8 (1.0)  girls  +5.3 (4.1)  girls minus boys  +7.0 (4.1)   n=29430, girls in area=2732
+    2 ever married, 15-19              state-by-round FE  boys  -1.1 (1.8)  girls  +6.2 (3.5)  girls minus boys  +7.3 (3.9)   n=29430, girls in area=2732
+    3 any birth, women 15-19           no controls        change  +3.7 (2.6)   n=14961, in area=2715
+    3 any birth, women 15-19           state-by-round FE  change  +3.1 (2.5)   n=14961, in area=2715
+    4 four or more antenatal visits    no controls        change  +6.1 (4.4)   n=27748, in area=4632
+    4 four or more antenatal visits    state-by-round FE  change  +2.9 (3.9)   n=27748, in area=4632
+    5 facility delivery                no controls        change  +5.5 (5.1)   n=32387, in area=5435
+    5 facility delivery                state-by-round FE  change  +2.3 (3.1)   n=32387, in area=5435
+  V lethal violence, no abduction
+    1 school attendance, 10-19         no controls        boys  +7.1 (3.3)  girls  +9.3 (3.6)  girls minus boys  +2.1 (2.3)   n=58688, girls in area=6959
+    1 school attendance, 10-19         state-by-round FE  boys  +1.2 (2.8)  girls  +3.1 (3.1)  girls minus boys  +1.9 (2.2)   n=58688, girls in area=6959
+    2 ever married, 15-19              no controls        boys  -1.4 (0.9)  girls  +0.7 (3.3)  girls minus boys  +2.1 (3.3)   n=24190, girls in area=3009
+    2 ever married, 15-19              state-by-round FE  boys  -0.0 (1.9)  girls  +2.1 (3.2)  girls minus boys  +2.1 (3.2)   n=24190, girls in area=3009
+    3 any birth, women 15-19           no controls        change  +1.2 (2.3)   n=12246, in area=2993
+    3 any birth, women 15-19           state-by-round FE  change  +3.5 (2.6)   n=12246, in area=2993
+    4 four or more antenatal visits    no controls        change  +5.3 (3.7)   n=23116, in area=5131
+    4 four or more antenatal visits    state-by-round FE  change  -0.6 (3.3)   n=23116, in area=5131
+    5 facility delivery                no controls        change  +4.8 (4.4)   n=26952, in area=6047
+    5 facility delivery                state-by-round FE  change  +3.2 (3.3)   n=26952, in area=6047
+
+B. Buffer 30 km. Changes 2018 to 2023-24 in each kind of area relative to comparison clusters, percentage points (standard error)
+  F women or girls among abducted
+    1 school attendance, 10-19         no controls        boys  -5.0 (4.6)  girls  +5.0 (5.2)  girls minus boys  +9.9 (3.1)   n=61633, girls in area=4861
+    1 school attendance, 10-19         state-by-round FE  boys  -6.3 (5.9)  girls  +2.5 (6.3)  girls minus boys  +8.8 (3.0)   n=61633, girls in area=4861
+    2 ever married, 15-19              no controls        boys  -1.7 (1.0)  girls  -7.4 (5.2)  girls minus boys  -5.8 (5.2)   n=25347, girls in area=1986
+    2 ever married, 15-19              state-by-round FE  boys  -1.5 (2.9)  girls  -6.2 (5.6)  girls minus boys  -4.7 (5.2)   n=25347, girls in area=1986
+    3 any birth, women 15-19           no controls        change  -4.2 (3.2)   n=12786, in area=1976
+    3 any birth, women 15-19           state-by-round FE  change  -3.6 (4.7)   n=12786, in area=1976
+    4 four or more antenatal visits    no controls        change  +8.5 (4.6)   n=24314, in area=3855
+    4 four or more antenatal visits    state-by-round FE  change  +1.6 (5.9)   n=24314, in area=3855
+    5 facility delivery                no controls        change  +6.2 (4.3)   n=28234, in area=4435
+    5 facility delivery                state-by-round FE  change  -0.6 (5.2)   n=28234, in area=4435
+  M all male
+    1 school attendance, 10-19         no controls        boys  +3.3 (4.5)  girls  +0.5 (6.3)  girls minus boys  -2.8 (4.9)   n=53380, girls in area=708
+    1 school attendance, 10-19         state-by-round FE  boys -17.6 (9.3)  girls -19.5 (9.4)  girls minus boys  -1.9 (4.2)   n=53380, girls in area=708
+    2 ever married, 15-19              no controls        boys  -4.4 (2.9)  girls  +4.8 (3.6)  girls minus boys  +9.2 (5.4)   n=21991, girls in area=290
+    2 ever married, 15-19              state-by-round FE  boys  +0.5 (6.7)  girls +10.7 (5.9)  girls minus boys +10.3 (5.2)   n=21991, girls in area=290
+    3 any birth, women 15-19           no controls        change  +2.9 (2.6)   n=11098, in area=288
+    3 any birth, women 15-19           state-by-round FE  change +11.1 (7.5)   n=11098, in area=288
+    4 four or more antenatal visits    no controls        change  -3.3 (9.5)   n=20992, in area=533
+    4 four or more antenatal visits    state-by-round FE  change -21.0 (9.8)   n=20992, in area=533
+    5 facility delivery                no controls        change  -5.3 (10.7)   n=24459, in area=660
+    5 facility delivery                state-by-round FE  change  -8.6 (6.5)   n=24459, in area=660
+  U sex not stated
+    1 school attendance, 10-19         no controls        boys  -7.6 (4.2)  girls  -7.3 (4.3)  girls minus boys  +0.3 (2.5)   n=67736, girls in area=7980
+    1 school attendance, 10-19         state-by-round FE  boys  -0.4 (3.3)  girls  -0.1 (3.4)  girls minus boys  +0.2 (2.4)   n=67736, girls in area=7980
+    2 ever married, 15-19              no controls        boys  -0.4 (1.0)  girls  +3.0 (3.7)  girls minus boys  +3.4 (3.5)   n=27966, girls in area=3425
+    2 ever married, 15-19              state-by-round FE  boys  -0.9 (1.7)  girls  +4.1 (3.3)  girls minus boys  +5.0 (3.6)   n=27966, girls in area=3425
+    3 any birth, women 15-19           no controls        change  +2.1 (2.4)   n=14216, in area=3406
+    3 any birth, women 15-19           state-by-round FE  change  +1.0 (2.5)   n=14216, in area=3406
+    4 four or more antenatal visits    no controls        change  +3.2 (4.4)   n=26265, in area=5806
+    4 four or more antenatal visits    state-by-round FE  change  +2.2 (3.8)   n=26265, in area=5806
+    5 facility delivery                no controls        change  +1.9 (4.9)   n=30650, in area=6851
+    5 facility delivery                state-by-round FE  change  -0.1 (3.1)   n=30650, in area=6851
+  V lethal violence, no abduction
+    1 school attendance, 10-19         no controls        boys  +2.4 (3.4)  girls  +2.8 (3.5)  girls minus boys  +0.5 (2.2)   n=51910, girls in area=8512
+    1 school attendance, 10-19         state-by-round FE  boys  +0.3 (3.3)  girls  +1.5 (3.2)  girls minus boys  +1.2 (2.1)   n=51910, girls in area=8512
+    2 ever married, 15-19              no controls        boys  -0.5 (0.9)  girls  +6.7 (3.4)  girls minus boys  +7.2 (3.3)   n=21379, girls in area=3690
+    2 ever married, 15-19              state-by-round FE  boys  -2.0 (2.0)  girls  +5.1 (3.3)  girls minus boys  +7.1 (3.2)   n=21379, girls in area=3690
+    3 any birth, women 15-19           no controls        change  +3.8 (2.2)   n=10810, in area=3669
+    3 any birth, women 15-19           state-by-round FE  change  +3.4 (2.7)   n=10810, in area=3669
+    4 four or more antenatal visits    no controls        change  -0.9 (3.5)   n=20459, in area=6262
+    4 four or more antenatal visits    state-by-round FE  change  -3.9 (3.2)   n=20459, in area=6262
+    5 facility delivery                no controls        change  -2.3 (4.2)   n=23799, in area=7429
+    5 facility delivery                state-by-round FE  change  +0.2 (3.6)   n=23799, in area=7429
+
+B. Buffer 40 km. Changes 2018 to 2023-24 in each kind of area relative to comparison clusters, percentage points (standard error)
+  F women or girls among abducted
+    1 school attendance, 10-19         no controls        boys  -9.0 (4.4)  girls  -0.0 (4.8)  girls minus boys  +9.0 (2.7)   n=57331, girls in area=6355
+    1 school attendance, 10-19         state-by-round FE  boys  -9.2 (6.0)  girls  -1.1 (6.2)  girls minus boys  +8.0 (2.7)   n=57331, girls in area=6355
+    2 ever married, 15-19              no controls        boys  -1.4 (1.1)  girls  -3.2 (4.8)  girls minus boys  -1.8 (4.7)   n=23504, girls in area=2594
+    2 ever married, 15-19              state-by-round FE  boys  -0.8 (3.2)  girls  -1.0 (5.2)  girls minus boys  -0.2 (4.7)   n=23504, girls in area=2594
+    3 any birth, women 15-19           no controls        change  -2.6 (2.9)   n=11879, in area=2582
+    3 any birth, women 15-19           state-by-round FE  change  -2.1 (4.9)   n=11879, in area=2582
+    4 four or more antenatal visits    no controls        change  +7.5 (4.1)   n=22966, in area=5156
+    4 four or more antenatal visits    state-by-round FE  change  -3.7 (5.3)   n=22966, in area=5156
+    5 facility delivery                no controls        change  +5.4 (3.9)   n=26563, in area=5916
+    5 facility delivery                state-by-round FE  change  -0.7 (5.1)   n=26563, in area=5916
+  M all male
+    1 school attendance, 10-19         no controls        boys  +1.7 (3.7)  girls  +6.6 (2.8)  girls minus boys  +4.9 (4.0)   n=46737, girls in area=958
+    1 school attendance, 10-19         state-by-round FE  boys  -8.0 (4.4)  girls  -3.5 (3.4)  girls minus boys  +4.5 (4.1)   n=46737, girls in area=958
+    2 ever married, 15-19              no controls        boys  -4.1 (2.3)  girls  +3.2 (2.9)  girls minus boys  +7.3 (4.2)   n=19248, girls in area=420
+    2 ever married, 15-19              state-by-round FE  boys  +2.7 (4.0)  girls +10.8 (4.1)  girls minus boys  +8.1 (4.1)   n=19248, girls in area=420
+    3 any birth, women 15-19           no controls        change  +0.8 (2.1)   n=9714, in area=417
+    3 any birth, women 15-19           state-by-round FE  change  +7.8 (6.3)   n=9714, in area=417
+    4 four or more antenatal visits    no controls        change  +7.4 (3.0)   n=18506, in area=696
+    4 four or more antenatal visits    state-by-round FE  change  +9.4 (6.0)   n=18506, in area=696
+    5 facility delivery                no controls        change  -1.3 (3.0)   n=21513, in area=866
+    5 facility delivery                state-by-round FE  change  -2.4 (8.2)   n=21513, in area=866
+  U sex not stated
+    1 school attendance, 10-19         no controls        boys  -6.7 (3.8)  girls  -6.4 (3.9)  girls minus boys  +0.3 (2.3)   n=64337, girls in area=9803
+    1 school attendance, 10-19         state-by-round FE  boys  -2.0 (3.2)  girls  -1.5 (3.3)  girls minus boys  +0.5 (2.1)   n=64337, girls in area=9803
+    2 ever married, 15-19              no controls        boys  -1.2 (0.8)  girls  +1.5 (3.3)  girls minus boys  +2.7 (3.2)   n=26598, girls in area=4206
+    2 ever married, 15-19              state-by-round FE  boys  -2.1 (1.6)  girls  +1.4 (2.9)  girls minus boys  +3.5 (3.0)   n=26598, girls in area=4206
+    3 any birth, women 15-19           no controls        change  +1.3 (2.1)   n=13481, in area=4184
+    3 any birth, women 15-19           state-by-round FE  change  +0.2 (2.4)   n=13481, in area=4184
+    4 four or more antenatal visits    no controls        change  -0.0 (4.0)   n=24801, in area=6991
+    4 four or more antenatal visits    state-by-round FE  change  +1.3 (4.0)   n=24801, in area=6991
+    5 facility delivery                no controls        change  +0.3 (4.3)   n=28963, in area=8316
+    5 facility delivery                state-by-round FE  change  -2.6 (3.1)   n=28963, in area=8316
+  V lethal violence, no abduction
+    1 school attendance, 10-19         no controls        boys  +2.0 (3.7)  girls  +1.8 (3.9)  girls minus boys  -0.3 (2.5)   n=44738, girls in area=9453
+    1 school attendance, 10-19         state-by-round FE  boys  +2.2 (4.6)  girls  +2.5 (4.7)  girls minus boys  +0.3 (2.3)   n=44738, girls in area=9453
+    2 ever married, 15-19              no controls        boys  -1.1 (0.9)  girls  +9.7 (3.7)  girls minus boys +10.8 (3.6)   n=18402, girls in area=4103
+    2 ever married, 15-19              state-by-round FE  boys  -5.0 (2.6)  girls  +5.5 (4.2)  girls minus boys +10.4 (3.5)   n=18402, girls in area=4103
+    3 any birth, women 15-19           no controls        change  +4.9 (2.4)   n=9297, in area=4077
+    3 any birth, women 15-19           state-by-round FE  change  +1.9 (3.9)   n=9297, in area=4077
+    4 four or more antenatal visits    no controls        change  -2.7 (3.8)   n=17810, in area=7110
+    4 four or more antenatal visits    state-by-round FE  change  -2.1 (4.1)   n=17810, in area=7110
+    5 facility delivery                no controls        change  -2.5 (4.2)   n=20647, in area=8431
+    5 facility delivery                state-by-round FE  change  +2.3 (4.3)   n=20647, in area=8431

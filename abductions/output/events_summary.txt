@@ -1,0 +1,81 @@
+ACLED file: 9751 candidate events, 4425 of ACLED type 'Abduction/forced disappearance', 5326 other events mentioning abduction or kidnapping
+selected for reading: 4254 (of which 400 random rule-check sample); read codes found for 4254; still unread: 0; read ids not in file: 0
+
+Events in which an abduction occurs: 7864 (read 3530, rule 4334); rescue or release only: 344; no abduction: 380; not settled by rule: 1163
+With a number of people abducted: 6896 (88%); quantity word but no number: 694
+
+A. Abduction events by year and size
+size_class    1  2-4  5-14  15+  no number
+year                                      
+1999          2    6     1    1          0
+2000          0    2     0    0          0
+2001          3    0     0    0          0
+2002          1    0     0    0          0
+2004          0    0     1    2          1
+2005          1    0     0    0          2
+2006          3    1     1    0          7
+2007         19   14    14    2          3
+2008          4    2     2    0          0
+2009          9    1     0    0          1
+2010         10   13     3    1          0
+2011          7    1     1    0          1
+2012         23    3     1    0          1
+2013         25    8     4    1          2
+2014         29    5     4   11          4
+2015         27    8     3    5         11
+2016         22   14     4    3          8
+2017         20    6    13    4          1
+2018         41   25    14   14          1
+2019         97   51    46   28         14
+2020        243  143    83   54         38
+2021        305  199   153  107         65
+2022        346  242   170  131        145
+2023        347  240   188  101        131
+2024        357  360   240  156        209
+2025        541  656   623  224        323
+
+B. Events with 15 or more abducted: 845 (all read: True); distinct incidents (one note repeated over several places counted once): 822; flagged as a count spread over several events: 112
+female  all male  sex not stated  women or girls among them  All
+year                                                            
+1999           0               1                          0    1
+2004           0               0                          2    2
+2007           0               2                          0    2
+2010           0               1                          0    1
+2013           0               1                          0    1
+2014           1               2                          8   11
+2015           2               2                          1    5
+2016           0               2                          1    3
+2017           0               2                          2    4
+2018           0              13                          1   14
+2019           0              25                          3   28
+2020           1              43                         10   54
+2021           0              80                         27  107
+2022           1              95                         35  131
+2023           0              79                         22  101
+2024           0             114                         42  156
+2025           2             164                         58  224
+All            7             626                        212  845
+
+   of the 15+ events with women or girls: number of females stated in 108 of 212; 15 or more females stated in 70
+   15+ by perpetrator: {'bandit': 609, 'unidentified': 125, 'jihadist': 63, 'pastoralist': 19, 'communal': 13, 'delta_pirate': 12, 'state': 2, 'separatist': 1, 'other': 1}
+   15+ school-related: 23; geo_precision: {1: 341, 2: 502, 3: 2}
+
+C. 2019-23, events with 15+ abducted
+   women or girls among them    97 events in  50 LGAs, 12 states; top states {'Zamfara': 24, 'Katsina': 20, 'Kaduna': 18, 'Niger': 16, 'Borno': 5}
+   all male                      2 events in   2 LGAs,  2 states; top states {'Katsina': 1, 'Imo': 1}
+   sex not stated              322 events in 108 LGAs, 26 states; top states {'Niger': 78, 'Kaduna': 63, 'Zamfara': 51, 'Sokoto': 28, 'Katsina': 21}
+   school-related abductions 2019-23: 170 events; with 5+ abducted 33 in 27 LGAs; by year {2019: 3, 2020: 2, 2021: 18, 2022: 4, 2023: 6}
+
+D. How good are the rules? Random sample of notes the rules did not send for reading
+   sample read: 400
+   reader says an abduction occurs: 325; rule agrees on occurrence in 361 of 400
+   both give a number: 300; same number: 270; differ by more than 2: 14
+   reader finds 15+ where the rule did not: 0; reader finds 10+: 0
+   reader finds a number where the rule had none: 14; rule had a number where the reader left it blank or saw no abduction: 26
+   reader says women or girls among abductees: 44; rule female word present in 43 of these; rule female word present but reader does not say female abductee: 4
+
+E. Flags among read events: {'split': 137, 'conflict': 107, 'unsure': 80}
+   geo_precision among abduction events: {1: 3940, 2: 3874, 3: 50}
+
+Comparison file of lethal violence without abduction (10+ deaths): 3281 events, 1199 in 2019-23
+Nigeria Watch: not merged. The scrape in the repository stops at 2016 and holds lethal events only.
