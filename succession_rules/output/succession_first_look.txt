@@ -1,0 +1,32 @@
+VERDICT (interim, after Stage A only): NOT YET GO. HEADING FOR PARTIAL OR NO-GO UNLESS MORE VOLUMES ARE FOUND.
+
+Stages B-D (successions, outcomes, regressions) have not been run. No result on whether rules
+predict vacancy length or disputes exists yet.
+
+What is established
+  Prior work        none found that digitises the declarations or tests rule clarity (web search only)
+  Volumes online    5 of roughly 25 Western State divisions: Akoko, Egba, Ibadan (fragment), Ijebu, Owo
+  Declarations      279 parsed (Akoko 106, Ijebu 83, Egba 44, Owo 37, Ibadan 9), registered 1956-1969
+  Rule variation    real: 98 one-house titles; 61 two; 36 three; 32 four; 19 five or more; 28 unread
+                    rotation order written down for 133 of the 148 multi-unit titles read
+                    present/last house named in 126 of those 133; "next" house named in 8
+                    rotation is among quarters, wards or townships, not houses, for 70 titles
+                    kingmakers range from 1 to 30; 78 entries state none or were not read
+  Licence           public domain (PD-Nigeria government publication); scans committed
+
+Against the decision rule
+  "most divisions digitised"        fails: 5 divisions, three present states (Ogun, Ondo, a corner of Oyo)
+  "field error rate under ~5%"      fails for now: 4-14% wrong, 4-23% wrong-or-blank on a 28-entry
+                                    hand check; fixable by reading all 279 entries, OCR is clean
+  "300 natural-death vacancies"     not measured; my estimate from these volumes is 50-100,
+                                    because most entries are minor chiefs with no online record
+
+What a full paper would need that cannot be scraped
+  The remaining divisional volumes and the registers of declarations: Ministries of Local
+    Government and Chieftaincy Affairs in Oyo (Ibadan), Osun (Osogbo), Ondo (Akure), Ekiti
+    (Ado-Ekiti), Ogun (Abeokuta); National Archives Ibadan; National Library of Nigeria.
+  Amendments: Western State and successor-state gazettes; Morgan (Ondo, 1977) and parallel
+    review commission reports.
+  Dates of death and installation for small stools: ministry staff-of-office records,
+    local government files.
+  Litigation: state High Court registries; law reports (NWLR, vLex Nigeria) cover appeals only.

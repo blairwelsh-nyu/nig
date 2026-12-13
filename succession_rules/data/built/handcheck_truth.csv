@@ -1,0 +1,29 @@
+stool_id,n_ruling_houses,rotation_unit,rotation_specified,rotation_order,present_house_at_declaration,n_kingmakers,female_line,declaration_date,registration_date
+akoko_005,2,house,1,Iguama; Ayako,Ayako,4,other,1957-10-09,1958-08-14
+akoko_006,1,house,0,,,9,other,1957-10-09,1958-08-14
+akoko_011,1,house,0,,,none,male_only,1958-01-18,1958-02-12
+akoko_019,2,house,1,Agbowuro; Ajimudaoro,Ajimudaoro,12,male_only,1959-10-09,1960-03-30
+akoko_026,2,house,1,Balogun; Rogbitan,Rogbitan,2,male_only,1957-11-29,1958-01-15
+akoko_030,1,house,0,,,10,male_only,1957-11-29,1958-01-15
+akoko_035,1,house,0,,,2,male_only,1959-12-30,1960-03-02
+akoko_037,2,house,1,,,12,male_only,1956-10-13,1957-06-28
+akoko_053,1,house,0,,,1,admitted,1957-12-20,1958-03-18
+akoko_058,3,house,1,Odepo; Odava; Utove,Utove,8,male_only,1959-12-16,1960-03-28
+akoko_059,4,house,1,Ode-Alade; Odo-Ani; Igede-Ode; Ode-Ekon,Ode-Ekon,4,male_only,1959-12-16,1960-06-18
+akoko_062,1,quarter,0,,,1,male_only,1959-10-10,1959-10-28
+akoko_068,1,quarter,0,,,1,male_only,1959-10-10,1959-10-28
+egba_002,5,township,1,Ojoo; Ibadan; Ika; Oje-Ile; Owe,Owe,NA,other,1958-11-01,1958-11-14
+egba_012,11,township,1,Ijaiye; Iwo; Ojesemi; Ikereku Idan; Ojokodo; Offa; Orun; Ikeiye; Ira; Idere; Ikereku Iwere,,NA,other,1969-05-16,1969-09-05
+egba_034,2,house,1,Ijisu; Aribiti,Ijisu,9,admitted,1958-01-24,1958-04-09
+egba_040,4,house,1,Agbasi Matangule; Olumoye; Yalumo; Lakorun,Lakorun,6,admitted,1959-04-30,1959-10-28
+egba_041,3,village,1,Ola; Gbopa; Omileye,Omileye,22,other,1960-03-22,1960-07-16
+ijebu_004,4,house,1,Ladugba; Songbade; Seke; Ogunroyega,Ogunroyega,26,admitted,1959-02-23,1959-03-23
+ijebu_016,1,house,0,,,7,admitted,1957-10-08,1958-05-28
+ijebu_018,2,house,1,Olugbedo; Okoro,Okoro,4,admitted,1957-10-08,1958-05-28
+ijebu_021,4,house,1,Anikinaiya; Fusengbuwa; Fidipote; Gbelegbuwa,Gbelegbuwa,13,admitted,NA,NA
+ijebu_023,3,ward,0,,Porogun,none,other,1958-03-08,1958-12-06
+ijebu_055,3,quarter,1,Oke-Kiyangu; Oke-Maba; Itun-Oke,Itun-Oke,6,admitted,1958-01-29,1958-08-12
+ijebu_079,2,quarter,1,,Ipatun,4,other,1959-01-15,1959-02-13
+ijebu_082,4,house,1,Adetuyo; Agbolenu; Adeoroye; Aladenusi,Aladenusi,6,admitted,NA,NA
+owo_022,6,house,1,Obaju; Aparoko Ayinda; Asushi; Ogwa; Ohoso; Olere,,none,male_only,1957-02-16,1957-06-28
+owo_027,1,house,0,,,4,male_only,1958-01-08,1958-03-22

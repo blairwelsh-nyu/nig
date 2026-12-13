@@ -1,0 +1,10 @@
+field,n_checked,correct,wrong,blank,wrong_rate,wrong_or_blank_rate
+n_ruling_houses,28,24,2,2,0.071,0.143
+rotation_unit,28,27,0,1,0.000,0.036
+rotation_specified,28,24,4,0,0.143,0.143
+rotation_order,28,23,3,2,0.107,0.179
+present_house_at_declaration,28,26,0,2,0.000,0.071
+n_kingmakers,26,21,1,4,0.038,0.192
+female_line,28,25,3,0,0.107,0.107
+declaration_date,26,20,0,6,0.000,0.231
+registration_date,26,25,0,1,0.000,0.038
