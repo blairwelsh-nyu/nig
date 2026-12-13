@@ -1,18 +1,20 @@
 NEW STATES OF 1991 AND 1996: FIRST LOOK AT THE BORDERS
 Written 13 Dec 2026.
 
-VERDICT
-  Worth continuing, with a narrower question than the one I proposed.
-  The border design passes the test Sharia failed: religion does not jump at these borders.
-  Statehood as such shows no effect on infant deaths or on women's schooling.
-  What does show up is distance to the new capital. Inside the new states, after the split, infant
-  deaths rise by about 20 per 1,000 for each 100 km from the new capital (s.e. 6); distance to the
-  old capital stops mattering, and no such change appears on the old side. The periods before the
-  split are noisy, so this is a lead, not a result.
+VERDICT (revised the same day after the checks in section E)
+  The border design is sound: religion does not jump at these borders, which is where Sharia failed.
+  But no effect of the splits has been found on anything measured so far.
+  Statehood as such: no effect on infant deaths or on women's schooling.
+  Distance to the new capital: the infant-death gradient survives every control for remoteness and
+  dropping any one state, but it fails on timing. In the 1991 states the gradient is as large in
+  the periods 6 to 20 years before the split as after it, it is absent in the 1996 states, and
+  there is no matching gradient in care at birth, vaccination, schooling or facilities. The most
+  likely reading is a gradient that was already there. I would not build on it as it stands.
+  The same design at the level of local government areas is the better next test (section F).
 
 DATA
   DHS 1990, 2003, 2008, 2013, 2018, 2023-24: births files and cluster coordinates for all six;
-  women's files for all but 2008 (NGIR53 was not among the files sent; NGBR53 came twice).
+  women's files for all six (2008 added for section E).
   3,961 clusters fall in the 14 states of 1990 that were later split; 123 clusters of the 1990
   survey and about 400 to 630 of each later one lie within 50 km of a new border.
   Sides: the part that kept the old capital is "old"; the part given a new capital is "new".
@@ -58,18 +60,47 @@ D. DISTANCE TO THE NEW CAPITAL
   effects the 6-10-years-before bin is -22 (16), which is as large as the effect. The timing does
   not yet separate an effect of the split from a trend that was already there.
 
-WHAT WOULD MAKE THIS A PAPER
-  1. Settle the pre-period. More births before the splits: the 1999 DHS (no coordinates, state
-     only) will not help; the 2008 women's file is not needed for this; what helps is treating each
-     split border separately and adding controls for remoteness trends (distance to any large town,
-     urban cluster) so that "far from the capital" is not just "remote".
-  2. A mechanism that can be measured: health facilities by founding date and distance to the
-     capital, state budgets by LGA, roads. Antenatal care and place of delivery are in the births
-     and women's files already here.
-  3. The attitudes side: Afrobarometer 2000-2015 with respondent coordinates (trust in state
-     government, contact with officials, perceived service quality) at the same borders and by
-     distance to the capital. All post-split, so it can only show the gradient, not the change.
-  4. Check the literature on capital distance and state creation before going further. I have not.
+E. CHECKS RUN AFTERWARDS (output/more_outcomes_numbers.txt, output/afrobarometer_facilities_numbers.txt)
+  Remoteness. Infant deaths per 1,000 per 100 km from the new capital, after the split, new side:
+    as in section D                              +19.6 (6.2)
+    + urban x after, distance to a large city x after   +19.1 (6.3)
+    rural clusters only                          +19.2 (8.2)
+    without Nasarawa and Kogi                    +21.1 (6.8)
+    leaving out any one new state                +14 to +22
+    old side, distance to own capital             +2.3 (5.2)
+    deaths before age 5                          +33.8 (13.3)
+  So it is not a general remoteness trend and not one state.
+  By year of creation: states of 1991 +19.9 (7.2); states of 1996 0.0 (7.8).
+  Timing, states of 1991 (reference: 5 to 1 years before the split):
+    16-20 before +28 (45); 11-15 before +24 (34); 6-10 before +17 (24);
+    0-2 after +25 (16); 3-5 after +37 (14); 6-10 after +27 (19); 11-15 after +24 (15); 16+ after +23 (12)
+  The earlier pre-periods look like the post-periods. What stands out is the five years just before
+  the split, when the gradient was unusually small. That is not the pattern of an effect.
+  Care around birth (births in the five years before each survey), gradient per 100 km, new side:
+    born in a facility: 1990 +0.01, 2003 -0.03, 2008 -0.02, 2013 +0.03, 2018 0.00, 2023 0.00
+    (standard errors 0.02 to 0.04). Antenatal visits, skilled attendance and DPT3 are the same: none.
+  Women's schooling by age at the split, per 100 km from the new capital: nothing consistent
+  (1991 states +0.7 years for those born in the ten years after; 1996 states -1.4).
+  Afrobarometer rounds 4-6, what interviewers saw in 539 sampled areas (all after the splits):
+    jump at the border, 100 km band: health clinic +0.11 (0.06); piped water +0.11 (0.11);
+    electricity, police station, post office, paved road within 0.03 of zero.
+    gradient from the present capital on the new side: -0.07 to -0.10 per 100 km for electricity,
+    piped water, post office, clinic and paved road, each with a standard error about as large.
+  Too few areas to say anything; the signs lean the expected way and that is all.
+
+F. WHERE TO GO FROM HERE
+  1. Local government areas. Nigeria went from 449 LGAs to 589 in 1991 and 774 in 1996. Primary
+     health care and primary schools are run by LGAs, not states, so this is where distance to the
+     seat of government should matter if it matters anywhere. It gives roughly 325 new
+     headquarters instead of 15 new capitals, and the same births data apply unchanged. Needed: for
+     each LGA, the year created, the parent LGA and the headquarters town. The 1991 census used
+     the 589, so its tables give the 1991 list; the 1996 additions need a gazette or a compiled
+     list. I have not looked for either yet.
+  2. Night lights around the new capitals from 1992: growth of the capital town against its
+     hinterland, with 1992-95 as a pre-period for the 1996 states. Not reachable from here so far.
+  3. Attitudes at the borders (trust in state government, ethnic against national identity) from
+     Afrobarometer with respondent coordinates: possible, post-split only, about 330 sampled areas
+     within 50 km per three rounds.
 
 LIMITS AND JUDGEMENT CALLS
   Capital coordinates were typed by hand and distances are straight lines. Ebonyi is treated as
@@ -80,5 +111,6 @@ LIMITS AND JUDGEMENT CALLS
   a few rural clusters). Infant deaths come from mothers' recall. Nothing was adjusted for the
   number of outcomes and cuts tried here.
 
-Files: output/first_look_numbers.txt, output/capital_distance_numbers.txt, code/01 to 03.
+Files: output/first_look_numbers.txt, output/capital_distance_numbers.txt, output/more_outcomes_numbers.txt,
+output/afrobarometer_facilities_numbers.txt, code/01 to 05 and code/lib.py.
 data/derived/clusters.csv holds DHS cluster coordinates and is not committed.

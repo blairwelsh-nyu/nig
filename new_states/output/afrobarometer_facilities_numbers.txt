@@ -1,0 +1,15 @@
+sampled areas in the split groups: 539 (new side 237); within 50 km of a new border: 330; within 100 km: 472
+A. Jump at the border, new side against old side (share of areas; border x round effects; clustered by state)
+  electricity grid   50 km +0.00 (0.04) n=328   100 km -0.00 (0.04) n=472   old-side mean 0.92
+  piped water        50 km +0.04 (0.15) n=323   100 km +0.11 (0.11) n=464   old-side mean 0.40
+  post office        50 km -0.03 (0.11) n=322   100 km +0.02 (0.07) n=461   old-side mean 0.14
+  police station     50 km -0.05 (0.11) n=325   100 km -0.03 (0.07) n=466   old-side mean 0.52
+  health clinic      50 km +0.17 (0.10) n=322   100 km +0.11 (0.06) n=463   old-side mean 0.73
+  paved road         50 km -0.00 (0.11) n=328   100 km -0.03 (0.09) n=472   old-side mean 0.68
+B. Gradient with distance to the state capital (per 100 km; state x round effects; controls urban, large city)
+  electricity grid   new side: present capital -0.07 (0.05), old capital -0.00 (0.06), n=237   | old side: own capital -0.02 (0.04), n=302
+  piped water        new side: present capital -0.10 (0.09), old capital -0.05 (0.09), n=235   | old side: own capital -0.10 (0.05), n=295
+  post office        new side: present capital -0.10 (0.07), old capital +0.03 (0.07), n=232   | old side: own capital +0.07 (0.03), n=295
+  police station     new side: present capital -0.01 (0.09), old capital +0.07 (0.12), n=235   | old side: own capital +0.12 (0.08), n=298
+  health clinic      new side: present capital -0.09 (0.09), old capital -0.02 (0.11), n=234   | old side: own capital +0.03 (0.09), n=296
+  paved road         new side: present capital -0.09 (0.06), old capital +0.07 (0.10), n=237   | old side: own capital -0.04 (0.05), n=302

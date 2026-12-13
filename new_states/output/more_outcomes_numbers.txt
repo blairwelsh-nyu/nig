@@ -1,0 +1,47 @@
+A. INFANT DEATHS: DOES 'FAR FROM THE NEW CAPITAL' JUST MEAN 'REMOTE'?  (per 1,000 per 100 km, x after the split)
+  as before                                          dn_p +19.6 (6.2)  do_p -0.8 (4.3)  n=179913
+  + urban cluster x after                            dn_p +19.1 (6.3)  do_p -0.6 (4.3)  urban_p -3.0 (4.1)  n=179913
+  + distance to a large city x after                 dn_p +19.1 (6.3)  do_p -0.8 (5.1)  urban_p -3.0 (4.0)  db_p +0.5 (8.2)  n=179913
+  rural clusters only                                dn_p +19.2 (8.2)  do_p +1.5 (6.3)  n=125665
+  states of 1991                                     dn_p +19.9 (7.2)  do_p +2.2 (4.9)  n=105964
+  states of 1996                                     dn_p -0.0 (7.8)  do_p -13.2 (20.7)  n=73949
+  without Nasarawa and Kogi                          dn_p +21.1 (6.8)  do_p +1.5 (5.7)  n=159666
+  survey 2003 alone                                  dn_p -3.8 (23.6)  do_p +1.0 (31.6)  n=6593
+  survey 2008 alone                                  dn_p +19.2 (13.9)  do_p +7.8 (13.3)  n=39508
+  survey 2013 alone                                  dn_p +22.5 (8.3)  do_p -16.0 (12.4)  n=47113
+  survey 2018 alone                                  dn_p +27.1 (11.9)  do_p +4.0 (12.6)  n=49068
+  survey 2023 alone                                  dn_p +90.1 (53.5)  do_p +10.9 (40.5)  n=31072
+  leave one new state out, coefficient on dn_p (with urban and large-city controls):
+    Abia +18, Anambra +19, Bayelsa +19, Delta +17, Ebonyi +17, Ekiti +20, Gombe +20, Jigawa +22, Kebbi +14, Kogi +21, Nasarawa +19, Osun +19, Taraba +18, Yobe +20, Zamfara +22
+  old side, same model (distance to own capital):
+  old side                                           do_p +2.3 (5.2)  urban_p +11.9 (7.9)  db_p -3.4 (5.0)  n=169610
+  other mortality measures, new side, with controls
+  deaths in first month                              dn_p +6.2 (3.6)  do_p +0.7 (4.0)  n=186744
+  deaths in months 1-11, survivors of month 0        dn_p +14.3 (5.5)  do_p +0.2 (2.9)  n=172208
+  deaths before age 5                                dn_p +33.8 (13.3)  do_p -8.3 (8.1)  n=145637
+
+B. TIMING (dn x period relative to the split; reference 5 to 1 years before; with do, urban, large city x period)
+  new side, infant deaths                            dn_m20 -5 (24)  dn_m15 +3 (21)  dn_m10 +28 (14)  dn_p0 +14 (13)  dn_p3 +40 (9)  dn_p6 +27 (14)  dn_p11 +26 (11)  dn_p16 +28 (9)  n=179913
+    states of 1991                                   dn_m20 +28 (45)  dn_m15 +24 (34)  dn_m10 +17 (24)  dn_p0 +25 (16)  dn_p3 +37 (14)  dn_p6 +27 (19)  dn_p11 +24 (15)  dn_p16 +23 (12)  n=105964
+    states of 1996                                   dn_m20 -51 (26)  dn_m15 -43 (17)  dn_m10 +7 (11)  dn_p0 -21 (10)  dn_p3 +13 (5)  dn_p6 -11 (19)  dn_p11 -5 (13)  dn_p16 +8 (16)  n=73949
+  placebo: split moved 8 years earlier, pre births only dn_f +4.7 (15.7)  do_f +2.3 (12.4)  n=31567
+
+C. CARE AROUND BIRTH, BY SURVEY (new side; share, per 100 km from the present capital; controls: do, urban, large city; state effects)
+  born in a health facility        1990 +0.01 (0.03)   2003 -0.03 (0.04)   2008 -0.02 (0.02)   2013 +0.03 (0.02)   2018 -0.00 (0.03)   2023 -0.00 (0.03)
+  four or more antenatal visits    1990 +0.04 (0.04)   2003 +0.03 (0.04)   2008 -0.03 (0.02)   2013 +0.04 (0.04)   2018 -0.06 (0.03)   2023 -0.05 (0.03)
+  doctor or nurse at birth         1990 +0.04 (0.03)   2003 -0.03 (0.04)   2008 -0.04 (0.02)   2013 +0.03 (0.02)   2018 -0.02 (0.03)   2023 -0.02 (0.03)
+  DPT3, children 12-35 months      1990 +0.01 (0.04)   2003 -0.03 (0.03)   2008 -0.02 (0.02)   2013 -0.03 (0.03)   2018 +0.01 (0.03)   2023 -0.03 (0.03)
+  (1990 is before the splits: its coefficient is the gradient that was already there. Clustered by survey cluster.)
+  change after 1990, states of 1991: facility birth  dn_a +0.023 (0.089)  do_a -0.076 (0.121)  n=29170
+  change after 1990, states of 1991: four antenatal visits dn_a -0.050 (0.055)  do_a +0.073 (0.061)  n=19433
+  change after 1990, states of 1991: skilled attendant dn_a -0.048 (0.095)  do_a +0.006 (0.111)  n=29267
+  change after 1990, states of 1991: DPT3            dn_a -0.065 (0.087)  do_a +0.203 (0.094)  n=11087
+
+D. WOMEN'S SCHOOLING BY AGE AT THE SPLIT (women 20+, new side; years per 100 km from the present capital;
+   cluster effects and state x survey x cohort effects; reference: aged 16-25 at the split)
+   a26 = 26 or older; a6 = 6-15; a0 = 0-5; b10 = born up to 10 years after; b11 = born 11+ years after
+  years of schooling                                 dn_a26 -0.32 (0.28)  dn_a6 +0.07 (0.10)  dn_a0 +0.13 (0.30)  dn_b10 +0.04 (0.40)  dn_b11 +0.10 (0.44)  n=52098
+  no schooling (share)                               dn_a26 +0.027 (0.029)  dn_a6 -0.009 (0.013)  dn_a0 +0.008 (0.031)  dn_b10 +0.011 (0.034)  dn_b11 -0.001 (0.046)  n=52119
+  years, states of 1991                              dn_a26 -0.31 (0.34)  dn_a6 +0.14 (0.14)  dn_a0 +0.47 (0.35)  dn_b10 +0.72 (0.23)  dn_b11 +0.50 (0.40)  n=31821
+  years, states of 1996                              dn_a26 -0.62 (0.58)  dn_a6 -0.26 (0.12)  dn_a0 -0.63 (0.57)  dn_b10 -1.35 (0.46)  n=20277
+  old side: distance to own capital                  do_a26 -0.54 (0.27)  do_a6 +0.09 (0.25)  do_a0 +0.02 (0.33)  do_b10 +0.44 (0.28)  do_b11 +0.15 (0.55)  n=51598

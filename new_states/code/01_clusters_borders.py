@@ -16,22 +16,8 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(HERE, "data", "raw"); os.makedirs(RAW, exist_ok=True)
 HDX = ("https://data.humdata.org/dataset/81ac1d38-f603-4a98-804d-325c658599a3/resource/"
        "f585538a-34c4-4f75-8f4c-4e7f6dd32dca/download/nga_admin_boundaries.geojson.zip")
-# state today: (group = parent in 1990, side, year created or 0)
-S = {"Imo": ("Imo", "old", 0), "Abia": ("Imo", "new", 1991),
-     "Enugu": ("Anambra", "old", 0), "Anambra": ("Anambra", "new", 1991), "Ebonyi": ("Anambra", "new", 1996),
-     "Edo": ("Bendel", "old", 0), "Delta": ("Bendel", "new", 1991),
-     "Kano": ("Kano", "old", 0), "Jigawa": ("Kano", "new", 1991),
-     "Sokoto": ("Sokoto", "old", 0), "Kebbi": ("Sokoto", "new", 1991), "Zamfara": ("Sokoto", "new", 1996),
-     "Kwara": ("Kwara-Benue", "old", 0), "Benue": ("Kwara-Benue", "old", 0), "Kogi": ("Kwara-Benue", "new", 1991),
-     "Oyo": ("Oyo", "old", 0), "Osun": ("Oyo", "new", 1991),
-     "Adamawa": ("Gongola", "old", 0), "Taraba": ("Gongola", "new", 1991),
-     "Borno": ("Borno", "old", 0), "Yobe": ("Borno", "new", 1991),
-     "Rivers": ("Rivers", "old", 0), "Bayelsa": ("Rivers", "new", 1996),
-     "Ondo": ("Ondo", "old", 0), "Ekiti": ("Ondo", "new", 1996),
-     "Bauchi": ("Bauchi", "old", 0), "Gombe": ("Bauchi", "new", 1996),
-     "Plateau": ("Plateau", "old", 0), "Nasarawa": ("Plateau", "new", 1996)}
-# JUDGEMENT: Ebonyi was made from parts of Enugu and Abia; it is put in the Anambra group.
-# JUDGEMENT: Kogi was made from parts of Kwara and Benue; both are its "old" side.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lib import S
 
 p1 = os.path.join(RAW, "nga_admin1.geojson")
 if not os.path.exists(p1):
