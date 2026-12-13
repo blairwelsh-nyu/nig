@@ -27,3 +27,4 @@ citation trawl.
   zoom 12. Land cover 2020: ESA WorldCover v100, tile N09E006.
 - Landsat MSS Collection 1 Level-1 (terrain corrected), paths 203/053 and 189/053, from the public bucket
   gcp-public-data-landsat on storage.googleapis.com. Scene names are listed in `code/06_landsat_mss.py`. Not stored.
+- Bauchi blocks: MSS paths 202/052-053 (Landsat 1-2) and 188/052-053 (Landsat 5), dates listed in `code/08_mss_five_blocks.py`.

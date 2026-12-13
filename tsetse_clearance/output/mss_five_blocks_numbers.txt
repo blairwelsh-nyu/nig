@@ -1,0 +1,111 @@
+WHAT LIES BESIDE EACH BLOCK (cells 2-10 km outside the edge) AND CHECKS ON THE MEASURE
+  helicopter 1975-76 (south of Kaduna)   cells in 1972 out 2663 | outside: still infested 1976 98%, fly-free or ground-sprayed by 1976 2% | open-before corr with cropland 1985 0.62, 2020 0.47
+  helicopter 1974-75 (north of Bauchi)   cells in  599 out  977 | outside: fly-free or ground-sprayed by 1976 100% | open-before corr with cropland 1985 0.01, 2020 0.37
+  helicopter 1974-75 (west of Bauchi)    cells in 1668 out 2446 | outside: fly-free or ground-sprayed by 1976 88%, still infested 1976 12% | open-before corr with cropland 1985 0.34, 2020 0.53
+  helicopter 1973-74 (west)              cells in  846 out 1184 | outside: fly-free or ground-sprayed by 1976 100% | open-before corr with cropland 1985 -0.20, 2020 0.47
+  helicopter 1973-74 (north of Bauchi)   cells in  429 out  728 | outside: fly-free or ground-sprayed by 1976 100% | open-before corr with cropland 1985 0.07, 2020 0.05
+
+SHARE OPEN BY DATE: block, surroundings, gap (points)
+  helicopter 1973-74 (north of Bauchi)
+     19721229  before            block  14.8%  surroundings  23.1%  gap   -8.3
+     19730116  before            block   5.1%  surroundings  28.9%  gap  -23.8
+     19730221  before            block  20.0%  surroundings  20.0%  gap   -0.0
+     19751205  1-2 years after   block   6.4%  surroundings  28.1%  gap  -21.7
+     19760110  1-2 years after   block  10.8%  surroundings  25.5%  gap  -14.7
+     19760304  1-2 years after   block   4.8%  surroundings  29.0%  gap  -24.2
+     19841111  9-13 years after  block   2.1%  surroundings  30.6%  gap  -28.5
+     19841229  9-13 years after  block   4.9%  surroundings  28.9%  gap  -24.1
+     19850114  9-13 years after  block   4.5%  surroundings  29.1%  gap  -24.6
+     19850130  9-13 years after  block   5.2%  surroundings  28.8%  gap  -23.6
+     19861219  9-13 years after  block   3.4%  surroundings  29.8%  gap  -26.4
+     19870104  9-13 years after  block   3.9%  surroundings  29.5%  gap  -25.6
+  helicopter 1973-74 (west)
+     19721229  before            block   6.9%  surroundings  29.3%  gap  -22.4
+     19730116  before            block   7.9%  surroundings  28.7%  gap  -20.8
+     19730221  before            block   8.0%  surroundings  28.6%  gap  -20.6
+     19751205  1-2 years after   block   9.5%  surroundings  27.4%  gap  -17.9
+     19760110  1-2 years after   block  10.7%  surroundings  26.6%  gap  -15.9
+     19760304  1-2 years after   block  13.3%  surroundings  24.7%  gap  -11.4
+     19841111  9-13 years after  block  11.0%  surroundings  26.5%  gap  -15.5
+     19841229  9-13 years after  block  14.0%  surroundings  24.2%  gap  -10.2
+     19850114  9-13 years after  block  15.5%  surroundings  23.3%  gap   -7.8
+     19850130  9-13 years after  block  15.8%  surroundings  24.4%  gap   -8.6
+     19861219  9-13 years after  block  14.2%  surroundings  24.2%  gap  -10.1
+     19870104  9-13 years after  block  14.2%  surroundings  24.5%  gap  -10.3
+  helicopter 1974-75 (north of Bauchi)
+     19721229  before            block  22.0%  surroundings  18.8%  gap   +3.2
+     19730116  before            block  21.2%  surroundings  19.3%  gap   +1.9
+     19730221  before            block  28.3%  surroundings  13.4%  gap  +14.9
+     19751205  1-2 years after   block  15.4%  surroundings  22.8%  gap   -7.4
+     19760110  1-2 years after   block  22.1%  surroundings  18.5%  gap   +3.6
+     19760304  1-2 years after   block  27.1%  surroundings  14.9%  gap  +12.1
+     19841111  9-13 years after  block  18.6%  surroundings  20.9%  gap   -2.3
+     19841229  9-13 years after  block  16.6%  surroundings  22.1%  gap   -5.5
+     19850114  9-13 years after  block  16.4%  surroundings  22.7%  gap   -6.4
+     19850130  9-13 years after  block  18.7%  surroundings  21.2%  gap   -2.5
+     19861219  9-13 years after  block  17.6%  surroundings  21.5%  gap   -3.9
+     19870104  9-13 years after  block  18.9%  surroundings  20.7%  gap   -1.8
+  helicopter 1974-75 (west of Bauchi)
+     19721229  before            block  14.8%  surroundings  24.8%  gap   -9.9
+     19730116  before            block  13.5%  surroundings  26.1%  gap  -12.6
+     19751205  1-2 years after   block  17.1%  surroundings  22.5%  gap   -5.4
+     19760304  1-2 years after   block  17.7%  surroundings  21.6%  gap   -3.9
+     19841111  9-13 years after  block  14.5%  surroundings  23.9%  gap   -9.4
+     19841229  9-13 years after  block  23.7%  surroundings  17.3%  gap   +6.3
+     19850114  9-13 years after  block  12.3%  surroundings  26.3%  gap  -14.0
+     19850130  9-13 years after  block  18.4%  surroundings  21.2%  gap   -2.8
+     19861219  9-13 years after  block  18.4%  surroundings  21.6%  gap   -3.2
+     19870104  9-13 years after  block  17.1%  surroundings  22.4%  gap   -5.3
+  helicopter 1975-76 (south of Kaduna)
+     19721106  before            block  11.2%  surroundings  26.6%  gap  -15.4
+     19731119  before            block  13.3%  surroundings  24.9%  gap  -11.6
+     19731225  before            block  12.9%  surroundings  25.6%  gap  -12.7
+     19740130  before            block  11.9%  surroundings  26.0%  gap  -14.1
+     19751206  spraying season   block  16.2%  surroundings  22.8%  gap   -6.6
+     19760111  spraying season   block  14.7%  surroundings  25.4%  gap  -10.6
+     19760129  spraying season   block  13.4%  surroundings  25.5%  gap  -12.0
+     19861226  9-13 years after  block  19.2%  surroundings  20.3%  gap   -1.1
+     19870111  9-13 years after  block  12.0%  surroundings  25.9%  gap  -13.8
+     19870127  9-13 years after  block  13.7%  surroundings  24.6%  gap  -10.8
+
+CHANGE IN THE GAP SINCE BEFORE SPRAYING (cell means by period; block minus surroundings; clustered by 10 km square)
+  spraying season
+     all five blocks                        +0.028 (0.022)   with controls +0.015 (0.023)   cells 4624, squares 74
+     helicopter 1975-76 (south of Kaduna)   +0.028 (0.022)   with controls +0.015 (0.023)   cells 4624, squares 74
+  1-2 years after
+     all five blocks                        +0.010 (0.020)   with controls +0.012 (0.018)   cells 7697, squares 124
+     four Bauchi blocks                     +0.010 (0.020)   with controls +0.012 (0.018)   cells 7697, squares 124
+     helicopter 1974-75 (north of Bauchi)   -0.046 (0.047)   with controls -0.031 (0.040)   cells 1572, squares 28
+     helicopter 1974-75 (west of Bauchi)    +0.041 (0.030)   with controls +0.055 (0.024)   cells 2938, squares 52
+     helicopter 1973-74 (west)              +0.061 (0.032)   with controls +0.052 (0.027)   cells 2030, squares 35
+     helicopter 1973-74 (north of Bauchi)   -0.091 (0.054)   with controls -0.108 (0.050)   cells 1157, squares 22
+  9-13 years after
+     all five blocks                        +0.034 (0.021)   with controls +0.022 (0.021)   cells 12833, squares 202
+     four Bauchi blocks                     +0.031 (0.028)   with controls +0.019 (0.025)   cells 8198, squares 128
+     helicopter 1975-76 (south of Kaduna)   +0.040 (0.032)   with controls +0.103 (0.026)   cells 4635, squares 74
+     helicopter 1974-75 (north of Bauchi)   -0.080 (0.052)   with controls -0.069 (0.060)   cells 1576, squares 28
+     helicopter 1974-75 (west of Bauchi)    +0.089 (0.035)   with controls +0.082 (0.029)   cells 3435, squares 56
+     helicopter 1973-74 (west)              +0.109 (0.045)   with controls +0.103 (0.044)   cells 2030, squares 35
+     helicopter 1973-74 (north of Bauchi)   -0.143 (0.089)   with controls -0.137 (0.034)   cells 1157, squares 22
+
+PLACEBO: change in the gap between two dates that are both before spraying
+  19721106 to 19731119, south of Kaduna: +0.040 (0.029)  cells 4599
+  19721229 to 19730221, Bauchi blocks: +0.045 (0.049)  cells 4338
+
+SAME TIME OF YEAR ONLY (Bauchi blocks)
+  19841229 against 19721229: +0.079 (0.030)  cells 7937, blocks 4
+  19850114 against 19730116: -0.006 (0.038)  cells 7999, blocks 4
+  19751205 against 19721229: -0.019 (0.022)  cells 7697, blocks 4
+  19760110 against 19730116: +0.029 (0.023)  cells 4609, blocks 3
+
+LEAVING OUT THE TWO BLOCKS NORTH OF BAUCHI (rocky hills, where the measure does not track cropland)
+  1-2 years after   +0.049 (0.022)   with controls +0.054 (0.021)   cells 4968, squares 87
+  9-13 years after  +0.071 (0.021)   with controls +0.065 (0.020)   cells 10100, squares 165
+
+BY DISTANCE FROM THE EDGE, three blocks (not north of Bauchi): open share before, and change to 9-13 years after
+           cells  before  change
+bin                             
+(-10, -6]   2015     8.9     4.8
+(-6, -2]    2471    14.9     2.8
+(2, 6]      3066    24.7    -3.5
+(6, 10]     3227    27.9    -2.9

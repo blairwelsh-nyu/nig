@@ -1,0 +1,63 @@
+LANDSAT BEFORE AND AFTER, FIVE HELICOPTER BLOCKS, 1972-1987 (13 December 2026)
+
+VERDICT. NO CONSISTENT EFFECT. Across the five blocks with a scene from before spraying, the sprayed land's
+share of open land rose by 3 points against its surroundings ten years on (se 2). The gap moved by 4 points
+between two dates before any spraying. Two blocks moved up, two moved down, one is in between. Every block but
+one was much emptier than its surroundings before spraying, and still was afterwards.
+
+WHAT WAS DONE
+- Blocks: 1973-74 (west; north of Bauchi), 1974-75 (north of Bauchi; west of Bauchi), 1975-76 (south of Kaduna).
+- 23 clear Landsat MSS scenes in all. For the four Bauchi blocks: three dates before (December 1972 to
+  February 1973), three one to two years after (December 1975 to March 1976), six nine to thirteen years
+  after (November 1984 to January 1987). For the Kaduna block: as in output/mss_before_after.txt.
+- Same measure: dry-season red brightness ranked within each block's own comparison area on each date; the top
+  fifth counts as open. Comparison: the block from 2 to 10 km inside its edge against land 2 to 10 km outside.
+- What lies outside differs. Beside the Kaduna block it is land still infested in 1976. Beside the four Bauchi
+  blocks it is land the 1976 map shows as fly-free or ground-sprayed, at dates not known. So for those four
+  this is "helicopter-sprayed in a known year" against "its surroundings", not against untreated land.
+
+IS THE MEASURE ANY GOOD, BLOCK BY BLOCK (correlation of open share before spraying with cropland in 2020)
+  south of Kaduna 0.47; west of Bauchi 0.53; 1973-74 west 0.47; 1974-75 north of Bauchi 0.37;
+  1973-74 north of Bauchi 0.05. The two blocks north of Bauchi are rocky hill country, where bare rock is
+  bright; the measure is poor in one and useless in the other.
+
+OPEN LAND BEFORE SPRAYING (block, surroundings; mean of the dates before)
+  south of Kaduna 12%, 26%;  1973-74 west 8%, 29%;  west of Bauchi 14%, 25%;  1973-74 north of Bauchi 13%, 24%;
+  1974-75 north of Bauchi 24%, 17% (the one block more open than its surroundings).
+
+CHANGE IN THE GAP SINCE BEFORE SPRAYING (points; block minus surroundings; standard error)
+                                  1-2 years after      9-13 years after
+  all five blocks                 +1.0 (2.0)*          +3.4 (2.1)
+  1973-74 west                    +6.1 (3.2)           +10.9 (4.5)
+  1974-75 west of Bauchi          +4.1 (3.0)           +8.9 (3.5)
+  1975-76 south of Kaduna         (none)               +4.0 (3.2)
+  1974-75 north of Bauchi         -4.6 (4.7)           -8.0 (5.2)
+  1973-74 north of Bauchi         -9.1 (5.4)           -14.3 (8.9)
+  * four Bauchi blocks only. With controls the pooled long-run figure is +2.2 (2.1).
+- Placebo, two dates both before spraying: Kaduna +4.0 (2.9); Bauchi blocks +4.5 (4.9).
+- Same time of year only, Bauchi blocks: 29 December 1984 against 29 December 1972, +7.9 (3.0); 14 January
+  1985 against 16 January 1973, -0.6 (3.8). The answer depends on the pair of dates.
+- Leaving out the two blocks north of Bauchi gives +7.1 (2.1) in the long run and +4.9 (2.2) after one to two
+  years. I chose to leave them out after seeing the results, so this is a reading, not a test.
+- By distance in those three blocks, the change slopes smoothly: +5 points deep inside, +3 near the edge
+  inside, -3 to -4 outside. There is no step at the spray line.
+
+READING
+- Before spraying, the helicopter blocks were bush: about half the open land of their surroundings. That is
+  the firmest fact here, and it holds in four of five blocks.
+- Afterwards they stayed that way. In the three blocks where the measure works, the sprayed land gained 7
+  points on its surroundings over a decade, from a gap of 14 to 21 points. Part of that is the 4 points the
+  gap moves on its own. The rest could be spraying, the general filling of empty land, or the new road.
+- So clearance was not followed by a rush of farms. At most it was followed by a slow, partial closing of the
+  gap, of a size these data cannot pin on spraying.
+
+WHAT WOULD SHARPEN IT
+- A measure that tells fields from rock and dry grass: train it on fields marked on the November 1972 KH-9
+  mosaic, and use all four MSS bands, not red alone.
+- Landsat TM for the after period (30 m, from 1984), and November dates only.
+- The dates of ground spraying around the Bauchi blocks, so that the surroundings are a known comparison.
+- The same exercise today: where these blocks stand in 2020 against the same surroundings.
+
+NOT DONE
+Burnt ground not masked. No hand-marked fields. Nothing between 1976 and 1984. The three earliest helicopter
+blocks (1971-73) have no scene from before spraying and were left out.

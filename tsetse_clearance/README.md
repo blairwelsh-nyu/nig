@@ -13,3 +13,5 @@ clearance line up with violence today? Read `output/first_look.txt` first (verdi
   `code/05_cleared_1972.py` measures open land in 1972 by 1 km cell. Read `output/kh9_pilot.txt`.
 - `code/06_landsat_mss.py` and `code/07_mss_analysis.py`: open land from Landsat MSS 1972-87 on each side of the
   block edge. Read `output/mss_before_after.txt`; it corrects the open-land numbers of the KH-9 pilot.
+- `code/08_mss_five_blocks.py`: the same before-and-after for the five helicopter blocks with a scene from before
+  spraying. Read `output/mss_five_blocks.txt`.
