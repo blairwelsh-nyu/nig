@@ -1,0 +1,41 @@
+LGAs with history: 673 of 774; traced to a pre-1989 parent: 588; new since 1989: 349; families with a creation: 188; by year: {1989: 108, 1991: 101, 1996: 140}
+clusters in those families: 3449 (1864 in new LGAs); headquarters point missing for 884
+new-LGA clusters: km to headquarters before 35.9, after 15.4; fall quartiles 6.1, 16.8, 37.0
+births: 290594; in new LGAs 163802, of which before creation 25761; clusters 3447; families 188
+
+PRIMARY (infant deaths per 1,000; a finding needs p < 0.025)
+  P1 new LGA x born after creation             after +5.7 (6.1) p=0.356  n=287482
+  P2 distance to serving headquarters, 10 km   dist10 +0.8 (1.5) p=0.620  n=225140
+
+C1 timing (reference: 5 to 1 years before creation)
+  P1 by bin                                    e_m20 -19.7 (12.8) p=0.124  e_m10 -13.0 (8.6) p=0.133  e_p0 +2.4 (6.3) p=0.704  e_p5 -0.2 (6.8) p=0.974  e_p10 +1.9 (6.8) p=0.776  e_p15 +2.9 (7.0) p=0.681  n=287482  | bins before creation jointly p=0.232
+  P2 (fall in distance, 10 km) by bin          f_m20 -2.9 (3.2) p=0.376  f_m10 -0.1 (2.4) p=0.981  f_p0 -2.3 (2.1) p=0.283  f_p5 -1.3 (2.0) p=0.529  f_p10 +0.1 (1.7) p=0.961  f_p15 +0.7 (1.7) p=0.707  n=225140  | bins before creation jointly p=0.584
+
+C2 placebo: births before the family's first creation, creation pretended 8 years earlier
+  P1 placebo                                   after +5.8 (11.7) p=0.621  n=40558
+  P2 placebo (fall x pretended after)          fa +1.3 (2.9) p=0.654  n=31874
+
+C3 by wave (new LGAs of other years dropped)
+  P1, created 1989                             after -13.5 (15.1) p=0.372  n=179824
+  P2, created 1989                             dist10 +2.9 (4.6) p=0.526  n=147460
+  P1, created 1991                             after +22.3 (11.6) p=0.057  n=174521
+  P2, created 1991                             dist10 -5.0 (3.2) p=0.119  n=141846
+  P1, created 1996                             after +11.2 (9.4) p=0.232  n=179424
+  P2, created 1996                             dist10 +1.1 (2.3) p=0.638  n=145137
+
+C4 rural clusters only
+  P1                                           after +7.7 (7.7) p=0.317  n=202793
+  P2                                           dist10 +0.2 (1.7) p=0.891  n=169078
+
+C5 without families lying in more than one present-day state
+  P1                                           after +5.8 (6.4) p=0.363  n=271670
+  P2                                           dist10 +0.6 (1.7) p=0.714  n=209328
+
+S1 women's years of schooling: new LGA x aged 6 or under at creation (against 15 or over)
+  S1                                           ny +0.2 (0.2) p=0.144  n=83318
+
+NOT PRE-SPECIFIED, added because parents are stated in a source for only part of the new LGAs (see README)
+  P1, 1991-state x survey x birth-year cells   after +2.7 (4.7) p=0.560  n=290435
+  P2, same cells                               dist10 +0.9 (1.5) p=0.574  n=227608
+  P2, parent stated or shared name only        dist10 -8.2 (3.4) p=0.018  n=124387
+  same, by bin                                 f_m20 +19.5 (11.1) p=0.082  f_m10 -3.3 (6.5) p=0.614  f_p0 +4.0 (5.5) p=0.469  f_p5 +11.3 (5.7) p=0.048  f_p10 +9.4 (3.9) p=0.016  f_p15 +10.5 (4.0) p=0.009  n=124387  | bins before creation jointly p=0.134

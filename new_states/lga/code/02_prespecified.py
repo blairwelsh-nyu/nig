@@ -66,8 +66,9 @@ def run(fml, d, lab, joint=None):
         say(f"  {lab:44s} not estimable ({type(e).__name__})"); return
     s = f"  {lab:44s} " + "  ".join(f"{k} {t.loc[k,'Estimate']:+.1f} ({t.loc[k,'Std. Error']:.1f}) p={t.loc[k,'Pr(>|t|)']:.3f}" for k in t.index) + f"  n={m._N}"
     if joint:
-        R = np.zeros((len(joint), len(t))); [R.__setitem__((i, list(t.index).index(k)), 1) for i, k in enumerate(joint)]
-        s += f"  | bins before creation jointly p={float(m.wald_test(R=R).iloc[1] if hasattr(m.wald_test(R=R),'iloc') else m._p_value):.3f}"
+        from scipy import stats
+        bb = m.coef()[joint].values; V = pd.DataFrame(m._vcov, index=t.index, columns=t.index).loc[joint, joint].values
+        s += f"  | bins before creation jointly p={1 - stats.chi2.cdf(bb @ np.linalg.solve(V, bb), len(joint)):.3f}"
     say(s)
 FE = " | cid + cell"
 say("\nPRIMARY (infant deaths per 1,000; a finding needs p < 0.025)")
@@ -97,4 +98,11 @@ W = pd.concat(W).merge(cl, on=["survey", "cluster"])
 W["age_at"] = np.where(W.new == 1, W.created, W.f0) - W.byear; W = W[(W.age_at <= 6) | (W.age_at >= 15)].copy()
 W["ny"] = W.new * (W.age_at <= 6); W["cid"] = W.survey * 10000 + W.cluster.astype(int); W["cell"] = W.family + "_" + W.survey.astype(str) + "_" + W.byear.astype(str)
 run("school ~ ny" + FE, W, "S1")
+say("\nNOT PRE-SPECIFIED, added because parents are stated in a source for only part of the new LGAs (see README)")
+basis = h.parent_basis.to_dict(); st91 = h.state91.to_dict()
+B["sure"] = B.pcode.map(lambda p: cr[p] == 0 or basis.get(p) in ("stated", "shared name")); B["cell91"] = B.pcode.map(st91) + "_" + B.survey.astype(str) + "_" + B.byear.astype(str)
+run("died ~ after | cid + cell91", B, "P1, 1991-state x survey x birth-year cells")
+run("died ~ dist10 | cid + cell91", B, "P2, same cells")
+run("died ~ dist10 | cid + cell91", B[B.sure], "P2, parent stated or shared name only")
+run("died ~ " + " + ".join("f_" + b for b in BINS) + " | cid + cell91", B[B.sure], "same, by bin", joint=["f_m20", "f_m10"])
 open(os.path.join(HERE, "output", "prespecified_numbers.txt"), "w").write("\n".join(L) + "\n")

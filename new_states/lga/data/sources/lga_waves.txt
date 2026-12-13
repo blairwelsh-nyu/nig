@@ -1,0 +1,67 @@
+# Hand-coded reading of three printed lists. Names are as in census1991_lgas.txt; states are the 30 states of late 1991.
+#   pre-1989 list : The Nigeria Year Book (1986 edition text; NLN repository item f342f68e-004e-41f1-978d-1c2b13952443), state chapters.
+#   1989-91 list  : Nigeria 1991 Official Handbook (NLN item 8cfd959d-5861-4cd0-a34b-c827b94cd445), state chapters (17 of 21 states list their LGAs).
+#   late-1991 list: the census table (census1991_lgas.txt).
+# "new1991 <state>": in the census but not in the handbook list (for Borno/Yobe, Adamawa/Taraba, Katsina and Niger, which the handbook
+#   does not list: named in a census "including" footnote or printed after the alphabetical block).
+# "new1989 <state>": in the handbook list but not in the yearbook list.  "A<B" = B is the parent, where a source says so
+#   (census footnote; a split of one name into two, with the half printed first / holding the old name taken as continuing).
+# pre1989_unknown: states whose yearbook chapter prints no LGA list; their older LGAs get no creation year.
+# alias: present-day (HDX) name = census name, for renamed LGAs and for the half of a 1996 split taken as continuing (JUDGEMENT: the half
+#   holding the old headquarters town, as far as known to the coder; where both halves share the town the choice does not move distances).
+# Not resolved: Ekpe-Atai (Akwa Ibom) has no identified present-day successor.
+pre1989_unknown: Abia; Imo; Delta; Edo; Kaduna; Katsina; Lagos
+alias: Isiala-Ngwa North=Isiala-Ngwa; Isiukwuato=Isuikwuato; Obi Ngwa=Obioma-Ngwa; Ukwa West=Ukwa; Umuahia North=Umuahia; Afikpo North=Afikpo; Ezza South=Ezza; Mubi North=Mubi; Yola South=Yola; Esit - Eket=Uquo-Ibeno; Anambra East=Anambra; Idemili North=Idemili; Calabar-Municipal=Calabar Municipality; Yakurr=Ugep South; Abi=Ugep North; Oshimili South=Oshimili; Nkanu West=Nkanu; Oru West=Oru; Owerri-Municipal=Owerri; Biriniwa=Birniwa; Birni Kudu=Birnin-Kudu; Malam Madori=Malam-Maduri; Sule-Tankarkar=Suletankar-Kar; Jema'a=Jama'a; Kaduna North=Kaduna; Kaduna South=Tudun Wada/Makera; Markafi=Makarfi; Zango-Kataf=Zangon-Kataf; Kano Municipal=Kano; Nasarawa=Nassarawa; Arewa-Dandi=Arewa; Wasagu/Danko=Wasagu; Kabba/Bunu=Oyi; Olamabolo=Olamaboro; Kogi=Kotonkarfe; Lokoja=Kogi; Akoko North East=Akoko North; Akoko South West=Akoko South; Akure South=Akure; Ilaje=Ilaje/Ese-Odo; Ondo West=Ondo; Ise/Orun=Emure/Ise/Orun; Aiyedade=Ayedade; Aiyedire=Ayedire; Atakumosa West=Atakunmosa; Ede South=Ede; Ilesha West=Ilesha; Ibarapa East=Ibarapa; Saki West=Ifedapo; Itesiwaju=Ifeloju; Ori Ire=Orire; Oyo East=Oyo; Qua'an Pan=Quan-Pan; Ahoada East=Ahoada; Eleme=Tai/Eleme; Obia/Akpor=Obio/Akpor; Emohua=Emuoha; Andoni=Andoni/Opobo; Yenegoa=Yenagoa; Sokoto North=Sokoto; Wamako=Wamakko; Damaturu=Damaturu/Dapchi; Yusufari=Yusufari/Machina; Mai'Adua=Mai'adua; Oyigbo=Oyibo
+new1991 Abia: Aba North<Aba South; Ikwuano<Umuahia; Afikpo South<Afikpo; Ukwa East<Ukwa; Isiala Ngwa South<Isiala-Ngwa
+new1991 Adamawa: Jada; Madagali; Shelleng; Demsa<Numan
+new1991 Akwa Ibom: Etim Ekpo; Nsit Ibom; Ini; Urue Offong/Oruko
+new1991 Anambra: Awka North<Awka South; Orumba South<Orumba North; Nnewi South<Nnewi North; Onitsha South<Onitsha North
+new1991 Bauchi: Kaltungo<Billiri; Ganjuwa; Zaki
+new1991 Benue: Ogbadibo; Apa; Buruku; Gwer West<Gwer East; Ukum
+new1991 Borno: Kwaya-Kusar<Biu; Magumeri<Kaga; Mafa<Konduga; Nganzai<Kukawa; Gubio<Mobbar; Marte<Monguno; Hawul<Shani
+new1991 Cross River: Biase; Boki; Yala; Obanliku; Akpabuyo; Ugep North<Ugep South
+new1991 Delta: Warri North<Warri South; Ethiope West<Ethiope East; Ndokwa East<Ndokwa West; Ughelli South<Ughelli North; Ika North East<Ika South; Aniocha North<Aniocha South; Isoko North<Isoko South
+new1991 Edo: Esan Central; Esan North East; Etsako East<Etsako West; Ovia North East<Ovia South West; Uhunmwonde<Orhionmwon; Owan West<Owan East
+new1991 Enugu: Enugu South<Enugu North; Igbo-Eze South<Igbo-Eze North
+new1991 Imo: Oguta<Ohaji/Egbema; Orsu; Ideato South<Ideato North
+new1991 Kaduna: Makarfi; Sabon-Gari; Jaba; Giwa; Tudun Wada/Makera<Kaduna
+new1991 Jigawa: Suletankar-Kar<Gumel; Kaugama<Malam-Maduri; Taura<Ringim; Gwiwa<Roni
+new1991 Kano: Kiru<Bebeji; Warawa<Dawakin-Kudu; Madobi<Kura; Tofa<Rimin-Gado; Doguwa<Tudun-Wada
+new1991 Kogi: Adavi; Ajaokuta; Ijumu; Yagba West<Yagba East; Kotonkarfe<Kogi
+new1991 Katsina: Danja<Bakori; Mai'adua<Daura; Kurfi<Dutsin-Ma; Batagarawa<Katsina; Kafur<Malumfashi; Matazu<Musawa
+new1991 Kebbi: Dandi<Arewa; Ngaski; Gwandu; Koko/Besse; Wasagu<Sakaba
+new1991 Kwara: Ilorin East<Ilorin West; Ekiti<Irepodun; Baruten; Offa
+new1991 Lagos: Alimosho<Ikeja; Surulere<Lagos-Mainland; Oshodi/Isolo<Mushin
+new1991 Niger: Rijau; Agwara; Bida; Paikoro; Bosso; Gurara; Mokwa
+new1991 Ogun: Abeokuta North<Abeokuta South; Odogbolu<Ijebu-Ode; Ikenne<Shagamu
+new1991 Ondo: Ile-Oluji-Okeigbo; Ifedore<Idanre; Irele; Akoko North West
+new1991 Oyo: Ibadan North East<Ibadan North; Ibadan South East<Ibadan North; Ibadan South West<Ibadan North; Ibadan North West<Ibadan North; Ogbomosho South<Ogbomosho North
+new1991 Yobe: Jakusko<Bade; Bursari<Damaturu/Dapchi; Machina<Yusufari/Machina
+new1991 Osun: Ifedayo<Ila
+new1991 Taraba: Donga; Ibi; Lau
+new1991 Plateau: Langtang-South<Langtang North; Nasarawa-Eggon<Akwanga; Jos South<Jos North; Karu<Keffi; Obi<Lafia; Bokkos<Mangu; Toto<Nassarawa
+new1991 Rivers: Ogba/Egbema/Ndoni; Abua/Odual; Southern Ijaw; Akuku-Toru; Ekeremor; Emuoha; Andoni/Opobo; Gokana; Ogbia<Brass; Oyibo<Khana
+new1991 Sokoto: Binji; Bakura; Bukkuyum<Gummi
+new1989 Anambra: Anaocha; Ogbaru; Orumba North; Oyi
+new1989 Enugu: Izzi; Ohaukwu
+new1989 Bauchi: Yamaltu/Deba; Itas/Gadau; Balanga; Nafada
+new1989 Benue: Ado; Guma; Konshisha; Ushongo
+new1989 Kogi: Ofu; Olamaboro; Yagba East
+new1989 Kwara: Kaiama
+new1989 Borno: Dikwa; Mobbar; Shani
+new1989 Yobe: Yusufari/Machina; Nangere; Yunusari
+new1989 Akwa Ibom: Ekpe-Atai; Essien-Udim; Mkpat-Enin; Mbo; Nsit-Ubium; Okobo; Onna; Oruk-Anam; Uquo-Ibeno; Uruan
+new1989 Cross River: Ugep South
+new1989 Adamawa: Hong; Maiha
+new1989 Taraba: Gashaka; Yorro
+new1989 Kano: Albasu; Bagwai; Bebeji; Bunkure; Dala; Gabasawa; Kabo; Rimin-Gado; Shanono; Sumaila; Takai; Tsanyawa; Ungogo; Karaye; Kumbotso; Kura; Nassarawa
+new1989 Jigawa: Babura; Birniwa; Garki; Gwaram; Kirikasamma; Kiyawa; Maigatari; Malam-Maduri; Roni
+new1989 Niger: Shiroro; Wushishi
+new1989 Ogun: Ado-Odo/Ota; Ogun Waterside
+new1989 Ondo: Irepodun/Ifelodun; Emure/Ise/Orun; Moba; Ose; Oye
+new1989 Oyo: Afijio; Egbeda; Ido; Ifeloju; Ogo-Oluwa; Ona-Ara; Orelope; Orire; Surulere
+new1989 Osun: Ayedade; Ayedire; Boripe; Egbedore; Ife North; Ife South; Ola-Oluwa; Olorunda; Oriade
+new1989 Plateau: Doma; Quan-Pan
+new1989 Rivers: Asari-Toru; Obio/Akpor; Etche; Tai/Eleme
+new1989 Sokoto: Bungudu; Dange Shuni; Gada; Goronyo; Illela; Kware; Maradun; Rabah; Sabon Birni; Tambuwal; Tangaza; Tsafe; Wamakko; Zurmi
+new1989 Kebbi: Arewa; Maiyama; Sakaba; Suru

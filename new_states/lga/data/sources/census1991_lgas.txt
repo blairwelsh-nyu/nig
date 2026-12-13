@@ -1,0 +1,36 @@
+# LGAs in the 1991 census provisional results (census of November 1991, after the August-September 1991 creations).
+# Transcribed by eye from page scans of Citizen magazine, 30 March - 6 April 1992 (pp. 24-30) and 6 - 12 April 1992 (pp. 23-30),
+# National Library of Nigeria repository, items ea0d0c7f-a38a-424b-9ce9-09939b6819dc and bf82b08d-4531-45b5-bbfe-d6af7c557ef9, read 13 Dec 2026.
+# One line per state: names in printed order. "A {B}" = footnote "A including B"; "A {=B+C}" = "A comprising B and C"; "A {>B}" = "A renamed B".
+# Jigawa: Sule Tankarkar is printed as split between Gumel and Maigatari; it is entered under Gumel. Rivers: the Yenagoa footnote ("comprising Northern and Southern Ijaw") is dropped because Southern Ijaw has its own row.
+# FCT area councils not transcribed. Spellings as printed.
+Abia: Aba {=Aba North+Aba South}; Afikpo; Arochukwu; Bende; Ikwuano; Isiala-Ngwa; Isuikwuato; Obioma-Ngwa; Ohafia; Ohaozara; Onicha; Ukwa; Umuahia; Afikpo South; Ukwa East; Isiala Ngwa South
+Adamawa: Fufore; Ganye; Gombi; Guyuk; Hong; Maiha; Mayo-Belwa; Michika; Mubi; Numan {Demsa}; Song; Yola; Jada; Madagali; Shelleng
+Akwa Ibom: Abak; Eket; Ekpe-Atai; Essien-Udim; Etinan; Ikono; Ikot-Abasi; Ikot-Ekpene; Itu; Mbo; Mkpat-Enin; Nsit-Ubium; Okobo; Onna; Oron; Oruk-Anam; Ukanafun; Uquo-Ibeno; Uruan; Uyo; Etim Ekpo; Nsit Ibom; Ini; Urue Offong/Oruko
+Anambra: Aguata; Anambra; Anaocha; Awka South; Idemili; Ihiala; Njikoka; Nnewi North; Ogbaru; Onitsha {=Onitsha North+Onitsha South}; Orumba South; Oyi; Awka North; Orumba North; Nnewi South
+Bauchi: Akko; Alkaleri; Balanga; Bauchi; Billiri; Darazo; Dass; Dukku; Gamawa; Gombe; Itas/Gadau; Jama'are; Katagum; Misau; Nafada; Ningi; Shira; Tafawa-Balewa; Toro; Yamaltu/Deba; Kaltungo; Ganjuwa; Zaki
+Benue: Ado; Gboko; Guma; Gwer East; Katsina-Ala; Konshisha; Kwande; Makurdi; Oju; Okpokwu; Oturkpo; Ushongo; Vandeikya; Ogbadibo; Apa; Buruku; Gwer West; Ukum
+Borno: Askira-Uba; Bama; Biu {Kwaya-Kusar}; Damboa; Dikwa; Gwoza; Kaga {Magumeri}; Konduga {Mafa}; Kukawa {Nganzai}; Maiduguri; Mobbar {Gubio}; Monguno {Marte}; Ngala; Shani {Hawul}
+Cross River: Akamkpa; Calabar Municipality; Ikom; Obubra; Obudu; Odukpani; Ogoja; Ugep South; Biase; Boki; Yala; Obanliku; Akpabuyo; Ugep North
+Delta: Aniocha South; Bomadi; Burutu; Ethiope East; Ika South; Isoko South; Ndokwa West; Okpe; Oshimili; Sapele; Ughelli North; Warri South; Warri North; Ethiope West; Ndokwa East; Ughelli South; Ika North East; Aniocha North; Isoko North
+Edo: Esan South East; Akoko-Edo; Etsako West; Esan West; Oredo; Orhionmwon {Uhunmwonde}; Ovia {>Ovia South West}; Owan {=Owan East+Owan West}; Esan Central; Esan North East; Etsako East; Iyekuselu {>Ovia North East}
+Enugu: Abakaliki; Awgu; Enugu {=Enugu North+Enugu South}; Ezeagu; Ezza; Igbo-Etiti; Igbo-Eze {=Igbo-Eze North+Igbo-Eze South}; Ikwo; Ishielu; Isi-Uzo; Izzi; Nkanu; Nsukka; Ohaukwu; Oji-River; Udi; Uzo-Uwani
+Imo: Aboh-Mbaise; Ahiazu-Mbaise; Ehime-Mbano; Ezinihitte; Ideato North; Ihitte/Uboma; Ikeduru; Isiala-Mbano; Isu; Mbaitoli; Ngor-Okpala; Nkwerre; Obowo; Ohaji/Egbema; Okigwe; Orlu; Oru; Owerri; Oguta; Orsu; Ideato South
+Kaduna: Birnin Gwari; Chikun; Igabi; Ikara; Jama'a; Kachia; Kaduna; Kaura; Kauru; Lere; Soba; Zangon-Kataf; Zaria; Makarfi; Sabon-Gari; Jaba; Giwa; Tudun Wada/Makera
+Jigawa: Babura; Birniwa; Birnin-Kudu; Dutse; Garki; Gumel {Suletankar-Kar}; Gwaram; Hadejia; Jahun; Kafin-Hausa; Kazaure; Kirikasamma; Kiyawa; Maigatari {part of Suletankar-Kar}; Malam-Maduri {Kaugama}; Ringim {Taura}; Roni {Gwiwa}
+Kano: Albasu; Bagwai; Bebeji {Kiru}; Bichi; Bunkure; Dala; Dambatta; Dawakin-Kudu {Warawa}; Dawakin-Tofa; Gabasawa; Gaya; Gezawa; Gwarzo; Kabo; Kano; Karaye; Kumbotso; Kura {Madobi}; Minjibir; Nassarawa; Rano; Rimin-Gado {Tofa}; Shanono; Sumaila; Takai; Tsanyawa; Tudun-Wada {Doguwa}; Ungogo; Wudil
+Kogi: Ankpa; Bassa; Dekina; Idah; Okehi; Okene; Oyi; Ofu; Yagba East; Olamaboro; Kogi; Adavi; Ajaokuta; Ijumu; Yagba West; Kotonkarfe
+Katsina: Bakori {Danja}; Batsari; Bindawa; Daura {Mai'adua}; Dutsin-Ma {Kurfi}; Faskari; Funtua; Ingawa; Jibia; Kaita; Kankara; Kankia; Katsina {Batagarawa}; Malumfashi {Kafur}; Mani; Mashi; Musawa {Matazu}; Rimi; Safana; Zango
+Kebbi: Arewa {Dandi}; Argungu; Bagudo; Birnin-Kebbi; Bunza; Jega; Maiyama; Sakaba {Wasagu}; Suru; Yauri; Zuru; Dandi; Ngaski; Gwandu; Koko/Besse
+Kwara: Asa; Edu; Ifelodun; Ilorin {=Ilorin East+Ilorin West}; Irepodun {Ekiti}; Kaiama; Moro; Oyun; Baruten; Offa
+Lagos: Agege; Badagry; Epe; Eti-Osa; Ibeju-Lekki; Ikeja {Alimosho}; Ikorodu; Lagos-Island; Lagos-Mainland {Surulere}; Mushin {Oshodi/Isolo}; Ojo; Shomolu
+Niger: Agaie; Chanchaga; Gbako; Lapai; Lavun; Magama; Mariga; Rafi; Shiroro; Suleja; Wushishi; Rijau; Borgu; Agwara; Bida; Paikoro; Bosso; Gurara; Mokwa
+Ogun: Abeokuta {=Abeokuta North+Abeokuta South}; Ado-Odo/Ota; Egbado North; Egbado South; Ifo; Ijebu-East; Ijebu-North; Ijebu-Ode {Odogbolu}; Obafemi/Owode; Odeda; Ogun Waterside; Remo {=Ikenne+Shagamu}
+Ondo: Ado-Ekiti; Akoko North; Akoko South; Akure; Ekiti East; Ekiti South-West; Ekiti West; Idanre; Ido/Osi; Odigbo; Ijero; Ikale {>Okitipupa}; Ikere; Ikole; Ilaje/Ese-Odo; Irepodun/Ifelodun; Isokan {>Emure/Ise/Orun}; Moba; Ondo; Ose; Owo; Oye; Ile-Oluji-Okeigbo; Ifedore; Irele; Akoko North West
+Oyo: Afijio; Akinyele; Egbeda; Ibadan North West; Ibarapa; Ido; Ifedapo; Ifeloju; Irepo; Iseyin; Kajola; Lagelu; Ogbomosho {=Ogbomosho North+Ogbomosho South}; Ogo-Oluwa; Oluyole; Ona-Ara; Orelope; Orire; Oyo; Surulere; Ibadan North East; Ibadan South East; Ibadan South West; Ibadan North
+Yobe: Bade {Jakusko}; Damaturu/Dapchi {Bursari}; Fika; Fune; Geidam; Gujba; Yusufari/Machina {Machina}; Nangere; Nguru; Yunusari
+Osun: Ayedade; Ayedire; Atakunmosa; Boripe; Ede; Egbedore; Ejigbo; Ifelodun; Ife Central; Ife North; Ife South; Ila {Ifedayo}; Ilesha; Irewole; Irepodun; Iwo; Obokun; Odo-Otin; Ola-Oluwa; Olorunda; Oriade; Osogbo
+Taraba: Bali; Gashaka; Jalingo; Karim/Lamido; Sardauna; Takum; Wukari; Yorro; Zing; Donga; Ibi; Lau
+Plateau: Akwanga {Nasarawa-Eggon}; Awe; Barikin-Ladi; Bassa; Langtang-South; Jos {=Jos North+Jos South}; Kanam; Keffi {Karu}; Lafia {Obi}; Langtang North; Mangu {Bokkos}; Nassarawa {Toto}; Pankshin; Quan-Pan; Shendam; Wase; Doma
+Rivers: Ahoada; Asari-Toru; Bonny; Brass {Ogbia}; Degema; Etche; Tai/Eleme; Ikwerre; Khana {Oyibo}; Obio/Akpor; Okrika; Port-Harcourt; Sagbama; Yenagoa; Ogba/Egbema/Ndoni; Abua/Odual; Southern Ijaw; Akuku-Toru; Ekeremor; Emuoha; Andoni/Opobo; Gokana
+Sokoto: Anka; Bodinga; Bungudu; Dange Shuni; Gada; Goronyo; Gummi {Bukkuyum}; Gusau; Gwadabawa; Illela; Isa; Kaura Namoda; Kware; Maradun; Rabah; Sabon Birni; Silame; Sokoto; Talata Mafara; Tambuwal; Tangaza; Tsafe; Wamakko; Wurno; Yabo; Zurmi; Binji; Bakura

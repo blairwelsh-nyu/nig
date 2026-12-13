@@ -1,0 +1,769 @@
+pcode,lga,state,state91,census_name,created,parent,parent_basis,parent_name
+NGA.001.001,Aba North,Abia,Abia,Aba North,1991.0,NGA.001.002,stated,Aba South
+NGA.001.002,Aba South,Abia,Abia,Aba South,,,,
+NGA.001.003,Arochukwu,Abia,Abia,Arochukwu,,,,
+NGA.001.004,Bende,Abia,Abia,Bende,,,,
+NGA.001.005,Ikwuano,Abia,Abia,Ikwuano,1991.0,NGA.001.015,stated,Umuahia North
+NGA.001.006,Isiala-Ngwa North,Abia,Abia,Isiala-Ngwa,,,,
+NGA.001.007,Isiala-Ngwa South,Abia,Abia,Isiala Ngwa South,1991.0,NGA.001.006,stated,Isiala-Ngwa North
+NGA.001.008,Isiukwuato,Abia,Abia,Isuikwuato,,,,
+NGA.001.009,Obi Ngwa,Abia,Abia,Obioma-Ngwa,,,,
+NGA.001.010,Ohafia,Abia,Abia,Ohafia,,,,
+NGA.001.011,Osisioma Ngwa,Abia,Abia,,1996.0,NGA.001.006,longest shared boundary,Isiala-Ngwa North
+NGA.001.012,Ugwunagbo,Abia,Abia,,1996.0,NGA.001.014,longest shared boundary,Ukwa West
+NGA.001.013,Ukwa East,Abia,Abia,Ukwa East,1991.0,NGA.001.014,stated,Ukwa West
+NGA.001.014,Ukwa West,Abia,Abia,Ukwa,,,,
+NGA.001.015,Umuahia North,Abia,Abia,Umuahia,,,,
+NGA.001.016,Umuahia South,Abia,Abia,,1996.0,NGA.001.015,shared name,Umuahia North
+NGA.001.017,Umu-Nneochi,Abia,Abia,,1996.0,NGA.014.002,longest shared boundary,Awgu
+NGA.002.001,Demsa,Adamawa,Adamawa,Demsa,1991.0,NGA.002.016,stated,Numan
+NGA.002.002,Fufore,Adamawa,Adamawa,Fufore,0.0,,,
+NGA.002.003,Ganye,Adamawa,Adamawa,Ganye,0.0,,,
+NGA.002.004,Gombi,Adamawa,Adamawa,Gombi,0.0,,,
+NGA.002.005,Girei,Adamawa,Adamawa,,1996.0,NGA.002.018,longest shared boundary,Song
+NGA.002.006,Guyuk,Adamawa,Adamawa,Guyuk,0.0,,,
+NGA.002.007,Hong,Adamawa,Adamawa,Hong,1989.0,NGA.002.004,longest shared boundary,Gombi
+NGA.002.008,Jada,Adamawa,Adamawa,Jada,1991.0,NGA.002.003,longest shared boundary,Ganye
+NGA.002.009,Lamurde,Adamawa,Adamawa,,1996.0,NGA.002.016,longest shared boundary,Numan
+NGA.002.010,Madagali,Adamawa,Adamawa,Madagali,1991.0,NGA.002.013,longest shared boundary,Michika
+NGA.002.011,Maiha,Adamawa,Adamawa,Maiha,1989.0,NGA.002.018,longest shared boundary,Song
+NGA.002.012,Mayo-Belwa,Adamawa,Adamawa,Mayo-Belwa,0.0,,,
+NGA.002.013,Michika,Adamawa,Adamawa,Michika,0.0,,,
+NGA.002.014,Mubi North,Adamawa,Adamawa,Mubi,0.0,,,
+NGA.002.015,Mubi South,Adamawa,Adamawa,,1996.0,NGA.002.014,shared name,Mubi North
+NGA.002.016,Numan,Adamawa,Adamawa,Numan,0.0,,,
+NGA.002.017,Shelleng,Adamawa,Adamawa,Shelleng,1991.0,NGA.002.006,longest shared boundary,Guyuk
+NGA.002.018,Song,Adamawa,Adamawa,Song,0.0,,,
+NGA.002.019,Toungo,Adamawa,Adamawa,,1996.0,NGA.002.003,longest shared boundary,Ganye
+NGA.002.020,Yola North,Adamawa,Adamawa,,1996.0,NGA.002.021,shared name,Yola South
+NGA.002.021,Yola South,Adamawa,Adamawa,Yola,0.0,,,
+NGA.003.001,Abak,Akwa Ibom,Akwa Ibom,Abak,0.0,,,
+NGA.003.002,Eastern Obolo,Akwa Ibom,Akwa Ibom,,1996.0,NGA.003.013,longest shared boundary,Ikot Abasi
+NGA.003.003,Eket,Akwa Ibom,Akwa Ibom,Eket,0.0,,,
+NGA.003.004,Esit - Eket,Akwa Ibom,Akwa Ibom,Uquo-Ibeno,1989.0,NGA.003.003,longest shared boundary,Eket
+NGA.003.005,Essien Udim,Akwa Ibom,Akwa Ibom,Essien-Udim,1989.0,NGA.003.001,longest shared boundary,Abak
+NGA.003.006,Etim Ekpo,Akwa Ibom,Akwa Ibom,Etim Ekpo,1991.0,NGA.003.028,longest shared boundary,Ukanafun
+NGA.003.007,Etinan,Akwa Ibom,Akwa Ibom,Etinan,0.0,,,
+NGA.003.008,Ibeno,Akwa Ibom,Akwa Ibom,,1996.0,NGA.003.017,longest shared boundary,Mbo
+NGA.003.009,Ibesikpo Asutan,Akwa Ibom,Akwa Ibom,,1996.0,NGA.003.020,longest shared boundary,Nsit Ibom
+NGA.003.010,Ibiono Ibom,Akwa Ibom,Akwa Ibom,,1996.0,NGA.003.012,longest shared boundary,Ikono
+NGA.003.011,Ika,Akwa Ibom,Akwa Ibom,,1996.0,NGA.003.006,longest shared boundary,Etim Ekpo
+NGA.003.012,Ikono,Akwa Ibom,Akwa Ibom,Ikono,0.0,,,
+NGA.003.013,Ikot Abasi,Akwa Ibom,Akwa Ibom,Ikot-Abasi,0.0,,,
+NGA.003.014,Ikot Ekpene,Akwa Ibom,Akwa Ibom,Ikot-Ekpene,0.0,,,
+NGA.003.015,Ini,Akwa Ibom,Akwa Ibom,Ini,1991.0,NGA.003.012,longest shared boundary,Ikono
+NGA.003.016,Itu,Akwa Ibom,Akwa Ibom,Itu,0.0,,,
+NGA.003.017,Mbo,Akwa Ibom,Akwa Ibom,Mbo,1989.0,,longest shared boundary,
+NGA.003.018,Mkpat Enin,Akwa Ibom,Akwa Ibom,Mkpat-Enin,1989.0,NGA.003.013,longest shared boundary,Ikot Abasi
+NGA.003.019,Nsit Atai,Akwa Ibom,Akwa Ibom,,1996.0,NGA.003.023,longest shared boundary,Okobo
+NGA.003.020,Nsit Ibom,Akwa Ibom,Akwa Ibom,Nsit Ibom,1991.0,NGA.003.021,shared name,Nsit Ubium
+NGA.003.021,Nsit Ubium,Akwa Ibom,Akwa Ibom,Nsit-Ubium,1989.0,NGA.003.003,longest shared boundary,Eket
+NGA.003.022,Obot Akara,Akwa Ibom,Akwa Ibom,,1996.0,NGA.003.005,longest shared boundary,Essien Udim
+NGA.003.023,Okobo,Akwa Ibom,Akwa Ibom,Okobo,1989.0,NGA.003.025,longest shared boundary,Oron
+NGA.003.024,Onna,Akwa Ibom,Akwa Ibom,Onna,1989.0,NGA.003.003,longest shared boundary,Eket
+NGA.003.025,Oron,Akwa Ibom,Akwa Ibom,Oron,0.0,,,
+NGA.003.026,Oruk Anam,Akwa Ibom,Akwa Ibom,Oruk-Anam,1989.0,NGA.003.028,longest shared boundary,Ukanafun
+NGA.003.027,Udung Uko,Akwa Ibom,Akwa Ibom,,1996.0,NGA.003.017,longest shared boundary,Mbo
+NGA.003.028,Ukanafun,Akwa Ibom,Akwa Ibom,Ukanafun,0.0,,,
+NGA.003.029,Uruan,Akwa Ibom,Akwa Ibom,Uruan,1989.0,NGA.003.031,longest shared boundary,Uyo
+NGA.003.030,Urue-Offong/Oruko,Akwa Ibom,Akwa Ibom,Urue Offong/Oruko,1991.0,NGA.003.023,longest shared boundary,Okobo
+NGA.003.031,Uyo,Akwa Ibom,Akwa Ibom,Uyo,0.0,,,
+NGA.004.001,Aguata,Anambra,Anambra,Aguata,0.0,,,
+NGA.004.002,Anambra East,Anambra,Anambra,Anambra,0.0,,,
+NGA.004.003,Anambra West,Anambra,Anambra,,1996.0,NGA.004.002,shared name,Anambra East
+NGA.004.004,Anaocha,Anambra,Anambra,Anaocha,1989.0,NGA.004.013,longest shared boundary,Njikoka
+NGA.004.005,Awka North,Anambra,Anambra,Awka North,1991.0,NGA.004.006,stated,Awka South
+NGA.004.006,Awka South,Anambra,Anambra,Awka South,0.0,,,
+NGA.004.007,Ayamelum,Anambra,Anambra,,1996.0,NGA.004.002,longest shared boundary,Anambra East
+NGA.004.008,Dunukofia,Anambra,Anambra,,1996.0,NGA.004.013,longest shared boundary,Njikoka
+NGA.004.009,Ekwusigo,Anambra,Anambra,,1996.0,NGA.004.014,longest shared boundary,Nnewi North
+NGA.004.010,Idemili North,Anambra,Anambra,Idemili,0.0,,,
+NGA.004.011,Idemili South,Anambra,Anambra,,1996.0,NGA.004.010,shared name,Idemili North
+NGA.004.012,Ihiala,Anambra,Anambra,Ihiala,0.0,,,
+NGA.004.013,Njikoka,Anambra,Anambra,Njikoka,0.0,,,
+NGA.004.014,Nnewi North,Anambra,Anambra,Nnewi North,0.0,,,
+NGA.004.015,Nnewi South,Anambra,Anambra,Nnewi South,1991.0,NGA.004.014,stated,Nnewi North
+NGA.004.016,Ogbaru,Anambra,Anambra,Ogbaru,1989.0,NGA.004.012,longest shared boundary,Ihiala
+NGA.004.017,Onitsha North,Anambra,Anambra,Onitsha North,0.0,,,
+NGA.004.018,Onitsha South,Anambra,Anambra,Onitsha South,1991.0,NGA.004.017,stated,Onitsha North
+NGA.004.019,Orumba North,Anambra,Anambra,Orumba North,1989.0,NGA.004.001,longest shared boundary,Aguata
+NGA.004.020,Orumba South,Anambra,Anambra,Orumba South,1991.0,NGA.004.019,stated,Orumba North
+NGA.004.021,Oyi,Anambra,Anambra,Oyi,1989.0,NGA.004.002,longest shared boundary,Anambra East
+NGA.005.001,Alkaleri,Bauchi,Bauchi,Alkaleri,0.0,,,
+NGA.005.002,Bauchi,Bauchi,Bauchi,Bauchi,0.0,,,
+NGA.005.003,Bogoro,Bauchi,Bauchi,,1996.0,NGA.005.017,longest shared boundary,Tafawa-Balewa
+NGA.005.004,Damban,Bauchi,Bauchi,,1996.0,NGA.005.007,longest shared boundary,Gamawa
+NGA.005.005,Darazo,Bauchi,Bauchi,Darazo,0.0,,,
+NGA.005.006,Dass,Bauchi,Bauchi,Dass,0.0,,,
+NGA.005.007,Gamawa,Bauchi,Bauchi,Gamawa,0.0,,,
+NGA.005.008,Ganjuwa,Bauchi,Bauchi,Ganjuwa,1991.0,NGA.005.005,longest shared boundary,Darazo
+NGA.005.009,Giade,Bauchi,Bauchi,,1996.0,NGA.005.016,longest shared boundary,Shira
+NGA.005.010,Itas/Gadau,Bauchi,Bauchi,Itas/Gadau,1989.0,NGA.005.012,longest shared boundary,Katagum
+NGA.005.011,Jama'are,Bauchi,Bauchi,Jama'are,0.0,,,
+NGA.005.012,Katagum,Bauchi,Bauchi,Katagum,0.0,,,
+NGA.005.013,Kirfi,Bauchi,Bauchi,,1996.0,NGA.005.001,longest shared boundary,Alkaleri
+NGA.005.014,Misau,Bauchi,Bauchi,Misau,0.0,,,
+NGA.005.015,Ningi,Bauchi,Bauchi,Ningi,0.0,,,
+NGA.005.016,Shira,Bauchi,Bauchi,Shira,0.0,,,
+NGA.005.017,Tafawa-Balewa,Bauchi,Bauchi,Tafawa-Balewa,0.0,,,
+NGA.005.018,Toro,Bauchi,Bauchi,Toro,0.0,,,
+NGA.005.019,Warji,Bauchi,Bauchi,,1996.0,NGA.005.008,longest shared boundary,Ganjuwa
+NGA.005.020,Zaki,Bauchi,Bauchi,Zaki,1991.0,NGA.005.007,longest shared boundary,Gamawa
+NGA.006.001,Brass,Bayelsa,Rivers,Brass,0.0,,,
+NGA.006.002,Ekeremor,Bayelsa,Rivers,Ekeremor,1991.0,NGA.006.006,longest shared boundary,Sagbama
+NGA.006.003,Kolokuma/Opokuma,Bayelsa,Rivers,,1996.0,NGA.006.008,longest shared boundary,Yenegoa
+NGA.006.004,Nembe,Bayelsa,Rivers,,1996.0,NGA.006.001,longest shared boundary,Brass
+NGA.006.005,Ogbia,Bayelsa,Rivers,Ogbia,1991.0,NGA.006.001,stated,Brass
+NGA.006.006,Sagbama,Bayelsa,Rivers,Sagbama,0.0,,,
+NGA.006.007,Southern Ijaw,Bayelsa,Rivers,Southern Ijaw,1991.0,NGA.006.006,longest shared boundary,Sagbama
+NGA.006.008,Yenegoa,Bayelsa,Rivers,Yenagoa,0.0,,,
+NGA.007.001,Ado,Benue,Benue,Ado,1989.0,NGA.007.018,longest shared boundary,Okpokwu
+NGA.007.002,Agatu,Benue,Benue,,1996.0,NGA.007.003,longest shared boundary,Apa
+NGA.007.003,Apa,Benue,Benue,Apa,1991.0,NGA.007.019,longest shared boundary,Oturkpo
+NGA.007.004,Buruku,Benue,Benue,Buruku,1991.0,NGA.007.005,longest shared boundary,Gboko
+NGA.007.005,Gboko,Benue,Benue,Gboko,0.0,,,
+NGA.007.006,Guma,Benue,Benue,Guma,1989.0,NGA.007.013,longest shared boundary,Makurdi
+NGA.007.007,Gwer East,Benue,Benue,Gwer East,0.0,,,
+NGA.007.008,Gwer West,Benue,Benue,Gwer West,1991.0,NGA.007.007,stated,Gwer East
+NGA.007.009,Katsina-Ala,Benue,Benue,Katsina-Ala,0.0,,,
+NGA.007.010,Konshisha,Benue,Benue,Konshisha,1989.0,NGA.007.007,longest shared boundary,Gwer East
+NGA.007.011,Kwande,Benue,Benue,Kwande,0.0,,,
+NGA.007.012,Logo,Benue,Benue,,1996.0,NGA.007.006,longest shared boundary,Guma
+NGA.007.013,Makurdi,Benue,Benue,Makurdi,0.0,,,
+NGA.007.014,Obi,Benue,Benue,,1996.0,NGA.007.017,longest shared boundary,Oju
+NGA.007.015,Ogbadibo,Benue,Benue,Ogbadibo,1991.0,NGA.007.018,longest shared boundary,Okpokwu
+NGA.007.016,Ohimini,Benue,Benue,,1996.0,NGA.007.019,longest shared boundary,Oturkpo
+NGA.007.017,Oju,Benue,Benue,Oju,0.0,,,
+NGA.007.018,Okpokwu,Benue,Benue,Okpokwu,0.0,,,
+NGA.007.019,Oturkpo,Benue,Benue,Oturkpo,0.0,,,
+NGA.007.020,Tarka,Benue,Benue,,1996.0,NGA.007.005,longest shared boundary,Gboko
+NGA.007.021,Ukum,Benue,Benue,Ukum,1991.0,NGA.007.009,longest shared boundary,Katsina-Ala
+NGA.007.022,Ushongo,Benue,Benue,Ushongo,1989.0,NGA.007.023,longest shared boundary,Vandeikya
+NGA.007.023,Vandeikya,Benue,Benue,Vandeikya,0.0,,,
+NGA.008.001,Abadam,Borno,Borno,,1996.0,NGA.008.017,longest shared boundary,Kukawa
+NGA.008.002,Askira/Uba,Borno,Borno,Askira-Uba,0.0,,,
+NGA.008.003,Bama,Borno,Borno,Bama,0.0,,,
+NGA.008.004,Bayo,Borno,Borno,,1996.0,NGA.008.018,longest shared boundary,Kwaya Kusar
+NGA.008.005,Biu,Borno,Borno,Biu,0.0,,,
+NGA.008.006,Chibok,Borno,Borno,,1996.0,NGA.008.007,longest shared boundary,Damboa
+NGA.008.007,Damboa,Borno,Borno,Damboa,0.0,,,
+NGA.008.008,Dikwa,Borno,Borno,Dikwa,1989.0,NGA.008.003,longest shared boundary,Bama
+NGA.008.009,Gubio,Borno,Borno,Gubio,1991.0,NGA.008.023,stated,Mobbar
+NGA.008.010,Guzamala,Borno,Borno,,1996.0,NGA.008.017,longest shared boundary,Kukawa
+NGA.008.011,Gwoza,Borno,Borno,Gwoza,0.0,,,
+NGA.008.012,Hawul,Borno,Borno,Hawul,1991.0,NGA.008.027,stated,Shani
+NGA.008.013,Jere,Borno,Borno,,1996.0,NGA.008.016,longest shared boundary,Konduga
+NGA.008.014,Kaga,Borno,Borno,Kaga,0.0,,,
+NGA.008.015,Kala/Balge,Borno,Borno,,1996.0,NGA.008.025,longest shared boundary,Ngala
+NGA.008.016,Konduga,Borno,Borno,Konduga,0.0,,,
+NGA.008.017,Kukawa,Borno,Borno,Kukawa,0.0,,,
+NGA.008.018,Kwaya Kusar,Borno,Borno,Kwaya-Kusar,1991.0,NGA.008.005,stated,Biu
+NGA.008.019,Mafa,Borno,Borno,Mafa,1991.0,NGA.008.016,stated,Konduga
+NGA.008.020,Magumeri,Borno,Borno,Magumeri,1991.0,NGA.008.014,stated,Kaga
+NGA.008.021,Maiduguri,Borno,Borno,Maiduguri,0.0,,,
+NGA.008.022,Marte,Borno,Borno,Marte,1991.0,NGA.008.024,stated,Monguno
+NGA.008.023,Mobbar,Borno,Borno,Mobbar,1989.0,,longest shared boundary,
+NGA.008.024,Monguno,Borno,Borno,Monguno,0.0,,,
+NGA.008.025,Ngala,Borno,Borno,Ngala,0.0,,,
+NGA.008.026,Nganzai,Borno,Borno,Nganzai,1991.0,NGA.008.017,stated,Kukawa
+NGA.008.027,Shani,Borno,Borno,Shani,1989.0,,longest shared boundary,
+NGA.009.001,Abi,Cross River,Cross River,Ugep North,1991.0,NGA.009.017,stated,Yakurr
+NGA.009.002,Akamkpa,Cross River,Cross River,Akamkpa,0.0,,,
+NGA.009.003,Akpabuyo,Cross River,Cross River,Akpabuyo,1991.0,NGA.009.002,longest shared boundary,Akamkpa
+NGA.009.004,Bakassi,Cross River,Cross River,,1996.0,NGA.009.003,longest shared boundary,Akpabuyo
+NGA.009.005,Bekwara,Cross River,Cross River,,1996.0,NGA.009.016,longest shared boundary,Ogoja
+NGA.009.006,Biase,Cross River,Cross River,Biase,1991.0,NGA.009.002,longest shared boundary,Akamkpa
+NGA.009.007,Boki,Cross River,Cross River,Boki,1991.0,NGA.009.016,longest shared boundary,Ogoja
+NGA.009.008,Calabar South,Cross River,Cross River,,1996.0,NGA.009.009,shared name,Calabar-Municipal
+NGA.009.009,Calabar-Municipal,Cross River,Cross River,Calabar Municipality,0.0,,,
+NGA.009.010,Etung,Cross River,Cross River,,1996.0,NGA.009.011,longest shared boundary,Ikom
+NGA.009.011,Ikom,Cross River,Cross River,Ikom,0.0,,,
+NGA.009.012,Obanliku,Cross River,Cross River,Obanliku,1991.0,NGA.009.014,longest shared boundary,Obudu
+NGA.009.013,Obubra,Cross River,Cross River,Obubra,0.0,,,
+NGA.009.014,Obudu,Cross River,Cross River,Obudu,0.0,,,
+NGA.009.015,Odukpani,Cross River,Cross River,Odukpani,0.0,,,
+NGA.009.016,Ogoja,Cross River,Cross River,Ogoja,0.0,,,
+NGA.009.017,Yakurr,Cross River,Cross River,Ugep South,1989.0,NGA.009.013,longest shared boundary,Obubra
+NGA.009.018,Yala,Cross River,Cross River,Yala,1991.0,NGA.009.016,longest shared boundary,Ogoja
+NGA.010.001,Aniocha North,Delta,Delta,Aniocha North,1991.0,NGA.010.002,stated,Aniocha South
+NGA.010.002,Aniocha South,Delta,Delta,Aniocha South,,,,
+NGA.010.003,Bomadi,Delta,Delta,Bomadi,,,,
+NGA.010.004,Burutu,Delta,Delta,Burutu,,,,
+NGA.010.005,Ethiope East,Delta,Delta,Ethiope East,,,,
+NGA.010.006,Ethiope West,Delta,Delta,Ethiope West,1991.0,NGA.010.005,stated,Ethiope East
+NGA.010.007,Ika North East,Delta,Delta,Ika North East,1991.0,NGA.010.008,stated,Ika South
+NGA.010.008,Ika South,Delta,Delta,Ika South,,,,
+NGA.010.009,Isoko North,Delta,Delta,Isoko North,1991.0,NGA.010.010,stated,Isoko South
+NGA.010.010,Isoko South,Delta,Delta,Isoko South,,,,
+NGA.010.011,Ndokwa East,Delta,Delta,Ndokwa East,1991.0,NGA.010.012,stated,Ndokwa West
+NGA.010.012,Ndokwa West,Delta,Delta,Ndokwa West,,,,
+NGA.010.013,Okpe,Delta,Delta,Okpe,,,,
+NGA.010.014,Oshimili North,Delta,Delta,,1996.0,NGA.010.015,shared name,Oshimili South
+NGA.010.015,Oshimili South,Delta,Delta,Oshimili,,,,
+NGA.010.016,Patani,Delta,Delta,,1996.0,NGA.010.010,longest shared boundary,Isoko South
+NGA.010.017,Sapele,Delta,Delta,Sapele,,,,
+NGA.010.018,Udu,Delta,Delta,,1996.0,NGA.010.020,longest shared boundary,Ughelli South
+NGA.010.019,Ughelli North,Delta,Delta,Ughelli North,,,,
+NGA.010.020,Ughelli South,Delta,Delta,Ughelli South,1991.0,NGA.010.019,stated,Ughelli North
+NGA.010.021,Ukwuani,Delta,Delta,,1996.0,NGA.010.012,longest shared boundary,Ndokwa West
+NGA.010.022,Uvwie,Delta,Delta,,1996.0,NGA.010.013,longest shared boundary,Okpe
+NGA.010.023,Warri North,Delta,Delta,Warri North,1991.0,NGA.010.024,stated,Warri South
+NGA.010.024,Warri South,Delta,Delta,Warri South,,,,
+NGA.010.025,Warri South West,Delta,Delta,,1996.0,NGA.010.024,longest shared boundary,Warri South
+NGA.011.001,Abakaliki,Ebonyi,Enugu,Abakaliki,0.0,,,
+NGA.011.002,Afikpo North,Ebonyi,Abia,Afikpo,,,,
+NGA.011.003,Afikpo South,Ebonyi,Abia,Afikpo South,1991.0,NGA.011.002,stated,Afikpo North
+NGA.011.004,Ebonyi,Ebonyi,Abia,,1996.0,NGA.011.010,longest shared boundary,Izzi
+NGA.011.005,Ezza North,Ebonyi,Abia,,1996.0,NGA.011.008,longest shared boundary,Ishielu
+NGA.011.006,Ezza South,Ebonyi,Enugu,Ezza,0.0,,,
+NGA.011.007,Ikwo,Ebonyi,Enugu,Ikwo,0.0,,,
+NGA.011.008,Ishielu,Ebonyi,Enugu,Ishielu,0.0,,,
+NGA.011.009,Ivo,Ebonyi,Abia,,1996.0,NGA.001.004,longest shared boundary,Bende
+NGA.011.010,Izzi,Ebonyi,Enugu,Izzi,1989.0,NGA.011.001,longest shared boundary,Abakaliki
+NGA.011.011,Ohaozara,Ebonyi,Abia,Ohaozara,,,,
+NGA.011.012,Ohaukwu,Ebonyi,Enugu,Ohaukwu,1989.0,NGA.011.008,longest shared boundary,Ishielu
+NGA.011.013,Onicha,Ebonyi,Abia,Onicha,,,,
+NGA.012.001,Akoko-Edo,Edo,Edo,Akoko-Edo,,,,
+NGA.012.002,Egor,Edo,Edo,,1996.0,NGA.012.014,longest shared boundary,Ovia North East
+NGA.012.003,Esan Central,Edo,Edo,Esan Central,1991.0,NGA.012.006,longest shared boundary,Esan West
+NGA.012.004,Esan North East,Edo,Edo,Esan North East,1991.0,NGA.012.005,longest shared boundary,Esan South East
+NGA.012.005,Esan South East,Edo,Edo,Esan South East,,,,
+NGA.012.006,Esan West,Edo,Edo,Esan West,,,,
+NGA.012.007,Etsako Central,Edo,Edo,,1996.0,NGA.012.009,longest shared boundary,Etsako West
+NGA.012.008,Etsako East,Edo,Edo,Etsako East,1991.0,NGA.012.009,stated,Etsako West
+NGA.012.009,Etsako West,Edo,Edo,Etsako West,,,,
+NGA.012.010,Igueben,Edo,Edo,,1996.0,NGA.012.005,longest shared boundary,Esan South East
+NGA.012.011,Ikpoba-Okha,Edo,Edo,,1996.0,NGA.012.012,longest shared boundary,Oredo
+NGA.012.012,Oredo,Edo,Edo,Oredo,,,,
+NGA.012.013,Orhionmwon,Edo,Edo,Orhionmwon,,,,
+NGA.012.014,Ovia North East,Edo,Edo,Ovia North East,1991.0,NGA.012.015,stated,Ovia South West
+NGA.012.015,Ovia South West,Edo,Edo,Ovia South West,,,,
+NGA.012.016,Owan East,Edo,Edo,Owan East,,,,
+NGA.012.017,Owan West,Edo,Edo,Owan West,1991.0,NGA.012.016,stated,Owan East
+NGA.012.018,Uhunmwonde,Edo,Edo,Uhunmwonde,1991.0,NGA.012.013,stated,Orhionmwon
+NGA.013.001,Ado Ekiti,Ekiti,Ondo,Ado-Ekiti,0.0,,,
+NGA.013.002,Aiyekire (Gbonyin),Ekiti,Ondo,,1996.0,NGA.013.011,longest shared boundary,Ikole
+NGA.013.003,Efon,Ekiti,Ondo,,1996.0,NGA.013.006,longest shared boundary,Ekiti West
+NGA.013.004,Ekiti East,Ekiti,Ondo,Ekiti East,0.0,,,
+NGA.013.005,Ekiti South West,Ekiti,Ondo,Ekiti South-West,0.0,,,
+NGA.013.006,Ekiti West,Ekiti,Ondo,Ekiti West,0.0,,,
+NGA.013.007,Emure,Ekiti,Ondo,,1996.0,NGA.013.014,longest shared boundary,Ise/Orun
+NGA.013.008,Ido-Osi,Ekiti,Ondo,Ido/Osi,0.0,,,
+NGA.013.009,Ijero,Ekiti,Ondo,Ijero,0.0,,,
+NGA.013.010,Ikere,Ekiti,Ondo,Ikere,0.0,,,
+NGA.013.011,Ikole,Ekiti,Ondo,Ikole,0.0,,,
+NGA.013.012,Ilejemeji,Ekiti,Ondo,,1996.0,NGA.013.015,longest shared boundary,Moba
+NGA.013.013,Irepodun/Ifelodun,Ekiti,Ondo,Irepodun/Ifelodun,1989.0,NGA.013.001,longest shared boundary,Ado Ekiti
+NGA.013.014,Ise/Orun,Ekiti,Ondo,Emure/Ise/Orun,1989.0,NGA.013.010,longest shared boundary,Ikere
+NGA.013.015,Moba,Ekiti,Ondo,Moba,1989.0,NGA.013.009,longest shared boundary,Ijero
+NGA.013.016,Oye,Ekiti,Ondo,Oye,1989.0,NGA.013.011,longest shared boundary,Ikole
+NGA.014.001,Aninri,Enugu,Enugu,,1996.0,NGA.014.002,longest shared boundary,Awgu
+NGA.014.002,Awgu,Enugu,Enugu,Awgu,0.0,,,
+NGA.014.003,Enugu East,Enugu,Enugu,,1996.0,NGA.014.004,longest shared boundary,Enugu North
+NGA.014.004,Enugu North,Enugu,Enugu,Enugu North,0.0,,,
+NGA.014.005,Enugu South,Enugu,Enugu,Enugu South,1991.0,NGA.014.004,stated,Enugu North
+NGA.014.006,Ezeagu,Enugu,Enugu,Ezeagu,0.0,,,
+NGA.014.007,Igbo-Etiti,Enugu,Enugu,Igbo-Etiti,0.0,,,
+NGA.014.008,Igbo-Eze North,Enugu,Enugu,Igbo-Eze North,0.0,,,
+NGA.014.009,Igbo-Eze South,Enugu,Enugu,Igbo-Eze South,1991.0,NGA.014.008,stated,Igbo-Eze North
+NGA.014.010,Isi-Uzo,Enugu,Enugu,Isi-Uzo,0.0,,,
+NGA.014.011,Nkanu East,Enugu,Enugu,,1996.0,NGA.014.012,shared name,Nkanu West
+NGA.014.012,Nkanu West,Enugu,Enugu,Nkanu,0.0,,,
+NGA.014.013,Nsukka,Enugu,Enugu,Nsukka,0.0,,,
+NGA.014.014,Oji-River,Enugu,Enugu,Oji-River,0.0,,,
+NGA.014.015,Udenu,Enugu,Enugu,,1996.0,NGA.014.013,longest shared boundary,Nsukka
+NGA.014.016,Udi,Enugu,Enugu,Udi,0.0,,,
+NGA.014.017,Uzo-Uwani,Enugu,Enugu,Uzo-Uwani,0.0,,,
+NGA.016.001,Akko,Gombe,Bauchi,Akko,0.0,,,
+NGA.016.002,Balanga,Gombe,Bauchi,Balanga,1989.0,,longest shared boundary,
+NGA.016.003,Billiri,Gombe,Bauchi,Billiri,0.0,,,
+NGA.016.004,Dukku,Gombe,Bauchi,Dukku,0.0,,,
+NGA.016.005,Funakaye,Gombe,Bauchi,,1996.0,NGA.016.009,longest shared boundary,Nafada
+NGA.016.006,Gombe,Gombe,Bauchi,Gombe,0.0,,,
+NGA.016.007,Kaltungo,Gombe,Bauchi,Kaltungo,1991.0,NGA.016.003,stated,Billiri
+NGA.016.008,Kwami,Gombe,Bauchi,,1996.0,NGA.016.011,longest shared boundary,Yamaltu/Deba
+NGA.016.009,Nafada,Gombe,Bauchi,Nafada,1989.0,NGA.016.004,longest shared boundary,Dukku
+NGA.016.010,Shomgom,Gombe,Bauchi,,1996.0,NGA.016.003,longest shared boundary,Billiri
+NGA.016.011,Yamaltu/Deba,Gombe,Bauchi,Yamaltu/Deba,1989.0,NGA.016.001,longest shared boundary,Akko
+NGA.017.001,Aboh-Mbaise,Imo,Imo,Aboh-Mbaise,,,,
+NGA.017.002,Ahiazu-Mbaise,Imo,Imo,Ahiazu-Mbaise,,,,
+NGA.017.003,Ehime-Mbano,Imo,Imo,Ehime-Mbano,,,,
+NGA.017.004,Ezinihitte,Imo,Imo,Ezinihitte,,,,
+NGA.017.005,Ideato North,Imo,Imo,Ideato North,,,,
+NGA.017.006,Ideato South,Imo,Imo,Ideato South,1991.0,NGA.017.005,stated,Ideato North
+NGA.017.007,Ihitte/Uboma,Imo,Imo,Ihitte/Uboma,,,,
+NGA.017.008,Ikeduru,Imo,Imo,Ikeduru,,,,
+NGA.017.009,Isiala Mbano,Imo,Imo,Isiala-Mbano,,,,
+NGA.017.010,Isu,Imo,Imo,Isu,,,,
+NGA.017.011,Mbaitoli,Imo,Imo,Mbaitoli,,,,
+NGA.017.012,Ngor-Okpala,Imo,Imo,Ngor-Okpala,,,,
+NGA.017.013,Njaba,Imo,Imo,,1996.0,NGA.017.010,longest shared boundary,Isu
+NGA.017.014,Nkwerre,Imo,Imo,Nkwerre,,,,
+NGA.017.015,Nwangele,Imo,Imo,,1996.0,NGA.017.009,longest shared boundary,Isiala Mbano
+NGA.017.016,Obowo,Imo,Imo,Obowo,,,,
+NGA.017.017,Oguta,Imo,Imo,Oguta,1991.0,NGA.017.018,stated,Ohaji/Egbema
+NGA.017.018,Ohaji/Egbema,Imo,Imo,Ohaji/Egbema,,,,
+NGA.017.019,Okigwe,Imo,Imo,Okigwe,,,,
+NGA.017.020,Orlu,Imo,Imo,Orlu,,,,
+NGA.017.021,Orsu,Imo,Imo,Orsu,1991.0,NGA.017.020,longest shared boundary,Orlu
+NGA.017.022,Oru East,Imo,Imo,,1996.0,NGA.017.023,shared name,Oru West
+NGA.017.023,Oru West,Imo,Imo,Oru,,,,
+NGA.017.024,Owerri North,Imo,Imo,,1996.0,NGA.017.026,shared name,Owerri-Municipal
+NGA.017.025,Owerri West,Imo,Imo,,1996.0,NGA.017.026,shared name,Owerri-Municipal
+NGA.017.026,Owerri-Municipal,Imo,Imo,Owerri,,,,
+NGA.017.027,Unuimo,Imo,Imo,,1996.0,NGA.017.019,longest shared boundary,Okigwe
+NGA.018.001,Auyo,Jigawa,Jigawa,,1996.0,NGA.018.015,longest shared boundary,Kafin Hausa
+NGA.018.002,Babura,Jigawa,Jigawa,Babura,1989.0,NGA.018.017,longest shared boundary,Kazaure
+NGA.018.003,Biriniwa,Jigawa,Jigawa,Birniwa,1989.0,,longest shared boundary,
+NGA.018.004,Birni Kudu,Jigawa,Jigawa,Birnin-Kudu,0.0,,,
+NGA.018.005,Buji,Jigawa,Jigawa,,1996.0,NGA.018.004,longest shared boundary,Birni Kudu
+NGA.018.006,Dutse,Jigawa,Jigawa,Dutse,0.0,,,
+NGA.018.007,Gagarawa,Jigawa,Jigawa,,1996.0,NGA.018.020,longest shared boundary,Maigatari
+NGA.018.008,Garki,Jigawa,Jigawa,Garki,1989.0,NGA.018.023,longest shared boundary,Ringim
+NGA.018.009,Gumel,Jigawa,Jigawa,Gumel,0.0,,,
+NGA.018.010,Guri,Jigawa,Jigawa,,1996.0,NGA.018.018,longest shared boundary,Kiri Kasamma
+NGA.018.011,Gwaram,Jigawa,Jigawa,Gwaram,1989.0,NGA.018.004,longest shared boundary,Birni Kudu
+NGA.018.012,Gwiwa,Jigawa,Jigawa,Gwiwa,1991.0,NGA.018.024,stated,Roni
+NGA.018.013,Hadejia,Jigawa,Jigawa,Hadejia,0.0,,,
+NGA.018.014,Jahun,Jigawa,Jigawa,Jahun,0.0,,,
+NGA.018.015,Kafin Hausa,Jigawa,Jigawa,Kafin-Hausa,0.0,,,
+NGA.018.016,Kaugama,Jigawa,Jigawa,Kaugama,1991.0,NGA.018.021,stated,Malam Madori
+NGA.018.017,Kazaure,Jigawa,Jigawa,Kazaure,0.0,,,
+NGA.018.018,Kiri Kasamma,Jigawa,Jigawa,Kirikasamma,1989.0,NGA.018.013,longest shared boundary,Hadejia
+NGA.018.019,Kiyawa,Jigawa,Jigawa,Kiyawa,1989.0,NGA.018.014,longest shared boundary,Jahun
+NGA.018.020,Maigatari,Jigawa,Jigawa,Maigatari,1989.0,NGA.018.009,longest shared boundary,Gumel
+NGA.018.021,Malam Madori,Jigawa,Jigawa,Malam-Maduri,1989.0,NGA.018.013,longest shared boundary,Hadejia
+NGA.018.022,Miga,Jigawa,Jigawa,,1996.0,NGA.018.014,longest shared boundary,Jahun
+NGA.018.023,Ringim,Jigawa,Jigawa,Ringim,0.0,,,
+NGA.018.024,Roni,Jigawa,Jigawa,Roni,1989.0,NGA.018.017,longest shared boundary,Kazaure
+NGA.018.025,Sule-Tankarkar,Jigawa,Jigawa,Suletankar-Kar,1991.0,NGA.018.009,stated,Gumel
+NGA.018.026,Taura,Jigawa,Jigawa,Taura,1991.0,NGA.018.023,stated,Ringim
+NGA.018.027,Yankwashi,Jigawa,Jigawa,,1996.0,NGA.018.017,longest shared boundary,Kazaure
+NGA.019.001,Birnin-Gwari,Kaduna,Kaduna,Birnin Gwari,,,,
+NGA.019.002,Chikun,Kaduna,Kaduna,Chikun,,,,
+NGA.019.003,Giwa,Kaduna,Kaduna,Giwa,1991.0,NGA.019.004,longest shared boundary,Igabi
+NGA.019.004,Igabi,Kaduna,Kaduna,Igabi,,,,
+NGA.019.005,Ikara,Kaduna,Kaduna,Ikara,,,,
+NGA.019.006,Jaba,Kaduna,Kaduna,Jaba,1991.0,NGA.019.007,longest shared boundary,Jema'a
+NGA.019.007,Jema'a,Kaduna,Kaduna,Jama'a,,,,
+NGA.019.008,Kachia,Kaduna,Kaduna,Kachia,,,,
+NGA.019.009,Kaduna North,Kaduna,Kaduna,Kaduna,,,,
+NGA.019.010,Kaduna South,Kaduna,Kaduna,Tudun Wada/Makera,1991.0,NGA.019.009,stated,Kaduna North
+NGA.019.011,Kagarko,Kaduna,Kaduna,,1996.0,NGA.019.008,longest shared boundary,Kachia
+NGA.019.012,Kajuru,Kaduna,Kaduna,,1996.0,NGA.019.014,longest shared boundary,Kauru
+NGA.019.013,Kaura,Kaduna,Kaduna,Kaura,,,,
+NGA.019.014,Kauru,Kaduna,Kaduna,Kauru,,,,
+NGA.019.015,Kubau,Kaduna,Kaduna,,1996.0,NGA.019.021,longest shared boundary,Soba
+NGA.019.016,Kudan,Kaduna,Kaduna,,1996.0,NGA.019.018,longest shared boundary,Markafi
+NGA.019.017,Lere,Kaduna,Kaduna,Lere,,,,
+NGA.019.018,Markafi,Kaduna,Kaduna,Makarfi,1991.0,NGA.019.005,longest shared boundary,Ikara
+NGA.019.019,Sabon-Gari,Kaduna,Kaduna,Sabon-Gari,1991.0,NGA.019.023,longest shared boundary,Zaria
+NGA.019.020,Sanga,Kaduna,Kaduna,,1996.0,NGA.019.007,longest shared boundary,Jema'a
+NGA.019.021,Soba,Kaduna,Kaduna,Soba,,,,
+NGA.019.022,Zango-Kataf,Kaduna,Kaduna,Zangon-Kataf,,,,
+NGA.019.023,Zaria,Kaduna,Kaduna,Zaria,,,,
+NGA.020.001,Ajingi,Kano,Kano,,1996.0,NGA.020.016,longest shared boundary,Gaya
+NGA.020.002,Albasu,Kano,Kano,Albasu,1989.0,NGA.020.016,longest shared boundary,Gaya
+NGA.020.003,Bagwai,Kano,Kano,Bagwai,1989.0,NGA.020.005,longest shared boundary,Bichi
+NGA.020.004,Bebeji,Kano,Kano,Bebeji,1989.0,NGA.020.032,longest shared boundary,Rano
+NGA.020.005,Bichi,Kano,Kano,Bichi,0.0,,,
+NGA.020.006,Bunkure,Kano,Kano,Bunkure,1989.0,NGA.020.009,longest shared boundary,Dawakin Kudu
+NGA.020.007,Dala,Kano,Kano,Dala,1989.0,NGA.020.021,longest shared boundary,Kano Municipal
+NGA.020.008,Dambatta,Kano,Kano,Dambatta,0.0,,,
+NGA.020.009,Dawakin Kudu,Kano,Kano,Dawakin-Kudu,0.0,,,
+NGA.020.010,Dawakin Tofa,Kano,Kano,Dawakin-Tofa,0.0,,,
+NGA.020.011,Doguwa,Kano,Kano,Doguwa,1991.0,NGA.020.041,stated,Tudun Wada
+NGA.020.012,Fagge,Kano,Kano,,1996.0,NGA.020.042,longest shared boundary,Ungogo
+NGA.020.013,Gabasawa,Kano,Kano,Gabasawa,1989.0,NGA.020.017,longest shared boundary,Gezawa
+NGA.020.014,Garko,Kano,Kano,,1996.0,NGA.020.036,longest shared boundary,Sumaila
+NGA.020.015,Garum Mallam,Kano,Kano,,1996.0,NGA.020.004,longest shared boundary,Bebeji
+NGA.020.016,Gaya,Kano,Kano,Gaya,0.0,,,
+NGA.020.017,Gezawa,Kano,Kano,Gezawa,0.0,,,
+NGA.020.018,Gwale,Kano,Kano,,1996.0,NGA.020.021,longest shared boundary,Kano Municipal
+NGA.020.019,Gwarzo,Kano,Kano,Gwarzo,0.0,,,
+NGA.020.020,Kabo,Kano,Kano,Kabo,1989.0,NGA.020.019,longest shared boundary,Gwarzo
+NGA.020.021,Kano Municipal,Kano,Kano,Kano,0.0,,,
+NGA.020.022,Karaye,Kano,Kano,Karaye,1989.0,NGA.020.019,longest shared boundary,Gwarzo
+NGA.020.023,Kibiya,Kano,Kano,,1996.0,NGA.020.032,longest shared boundary,Rano
+NGA.020.024,Kiru,Kano,Kano,Kiru,1991.0,NGA.020.004,stated,Bebeji
+NGA.020.025,Kumbotso,Kano,Kano,Kumbotso,1989.0,NGA.020.009,longest shared boundary,Dawakin Kudu
+NGA.020.026,Kunchi,Kano,Kano,,1996.0,NGA.020.005,longest shared boundary,Bichi
+NGA.020.027,Kura,Kano,Kano,Kura,1989.0,NGA.020.009,longest shared boundary,Dawakin Kudu
+NGA.020.028,Madobi,Kano,Kano,Madobi,1991.0,NGA.020.027,stated,Kura
+NGA.020.029,Makoda,Kano,Kano,,1996.0,NGA.020.008,longest shared boundary,Dambatta
+NGA.020.030,Minjibir,Kano,Kano,Minjibir,0.0,,,
+NGA.020.031,Nasarawa,Kano,Kano,Nassarawa,1989.0,NGA.020.017,longest shared boundary,Gezawa
+NGA.020.032,Rano,Kano,Kano,Rano,0.0,,,
+NGA.020.033,Rimin Gado,Kano,Kano,Rimin-Gado,1989.0,,longest shared boundary,
+NGA.020.034,Rogo,Kano,Kano,,1996.0,NGA.020.024,longest shared boundary,Kiru
+NGA.020.035,Shanono,Kano,Kano,Shanono,1989.0,NGA.020.019,longest shared boundary,Gwarzo
+NGA.020.036,Sumaila,Kano,Kano,Sumaila,1989.0,NGA.020.041,longest shared boundary,Tudun Wada
+NGA.020.037,Takai,Kano,Kano,Takai,1989.0,,longest shared boundary,
+NGA.020.038,Tarauni,Kano,Kano,,1996.0,NGA.020.025,longest shared boundary,Kumbotso
+NGA.020.039,Tofa,Kano,Kano,Tofa,1991.0,NGA.020.033,stated,Rimin Gado
+NGA.020.040,Tsanyawa,Kano,Kano,Tsanyawa,1989.0,NGA.020.005,longest shared boundary,Bichi
+NGA.020.041,Tudun Wada,Kano,Kano,Tudun-Wada,0.0,,,
+NGA.020.042,Ungogo,Kano,Kano,Ungogo,1989.0,NGA.020.030,longest shared boundary,Minjibir
+NGA.020.043,Warawa,Kano,Kano,Warawa,1991.0,NGA.020.009,stated,Dawakin Kudu
+NGA.020.044,Wudil,Kano,Kano,Wudil,0.0,,,
+NGA.021.001,Bakori,Katsina,Katsina,Bakori,,,,
+NGA.021.002,Batagarawa,Katsina,Katsina,Batagarawa,1991.0,NGA.021.021,stated,Katsina
+NGA.021.003,Batsari,Katsina,Katsina,Batsari,,,,
+NGA.021.004,Baure,Katsina,Katsina,,1996.0,NGA.021.034,longest shared boundary,Zango
+NGA.021.005,Bindawa,Katsina,Katsina,Bindawa,,,,
+NGA.021.006,Charanchi,Katsina,Katsina,,1996.0,NGA.021.020,longest shared boundary,Kankia
+NGA.021.007,Dan Musa,Katsina,Katsina,,1996.0,NGA.021.019,longest shared boundary,Kankara
+NGA.021.008,Dandume,Katsina,Katsina,,1996.0,NGA.021.014,longest shared boundary,Funtua
+NGA.021.009,Danja,Katsina,Katsina,Danja,1991.0,NGA.021.001,stated,Bakori
+NGA.021.010,Daura,Katsina,Katsina,Daura,,,,
+NGA.021.011,Dutsi,Katsina,Katsina,,1996.0,NGA.021.027,longest shared boundary,Mashi
+NGA.021.012,Dutsin-Ma,Katsina,Katsina,Dutsin-Ma,,,,
+NGA.021.013,Faskari,Katsina,Katsina,Faskari,,,,
+NGA.021.014,Funtua,Katsina,Katsina,Funtua,,,,
+NGA.021.015,Ingawa,Katsina,Katsina,Ingawa,,,,
+NGA.021.016,Jibia,Katsina,Katsina,Jibia,,,,
+NGA.021.017,Kafur,Katsina,Katsina,Kafur,1991.0,NGA.021.025,stated,Malumfashi
+NGA.021.018,Kaita,Katsina,Katsina,Kaita,,,,
+NGA.021.019,Kankara,Katsina,Katsina,Kankara,,,,
+NGA.021.020,Kankia,Katsina,Katsina,Kankia,,,,
+NGA.021.021,Katsina,Katsina,Katsina,Katsina,,,,
+NGA.021.022,Kurfi,Katsina,Katsina,Kurfi,1991.0,NGA.021.012,stated,Dutsin-Ma
+NGA.021.023,Kusada,Katsina,Katsina,,1996.0,NGA.021.020,longest shared boundary,Kankia
+NGA.021.024,Mai'adua,Katsina,Katsina,Mai'adua,1991.0,NGA.021.010,stated,Daura
+NGA.021.025,Malumfashi,Katsina,Katsina,Malumfashi,,,,
+NGA.021.026,Mani,Katsina,Katsina,Mani,,,,
+NGA.021.027,Mashi,Katsina,Katsina,Mashi,,,,
+NGA.021.028,Matazu,Katsina,Katsina,Matazu,1991.0,NGA.021.029,stated,Musawa
+NGA.021.029,Musawa,Katsina,Katsina,Musawa,,,,
+NGA.021.030,Rimi,Katsina,Katsina,Rimi,,,,
+NGA.021.031,Sabuwa,Katsina,Katsina,,1996.0,NGA.021.013,longest shared boundary,Faskari
+NGA.021.032,Safana,Katsina,Katsina,Safana,,,,
+NGA.021.033,Sandamu,Katsina,Katsina,,1996.0,NGA.021.034,longest shared boundary,Zango
+NGA.021.034,Zango,Katsina,Katsina,Zango,,,,
+NGA.022.001,Aleiro,Kebbi,Kebbi,,1996.0,NGA.022.011,longest shared boundary,Jega
+NGA.022.002,Arewa-Dandi,Kebbi,Kebbi,Arewa,1989.0,NGA.022.007,longest shared boundary,Bunza
+NGA.022.003,Argungu,Kebbi,Kebbi,Argungu,0.0,,,
+NGA.022.004,Augie,Kebbi,Kebbi,,1996.0,NGA.022.003,longest shared boundary,Argungu
+NGA.022.005,Bagudo,Kebbi,Kebbi,Bagudo,0.0,,,
+NGA.022.006,Birnin Kebbi,Kebbi,Kebbi,Birnin-Kebbi,0.0,,,
+NGA.022.007,Bunza,Kebbi,Kebbi,Bunza,0.0,,,
+NGA.022.008,Dandi,Kebbi,Kebbi,Dandi,1991.0,NGA.022.002,stated,Arewa-Dandi
+NGA.022.009,Fakai,Kebbi,Kebbi,,1996.0,NGA.022.019,longest shared boundary,Wasagu/Danko
+NGA.022.010,Gwandu,Kebbi,Kebbi,Gwandu,1991.0,NGA.022.003,longest shared boundary,Argungu
+NGA.022.011,Jega,Kebbi,Kebbi,Jega,0.0,,,
+NGA.022.012,Kalgo,Kebbi,Kebbi,,1996.0,NGA.022.007,longest shared boundary,Bunza
+NGA.022.013,Koko/Besse,Kebbi,Kebbi,Koko/Besse,1991.0,NGA.022.005,longest shared boundary,Bagudo
+NGA.022.014,Maiyama,Kebbi,Kebbi,Maiyama,1989.0,NGA.022.011,longest shared boundary,Jega
+NGA.022.015,Ngaski,Kebbi,Kebbi,Ngaski,1991.0,NGA.022.020,longest shared boundary,Yauri
+NGA.022.016,Sakaba,Kebbi,Kebbi,Sakaba,1989.0,NGA.022.021,longest shared boundary,Zuru
+NGA.022.017,Shanga,Kebbi,Kebbi,,1996.0,NGA.022.013,longest shared boundary,Koko/Besse
+NGA.022.018,Suru,Kebbi,Kebbi,Suru,1989.0,NGA.022.005,longest shared boundary,Bagudo
+NGA.022.019,Wasagu/Danko,Kebbi,Kebbi,Wasagu,1991.0,NGA.022.016,stated,Sakaba
+NGA.022.020,Yauri,Kebbi,Kebbi,Yauri,0.0,,,
+NGA.022.021,Zuru,Kebbi,Kebbi,Zuru,0.0,,,
+NGA.023.001,Adavi,Kogi,Kogi,Adavi,1991.0,NGA.023.016,longest shared boundary,Okehi
+NGA.023.002,Ajaokuta,Kogi,Kogi,Ajaokuta,1991.0,NGA.023.014,longest shared boundary,Ofu
+NGA.023.003,Ankpa,Kogi,Kogi,Ankpa,0.0,,,
+NGA.023.004,Bassa,Kogi,Kogi,Bassa,0.0,,,
+NGA.023.005,Dekina,Kogi,Kogi,Dekina,0.0,,,
+NGA.023.006,Ibaji,Kogi,Kogi,,1996.0,NGA.023.007,longest shared boundary,Idah
+NGA.023.007,Idah,Kogi,Kogi,Idah,0.0,,,
+NGA.023.008,Igalamela-Odolu,Kogi,Kogi,,1996.0,NGA.023.014,longest shared boundary,Ofu
+NGA.023.009,Ijumu,Kogi,Kogi,Ijumu,1991.0,NGA.023.010,longest shared boundary,Kabba/Bunu
+NGA.023.010,Kabba/Bunu,Kogi,Kogi,Oyi,0.0,,,
+NGA.023.011,Kogi,Kogi,Kogi,Kotonkarfe,1991.0,NGA.023.012,stated,Lokoja
+NGA.023.012,Lokoja,Kogi,Kogi,Kogi,0.0,,,
+NGA.023.013,Mopa-Muro,Kogi,Kogi,,1996.0,NGA.023.020,longest shared boundary,Yagba East
+NGA.023.014,Ofu,Kogi,Kogi,Ofu,1989.0,NGA.023.005,longest shared boundary,Dekina
+NGA.023.015,Ogori/Magongo,Kogi,Kogi,,1996.0,NGA.023.017,longest shared boundary,Okene
+NGA.023.016,Okehi,Kogi,Kogi,Okehi,0.0,,,
+NGA.023.017,Okene,Kogi,Kogi,Okene,0.0,,,
+NGA.023.018,Olamabolo,Kogi,Kogi,Olamaboro,1989.0,NGA.023.003,longest shared boundary,Ankpa
+NGA.023.019,Omala,Kogi,Kogi,,1996.0,NGA.023.005,longest shared boundary,Dekina
+NGA.023.020,Yagba East,Kogi,Kogi,Yagba East,1989.0,NGA.023.010,longest shared boundary,Kabba/Bunu
+NGA.023.021,Yagba West,Kogi,Kogi,Yagba West,1991.0,NGA.023.020,stated,Yagba East
+NGA.024.001,Asa,Kwara,Kwara,Asa,0.0,,,
+NGA.024.002,Baruten,Kwara,Kwara,Baruten,1991.0,NGA.024.011,longest shared boundary,Kaiama
+NGA.024.003,Edu,Kwara,Kwara,Edu,0.0,,,
+NGA.024.004,Ekiti,Kwara,Kwara,Ekiti,1991.0,NGA.024.009,stated,Irepodun
+NGA.024.005,Ifelodun,Kwara,Kwara,Ifelodun,0.0,,,
+NGA.024.006,Ilorin East,Kwara,Kwara,Ilorin East,1991.0,NGA.024.008,stated,Ilorin West
+NGA.024.007,Ilorin South,Kwara,Kwara,,1996.0,NGA.024.005,longest shared boundary,Ifelodun
+NGA.024.008,Ilorin West,Kwara,Kwara,Ilorin West,0.0,,,
+NGA.024.009,Irepodun,Kwara,Kwara,Irepodun,0.0,,,
+NGA.024.010,Isin,Kwara,Kwara,,1996.0,NGA.024.009,longest shared boundary,Irepodun
+NGA.024.011,Kaiama,Kwara,Kwara,Kaiama,1989.0,NGA.024.012,longest shared boundary,Moro
+NGA.024.012,Moro,Kwara,Kwara,Moro,0.0,,,
+NGA.024.013,Offa,Kwara,Kwara,Offa,1991.0,NGA.024.015,longest shared boundary,Oyun
+NGA.024.014,Oke-Ero,Kwara,Kwara,,1996.0,NGA.024.004,longest shared boundary,Ekiti
+NGA.024.015,Oyun,Kwara,Kwara,Oyun,0.0,,,
+NGA.024.016,Pategi,Kwara,Kwara,,1996.0,NGA.024.003,longest shared boundary,Edu
+NGA.025.001,Agege,Lagos,Lagos,Agege,,,,
+NGA.025.002,Ajeromi-Ifelodun,Lagos,Lagos,,1996.0,NGA.025.020,longest shared boundary,Surulere
+NGA.025.003,Alimosho,Lagos,Lagos,Alimosho,1991.0,NGA.025.011,stated,Ikeja
+NGA.025.004,Amuwo-Odofin,Lagos,Lagos,,1996.0,NGA.025.017,longest shared boundary,Ojo
+NGA.025.005,Apapa,Lagos,Lagos,,1996.0,NGA.025.014,longest shared boundary,Lagos Island
+NGA.025.006,Badagry,Lagos,Lagos,Badagry,,,,
+NGA.025.007,Epe,Lagos,Lagos,Epe,,,,
+NGA.025.008,Eti-Osa,Lagos,Lagos,Eti-Osa,,,,
+NGA.025.009,Ibeju/Lekki,Lagos,Lagos,Ibeju-Lekki,,,,
+NGA.025.010,Ifako-Ijaye,Lagos,Lagos,,1996.0,NGA.025.003,longest shared boundary,Alimosho
+NGA.025.011,Ikeja,Lagos,Lagos,Ikeja,,,,
+NGA.025.012,Ikorodu,Lagos,Lagos,Ikorodu,,,,
+NGA.025.013,Kosofe,Lagos,Lagos,,1996.0,NGA.025.012,longest shared boundary,Ikorodu
+NGA.025.014,Lagos Island,Lagos,Lagos,Lagos-Island,,,,
+NGA.025.015,Lagos Mainland,Lagos,Lagos,Lagos-Mainland,,,,
+NGA.025.016,Mushin,Lagos,Lagos,Mushin,,,,
+NGA.025.017,Ojo,Lagos,Lagos,Ojo,,,,
+NGA.025.018,Oshodi-Isolo,Lagos,Lagos,Oshodi/Isolo,1991.0,NGA.025.016,stated,Mushin
+NGA.025.019,Shomolu,Lagos,Lagos,Shomolu,,,,
+NGA.025.020,Surulere,Lagos,Lagos,Surulere,1991.0,NGA.025.015,stated,Lagos Mainland
+NGA.026.001,Akwanga,Nasarawa,Plateau,Akwanga,0.0,,,
+NGA.026.002,Awe,Nasarawa,Plateau,Awe,0.0,,,
+NGA.026.003,Doma,Nasarawa,Plateau,Doma,1989.0,NGA.026.009,longest shared boundary,Nasarawa
+NGA.026.004,Karu,Nasarawa,Plateau,Karu,1991.0,NGA.026.006,stated,Keffi
+NGA.026.005,Keana,Nasarawa,Plateau,,1996.0,NGA.026.011,longest shared boundary,Obi
+NGA.026.006,Keffi,Nasarawa,Plateau,Keffi,0.0,,,
+NGA.026.007,Kokona,Nasarawa,Plateau,,1996.0,NGA.026.004,longest shared boundary,Karu
+NGA.026.008,Lafia,Nasarawa,Plateau,Lafia,0.0,,,
+NGA.026.009,Nasarawa,Nasarawa,Plateau,Nassarawa,0.0,,,
+NGA.026.010,Nasarawa-Eggon,Nasarawa,Plateau,Nasarawa-Eggon,1991.0,NGA.026.001,stated,Akwanga
+NGA.026.011,Obi,Nasarawa,Plateau,Obi,1991.0,NGA.026.008,stated,Lafia
+NGA.026.012,Toto,Nasarawa,Plateau,Toto,1991.0,NGA.026.009,stated,Nasarawa
+NGA.026.013,Wamba,Nasarawa,Plateau,,1996.0,NGA.032.003,longest shared boundary,Bokkos
+NGA.027.001,Agaie,Niger,Niger,Agaie,0.0,,,
+NGA.027.002,Agwara,Niger,Niger,Agwara,1991.0,NGA.027.004,longest shared boundary,Borgu
+NGA.027.003,Bida,Niger,Niger,Bida,1991.0,NGA.027.008,longest shared boundary,Gbako
+NGA.027.004,Borgu,Niger,Niger,Borgu,0.0,,,
+NGA.027.005,Bosso,Niger,Niger,Bosso,1991.0,NGA.027.022,longest shared boundary,Shiroro
+NGA.027.006,Chanchaga,Niger,Niger,Chanchaga,0.0,,,
+NGA.027.007,Edati,Niger,Niger,,1996.0,NGA.027.017,longest shared boundary,Mokwa
+NGA.027.008,Gbako,Niger,Niger,Gbako,0.0,,,
+NGA.027.009,Gurara,Niger,Niger,Gurara,1991.0,NGA.027.012,longest shared boundary,Lapai
+NGA.027.010,Katcha,Niger,Niger,,1996.0,NGA.027.001,longest shared boundary,Agaie
+NGA.027.011,Kontagora,Niger,Niger,,1996.0,NGA.027.015,longest shared boundary,Mariga
+NGA.027.012,Lapai,Niger,Niger,Lapai,0.0,,,
+NGA.027.013,Lavun,Niger,Niger,Lavun,0.0,,,
+NGA.027.014,Magama,Niger,Niger,Magama,0.0,,,
+NGA.027.015,Mariga,Niger,Niger,Mariga,0.0,,,
+NGA.027.016,Mashegu,Niger,Niger,,1996.0,NGA.027.017,longest shared boundary,Mokwa
+NGA.027.017,Mokwa,Niger,Niger,Mokwa,1991.0,NGA.027.013,longest shared boundary,Lavun
+NGA.027.018,Muya,Niger,Niger,,1996.0,NGA.027.022,longest shared boundary,Shiroro
+NGA.027.019,Paikoro,Niger,Niger,Paikoro,1991.0,NGA.027.012,longest shared boundary,Lapai
+NGA.027.020,Rafi,Niger,Niger,Rafi,0.0,,,
+NGA.027.021,Rijau,Niger,Niger,Rijau,1991.0,NGA.027.014,longest shared boundary,Magama
+NGA.027.022,Shiroro,Niger,Niger,Shiroro,1989.0,NGA.027.020,longest shared boundary,Rafi
+NGA.027.023,Suleja,Niger,Niger,Suleja,0.0,,,
+NGA.027.024,Tafa,Niger,Niger,,1996.0,NGA.027.023,longest shared boundary,Suleja
+NGA.027.025,Wushishi,Niger,Niger,Wushishi,1989.0,NGA.027.020,longest shared boundary,Rafi
+NGA.028.001,Abeokuta North,Ogun,Ogun,Abeokuta North,1991.0,NGA.028.002,stated,Abeokuta South
+NGA.028.002,Abeokuta South,Ogun,Ogun,Abeokuta South,0.0,,,
+NGA.028.003,Ado-Odo/Ota,Ogun,Ogun,Ado-Odo/Ota,1989.0,NGA.028.005,longest shared boundary,Egbado South
+NGA.028.004,Egbado North,Ogun,Ogun,Egbado North,0.0,,,
+NGA.028.005,Egbado South,Ogun,Ogun,Egbado South,0.0,,,
+NGA.028.006,Ewekoro,Ogun,Ogun,,1996.0,NGA.028.007,longest shared boundary,Ifo
+NGA.028.007,Ifo,Ogun,Ogun,Ifo,0.0,,,
+NGA.028.008,Ijebu East,Ogun,Ogun,Ijebu-East,0.0,,,
+NGA.028.009,Ijebu North,Ogun,Ogun,Ijebu-North,0.0,,,
+NGA.028.010,Ijebu North East,Ogun,Ogun,,1996.0,NGA.028.008,longest shared boundary,Ijebu East
+NGA.028.011,Ijebu Ode,Ogun,Ogun,Ijebu-Ode,0.0,,,
+NGA.028.012,Ikenne,Ogun,Ogun,Ikenne,1991.0,NGA.028.020,stated,Shagamu
+NGA.028.013,Imeko-Afon,Ogun,Ogun,,1996.0,NGA.028.004,longest shared boundary,Egbado North
+NGA.028.014,Ipokia,Ogun,Ogun,,1996.0,NGA.028.005,longest shared boundary,Egbado South
+NGA.028.015,Obafemi-Owode,Ogun,Ogun,Obafemi/Owode,0.0,,,
+NGA.028.016,Odeda,Ogun,Ogun,Odeda,0.0,,,
+NGA.028.017,Odogbolu,Ogun,Ogun,Odogbolu,1991.0,NGA.028.011,stated,Ijebu Ode
+NGA.028.018,Ogun waterside,Ogun,Ogun,Ogun Waterside,1989.0,NGA.028.008,longest shared boundary,Ijebu East
+NGA.028.019,Remo North,Ogun,Ogun,,1996.0,NGA.028.009,longest shared boundary,Ijebu North
+NGA.028.020,Shagamu,Ogun,Ogun,Shagamu,0.0,,,
+NGA.029.001,Akoko North East,Ondo,Ondo,Akoko North,0.0,,,
+NGA.029.002,Akoko North West,Ondo,Ondo,Akoko North West,1991.0,NGA.029.001,longest shared boundary,Akoko North East
+NGA.029.003,Akoko South East,Ondo,Ondo,,1996.0,NGA.029.017,longest shared boundary,Ose
+NGA.029.004,Akoko South West,Ondo,Ondo,Akoko South,0.0,,,
+NGA.029.005,Akure North,Ondo,Ondo,,1996.0,NGA.029.006,shared name,Akure South
+NGA.029.006,Akure South,Ondo,Ondo,Akure,0.0,,,
+NGA.029.007,Ese-Odo,Ondo,Ondo,,1996.0,NGA.029.010,longest shared boundary,Ilaje
+NGA.029.008,Idanre,Ondo,Ondo,Idanre,0.0,,,
+NGA.029.009,Ifedore,Ondo,Ondo,Ifedore,1991.0,NGA.029.008,stated,Idanre
+NGA.029.010,Ilaje,Ondo,Ondo,Ilaje/Ese-Odo,0.0,,,
+NGA.029.011,Ile-Oluji-Okeigbo,Ondo,Ondo,Ile-Oluji-Okeigbo,1991.0,NGA.029.016,longest shared boundary,Ondo West
+NGA.029.012,Irele,Ondo,Ondo,Irele,1991.0,NGA.029.013,longest shared boundary,Odigbo
+NGA.029.013,Odigbo,Ondo,Ondo,Odigbo,0.0,,,
+NGA.029.014,Okitipupa,Ondo,Ondo,Okitipupa,0.0,,,
+NGA.029.015,Ondo East,Ondo,Ondo,,1996.0,NGA.029.016,shared name,Ondo West
+NGA.029.016,Ondo West,Ondo,Ondo,Ondo,0.0,,,
+NGA.029.017,Ose,Ondo,Ondo,Ose,1989.0,NGA.029.018,longest shared boundary,Owo
+NGA.029.018,Owo,Ondo,Ondo,Owo,0.0,,,
+NGA.030.001,Aiyedade,Osun,Osun,Ayedade,1989.0,NGA.030.021,longest shared boundary,Irewole
+NGA.030.002,Aiyedire,Osun,Osun,Ayedire,1989.0,NGA.030.023,longest shared boundary,Iwo
+NGA.030.003,Atakumosa East,Osun,Osun,,1996.0,NGA.030.004,shared name,Atakumosa West
+NGA.030.004,Atakumosa West,Osun,Osun,Atakunmosa,0.0,,,
+NGA.030.005,Boluwaduro,Osun,Osun,,1996.0,NGA.030.017,longest shared boundary,Ila
+NGA.030.006,Boripe,Osun,Osun,Boripe,1989.0,NGA.030.024,longest shared boundary,Obokun
+NGA.030.007,Ede North,Osun,Osun,,1996.0,NGA.030.008,shared name,Ede South
+NGA.030.008,Ede South,Osun,Osun,Ede,0.0,,,
+NGA.030.009,Egbedore,Osun,Osun,Egbedore,1989.0,NGA.030.010,longest shared boundary,Ejigbo
+NGA.030.010,Ejigbo,Osun,Osun,Ejigbo,0.0,,,
+NGA.030.011,Ife Central,Osun,Osun,Ife Central,0.0,,,
+NGA.030.012,Ife East,Osun,Osun,,1996.0,NGA.030.014,longest shared boundary,Ife South
+NGA.030.013,Ife North,Osun,Osun,Ife North,1989.0,NGA.030.011,shared name,Ife Central
+NGA.030.014,Ife South,Osun,Osun,Ife South,1989.0,NGA.030.011,shared name,Ife Central
+NGA.030.015,Ifedayo,Osun,Osun,Ifedayo,1991.0,NGA.030.017,stated,Ila
+NGA.030.016,Ifelodun,Osun,Osun,Ifelodun,0.0,,,
+NGA.030.017,Ila,Osun,Osun,Ila,0.0,,,
+NGA.030.018,Ilesha East,Osun,Osun,,1996.0,NGA.030.019,shared name,Ilesha West
+NGA.030.019,Ilesha West,Osun,Osun,Ilesha,0.0,,,
+NGA.030.020,Irepodun,Osun,Osun,Irepodun,0.0,,,
+NGA.030.021,Irewole,Osun,Osun,Irewole,0.0,,,
+NGA.030.022,Isokan,Osun,Osun,,1996.0,NGA.030.001,longest shared boundary,Aiyedade
+NGA.030.023,Iwo,Osun,Osun,Iwo,0.0,,,
+NGA.030.024,Obokun,Osun,Osun,Obokun,0.0,,,
+NGA.030.025,Odo-Otin,Osun,Osun,Odo-Otin,0.0,,,
+NGA.030.026,Ola-oluwa,Osun,Osun,Ola-Oluwa,1989.0,NGA.030.010,longest shared boundary,Ejigbo
+NGA.030.027,Olorunda,Osun,Osun,Olorunda,1989.0,NGA.030.016,longest shared boundary,Ifelodun
+NGA.030.028,Oriade,Osun,Osun,Oriade,1989.0,NGA.030.024,longest shared boundary,Obokun
+NGA.030.029,Orolu,Osun,Osun,,1996.0,NGA.030.020,longest shared boundary,Irepodun
+NGA.030.030,Osogbo,Osun,Osun,Osogbo,0.0,,,
+NGA.031.001,Afijio,Oyo,Oyo,Afijio,1989.0,NGA.031.029,longest shared boundary,Oyo East
+NGA.031.002,Akinyele,Oyo,Oyo,Akinyele,0.0,,,
+NGA.031.003,Atiba,Oyo,Oyo,,1996.0,NGA.031.028,longest shared boundary,Ori Ire
+NGA.031.004,Atigbo,Oyo,Oyo,,1996.0,NGA.031.032,longest shared boundary,Saki West
+NGA.031.005,Egbeda,Oyo,Oyo,Egbeda,1989.0,NGA.031.020,longest shared boundary,Lagelu
+NGA.031.006,Ibadan North,Oyo,Oyo,Ibadan North,0.0,,,
+NGA.031.007,Ibadan North East,Oyo,Oyo,Ibadan North East,1991.0,NGA.031.006,stated,Ibadan North
+NGA.031.008,Ibadan North West,Oyo,Oyo,Ibadan North West,1991.0,NGA.031.006,stated,Ibadan North
+NGA.031.009,Ibadan South East,Oyo,Oyo,Ibadan South East,1991.0,NGA.031.006,stated,Ibadan North
+NGA.031.010,Ibadan South West,Oyo,Oyo,Ibadan South West,1991.0,NGA.031.006,stated,Ibadan North
+NGA.031.011,Ibarapa Central,Oyo,Oyo,,1996.0,NGA.031.012,shared name,Ibarapa East
+NGA.031.012,Ibarapa East,Oyo,Oyo,Ibarapa,0.0,,,
+NGA.031.013,Ibarapa North,Oyo,Oyo,,1996.0,NGA.031.012,shared name,Ibarapa East
+NGA.031.014,Ido,Oyo,Oyo,Ido,1989.0,NGA.031.002,longest shared boundary,Akinyele
+NGA.031.015,Irepo,Oyo,Oyo,Irepo,0.0,,,
+NGA.031.016,Iseyin,Oyo,Oyo,Iseyin,0.0,,,
+NGA.031.017,Itesiwaju,Oyo,Oyo,Ifeloju,1989.0,NGA.031.019,longest shared boundary,Kajola
+NGA.031.018,Iwajowa,Oyo,Oyo,,1996.0,NGA.031.017,longest shared boundary,Itesiwaju
+NGA.031.019,Kajola,Oyo,Oyo,Kajola,0.0,,,
+NGA.031.020,Lagelu,Oyo,Oyo,Lagelu,0.0,,,
+NGA.031.021,Ogbomosho North,Oyo,Oyo,Ogbomosho North,0.0,,,
+NGA.031.022,Ogbomosho South,Oyo,Oyo,Ogbomosho South,1991.0,NGA.031.021,stated,Ogbomosho North
+NGA.031.023,Ogo Oluwa,Oyo,Oyo,Ogo-Oluwa,1989.0,NGA.031.029,longest shared boundary,Oyo East
+NGA.031.024,Olorunsogo,Oyo,Oyo,,1996.0,NGA.031.027,longest shared boundary,Orelope
+NGA.031.025,Oluyole,Oyo,Oyo,Oluyole,0.0,,,
+NGA.031.026,Ona-Ara,Oyo,Oyo,Ona-Ara,1989.0,NGA.031.025,longest shared boundary,Oluyole
+NGA.031.027,Orelope,Oyo,Oyo,Orelope,1989.0,NGA.031.015,longest shared boundary,Irepo
+NGA.031.028,Ori Ire,Oyo,Oyo,Orire,1989.0,NGA.031.021,longest shared boundary,Ogbomosho North
+NGA.031.029,Oyo East,Oyo,Oyo,Oyo,0.0,,,
+NGA.031.030,Oyo West,Oyo,Oyo,,1996.0,NGA.031.029,shared name,Oyo East
+NGA.031.031,Saki East,Oyo,Oyo,,1996.0,NGA.031.032,shared name,Saki West
+NGA.031.032,Saki West,Oyo,Oyo,Ifedapo,0.0,,,
+NGA.031.033,Surulere,Oyo,Oyo,Surulere,1989.0,NGA.031.021,longest shared boundary,Ogbomosho North
+NGA.032.001,Barikin Ladi,Plateau,Plateau,Barikin-Ladi,0.0,,,
+NGA.032.002,Bassa,Plateau,Plateau,Bassa,0.0,,,
+NGA.032.003,Bokkos,Plateau,Plateau,Bokkos,1991.0,NGA.032.011,stated,Mangu
+NGA.032.004,Jos East,Plateau,Plateau,,1996.0,NGA.032.001,longest shared boundary,Barikin Ladi
+NGA.032.005,Jos North,Plateau,Plateau,Jos North,0.0,,,
+NGA.032.006,Jos South,Plateau,Plateau,Jos South,1991.0,NGA.032.005,stated,Jos North
+NGA.032.007,Kanam,Plateau,Plateau,Kanam,0.0,,,
+NGA.032.008,Kanke,Plateau,Plateau,,1996.0,NGA.032.013,longest shared boundary,Pankshin
+NGA.032.009,Langtang North,Plateau,Plateau,Langtang North,0.0,,,
+NGA.032.010,Langtang South,Plateau,Plateau,Langtang-South,1991.0,NGA.032.009,stated,Langtang North
+NGA.032.011,Mangu,Plateau,Plateau,Mangu,0.0,,,
+NGA.032.012,Mikang,Plateau,Plateau,,1996.0,NGA.032.016,longest shared boundary,Shendam
+NGA.032.013,Pankshin,Plateau,Plateau,Pankshin,0.0,,,
+NGA.032.014,Qua'an Pan,Plateau,Plateau,Quan-Pan,1989.0,NGA.032.016,longest shared boundary,Shendam
+NGA.032.015,Riyom,Plateau,Plateau,,1996.0,NGA.032.001,longest shared boundary,Barikin Ladi
+NGA.032.016,Shendam,Plateau,Plateau,Shendam,0.0,,,
+NGA.032.017,Wase,Plateau,Plateau,Wase,0.0,,,
+NGA.033.001,Abua/Odual,Rivers,Rivers,Abua/Odual,1991.0,NGA.033.002,longest shared boundary,Ahoada East
+NGA.033.002,Ahoada East,Rivers,Rivers,Ahoada,0.0,,,
+NGA.033.003,Ahoada West,Rivers,Rivers,,1996.0,NGA.033.002,shared name,Ahoada East
+NGA.033.004,Akuku Toru,Rivers,Rivers,Akuku-Toru,1991.0,NGA.033.008,longest shared boundary,Degema
+NGA.033.005,Andoni,Rivers,Rivers,Andoni/Opobo,1991.0,NGA.033.007,longest shared boundary,Bonny
+NGA.033.006,Asari-Toru,Rivers,Rivers,Asari-Toru,1989.0,NGA.033.008,longest shared boundary,Degema
+NGA.033.007,Bonny,Rivers,Rivers,Bonny,0.0,,,
+NGA.033.008,Degema,Rivers,Rivers,Degema,0.0,,,
+NGA.033.009,Eleme,Rivers,Rivers,Tai/Eleme,1989.0,NGA.033.018,longest shared boundary,Okrika
+NGA.033.010,Emohua,Rivers,Rivers,Emuoha,1991.0,NGA.033.013,longest shared boundary,Ikwerre
+NGA.033.011,Etche,Rivers,Rivers,Etche,1989.0,NGA.033.013,longest shared boundary,Ikwerre
+NGA.033.012,Gokana,Rivers,Rivers,Gokana,1991.0,NGA.033.014,longest shared boundary,Khana
+NGA.033.013,Ikwerre,Rivers,Rivers,Ikwerre,0.0,,,
+NGA.033.014,Khana,Rivers,Rivers,Khana,0.0,,,
+NGA.033.015,Obia/Akpor,Rivers,Rivers,Obio/Akpor,1989.0,NGA.033.013,longest shared boundary,Ikwerre
+NGA.033.016,Ogba/Egbema/Ndoni,Rivers,Rivers,Ogba/Egbema/Ndoni,1991.0,NGA.006.006,longest shared boundary,Sagbama
+NGA.033.017,Ogu/Bolo,Rivers,Rivers,,1996.0,NGA.033.018,longest shared boundary,Okrika
+NGA.033.018,Okrika,Rivers,Rivers,Okrika,0.0,,,
+NGA.033.019,Omumma,Rivers,Rivers,,1996.0,NGA.033.011,longest shared boundary,Etche
+NGA.033.020,Opobo/Nkoro,Rivers,Rivers,,1996.0,NGA.033.005,longest shared boundary,Andoni
+NGA.033.021,Oyigbo,Rivers,Rivers,Oyibo,1991.0,NGA.033.014,stated,Khana
+NGA.033.022,Port-Harcourt,Rivers,Rivers,Port-Harcourt,0.0,,,
+NGA.033.023,Tai,Rivers,Rivers,,1996.0,NGA.033.021,longest shared boundary,Oyigbo
+NGA.034.001,Binji,Sokoto,Sokoto,Binji,1991.0,NGA.034.019,longest shared boundary,Tangaza
+NGA.034.002,Bodinga,Sokoto,Sokoto,Bodinga,0.0,,,
+NGA.034.003,Dange-Shuni,Sokoto,Sokoto,Dange Shuni,1989.0,NGA.034.002,longest shared boundary,Bodinga
+NGA.034.004,Gada,Sokoto,Sokoto,Gada,1989.0,NGA.034.005,longest shared boundary,Gwadabawa
+NGA.034.005,Gwadabawa,Sokoto,Sokoto,Gwadabawa,0.0,,,
+NGA.034.006,Goronyo,Sokoto,Sokoto,Goronyo,1989.0,NGA.034.022,longest shared boundary,Wurno
+NGA.034.007,Gudu,Sokoto,Sokoto,,1996.0,NGA.034.019,longest shared boundary,Tangaza
+NGA.034.008,Illela,Sokoto,Sokoto,Illela,1989.0,NGA.034.005,longest shared boundary,Gwadabawa
+NGA.034.009,Isa,Sokoto,Sokoto,Isa,0.0,,,
+NGA.034.010,Kebbe,Sokoto,Sokoto,,1996.0,NGA.037.006,longest shared boundary,Gummi
+NGA.034.011,Kware,Sokoto,Sokoto,Kware,1989.0,NGA.034.005,longest shared boundary,Gwadabawa
+NGA.034.012,Rabah,Sokoto,Sokoto,Rabah,1989.0,NGA.034.022,longest shared boundary,Wurno
+NGA.034.013,Sabon Birni,Sokoto,Sokoto,Sabon Birni,1989.0,NGA.034.009,longest shared boundary,Isa
+NGA.034.014,Shagari,Sokoto,Sokoto,,1996.0,NGA.034.018,longest shared boundary,Tambuwal
+NGA.034.015,Silame,Sokoto,Sokoto,Silame,0.0,,,
+NGA.034.016,Sokoto North,Sokoto,Sokoto,Sokoto,0.0,,,
+NGA.034.017,Sokoto South,Sokoto,Sokoto,,1996.0,NGA.034.016,shared name,Sokoto North
+NGA.034.018,Tambuwal,Sokoto,Sokoto,Tambuwal,1989.0,NGA.037.006,longest shared boundary,Gummi
+NGA.034.019,Tangaza,Sokoto,Sokoto,Tangaza,1989.0,NGA.034.005,longest shared boundary,Gwadabawa
+NGA.034.020,Tureta,Sokoto,Sokoto,,1996.0,NGA.037.002,longest shared boundary,Bakura
+NGA.034.021,Wamako,Sokoto,Sokoto,Wamakko,1989.0,NGA.034.015,longest shared boundary,Silame
+NGA.034.022,Wurno,Sokoto,Sokoto,Wurno,0.0,,,
+NGA.034.023,Yabo,Sokoto,Sokoto,Yabo,0.0,,,
+NGA.035.001,Ardo-Kola,Taraba,Taraba,,1996.0,NGA.035.002,longest shared boundary,Bali
+NGA.035.002,Bali,Taraba,Taraba,Bali,0.0,,,
+NGA.035.003,Donga,Taraba,Taraba,Donga,1991.0,NGA.035.002,longest shared boundary,Bali
+NGA.035.004,Gashaka,Taraba,Taraba,Gashaka,1989.0,NGA.035.011,longest shared boundary,Sardauna
+NGA.035.005,Gassol,Taraba,Taraba,,1996.0,NGA.035.002,longest shared boundary,Bali
+NGA.035.006,Ibi,Taraba,Taraba,Ibi,1991.0,NGA.035.014,longest shared boundary,Wukari
+NGA.035.007,Jalingo,Taraba,Taraba,Jalingo,0.0,,,
+NGA.035.008,Karim-Lamido,Taraba,Taraba,Karim/Lamido,0.0,,,
+NGA.035.009,Kurmi,Taraba,Taraba,,1996.0,NGA.035.003,longest shared boundary,Donga
+NGA.035.010,Lau,Taraba,Taraba,Lau,1991.0,NGA.035.008,longest shared boundary,Karim-Lamido
+NGA.035.011,Sardauna,Taraba,Taraba,Sardauna,0.0,,,
+NGA.035.012,Takum,Taraba,Taraba,Takum,0.0,,,
+NGA.035.013,Ussa,Taraba,Taraba,,1996.0,NGA.035.012,longest shared boundary,Takum
+NGA.035.014,Wukari,Taraba,Taraba,Wukari,0.0,,,
+NGA.035.015,Yorro,Taraba,Taraba,Yorro,1989.0,NGA.035.016,longest shared boundary,Zing
+NGA.035.016,Zing,Taraba,Taraba,Zing,0.0,,,
+NGA.036.001,Bade,Yobe,Yobe,Bade,0.0,,,
+NGA.036.002,Bursari,Yobe,Yobe,Bursari,1991.0,NGA.036.003,stated,Damaturu
+NGA.036.003,Damaturu,Yobe,Yobe,Damaturu/Dapchi,0.0,,,
+NGA.036.004,Fika,Yobe,Yobe,Fika,0.0,,,
+NGA.036.005,Fune,Yobe,Yobe,Fune,0.0,,,
+NGA.036.006,Geidam,Yobe,Yobe,Geidam,0.0,,,
+NGA.036.007,Gujba,Yobe,Yobe,Gujba,0.0,,,
+NGA.036.008,Gulani,Yobe,Yobe,,1996.0,NGA.036.007,longest shared boundary,Gujba
+NGA.036.009,Jakusko,Yobe,Yobe,Jakusko,1991.0,NGA.036.001,stated,Bade
+NGA.036.010,Karasuwa,Yobe,Yobe,,1996.0,NGA.036.017,longest shared boundary,Yusufari
+NGA.036.011,Machina,Yobe,Yobe,Machina,1991.0,NGA.036.017,stated,Yusufari
+NGA.036.012,Nangere,Yobe,Yobe,Nangere,1989.0,NGA.036.005,longest shared boundary,Fune
+NGA.036.013,Nguru,Yobe,Yobe,Nguru,0.0,,,
+NGA.036.014,Potiskum,Yobe,Yobe,,1996.0,NGA.036.012,longest shared boundary,Nangere
+NGA.036.015,Tarmua,Yobe,Yobe,,1996.0,NGA.036.005,longest shared boundary,Fune
+NGA.036.016,Yunusari,Yobe,Yobe,Yunusari,1989.0,NGA.036.006,longest shared boundary,Geidam
+NGA.036.017,Yusufari,Yobe,Yobe,Yusufari/Machina,1989.0,NGA.036.013,longest shared boundary,Nguru
+NGA.037.001,Anka,Zamfara,Sokoto,Anka,0.0,,,
+NGA.037.002,Bakura,Zamfara,Sokoto,Bakura,1991.0,NGA.034.012,longest shared boundary,Rabah
+NGA.037.003,Birnin Magaji,Zamfara,Sokoto,,1996.0,NGA.037.008,longest shared boundary,Kaura Namoda
+NGA.037.004,Bukkuyum,Zamfara,Sokoto,Bukkuyum,1991.0,NGA.037.006,stated,Gummi
+NGA.037.005,Bungudu,Zamfara,Sokoto,Bungudu,1989.0,NGA.037.007,longest shared boundary,Gusau
+NGA.037.006,Gummi,Zamfara,Sokoto,Gummi,0.0,,,
+NGA.037.007,Gusau,Zamfara,Sokoto,Gusau,0.0,,,
+NGA.037.008,Kaura Namoda,Zamfara,Sokoto,Kaura Namoda,0.0,,,
+NGA.037.009,Maradun,Zamfara,Sokoto,Maradun,1989.0,NGA.037.012,longest shared boundary,Talata Mafara
+NGA.037.010,Maru,Zamfara,Sokoto,,1996.0,NGA.037.005,longest shared boundary,Bungudu
+NGA.037.011,Shinkafi,Zamfara,Sokoto,,1996.0,NGA.034.009,longest shared boundary,Isa
+NGA.037.012,Talata Mafara,Zamfara,Sokoto,Talata Mafara,0.0,,,
+NGA.037.013,Tsafe,Zamfara,Sokoto,Tsafe,1989.0,NGA.037.007,longest shared boundary,Gusau
+NGA.037.014,Zurmi,Zamfara,Sokoto,Zurmi,1989.0,NGA.037.008,longest shared boundary,Kaura Namoda
