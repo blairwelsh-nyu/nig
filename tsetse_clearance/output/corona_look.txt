@@ -1,0 +1,61 @@
+DECLASSIFIED SATELLITE PHOTOGRAPHS OVER THE SPRAYING AREAS: WHAT EXISTS (13 December 2026)
+
+VERDICT. GO for a pilot. Usable photographs from before spraying exist for every area sprayed from 1966 on,
+and for all eight helicopter blocks. Photographs from after exist for every area. The free preview images of
+the 1972-84 frames are sharp enough to see clearings, roads and burn scars, so a pilot needs no purchase.
+
+WHAT WAS DONE
+Searched the US Geological Survey catalogue (EarthExplorer) for all three declassified collections over
+6.5-14E, 8.5-13.5N. The frame list with dates and footprints is data/declassified_frames.csv (1,713 frames).
+Laid the footprints over the dated spraying areas (output/corona_coverage_by_area.csv). Opened three previews.
+
+WHAT EXISTS
+- 96 frames of 1962-64 are from a mapping camera with about 140 m detail. Not usable. Dropped below.
+- Corona, 1965-72: 840 stereo frames, detail of about 2-3 m on film. Main dates: March, November and December
+  1965, January, April and November 1967, February, September and December 1968, November 1970.
+- Mapping-camera frames, 1973-80: 137 frames, detail of 6-9 m, each covering a very large area.
+- High-detail frames, 1972-84: 757 frames, detail under 1.5 m on film. Main dates: November 1972, April 1973,
+  1977-79, and a near-complete cover in October 1983 to February 1984.
+- 239 of the 1,617 usable frames are already scanned and free to download with a (free) account. The rest are
+  scanned on order for a fee per frame; I did not check the current price.
+
+BEFORE AND AFTER, BY AREA (usable frames only)
+- Sprayed 1955-65 (Komadugu Gana, Katagum, areas A, C, D, E, F): nothing before. After only.
+- Area B (1965-66): one date before (March 1965).
+- Areas G to N (1966-70): fully covered before, in the dry season, on two to six dates in 1965-68, all by
+  frames already scanned. Fully covered after (1970-83).
+- Helicopter blocks of 1971-73 (three blocks): fully covered before, but almost only by September 1968, the end
+  of the rains. Cloud not checked.
+- Helicopter blocks of 1973-76 (five blocks): fully covered before in the dry season (November 1967, November
+  1972, April 1973), and after (1978-79, 1983).
+- Land still infested in 1976: fully covered in 1965-73 and 92% covered in 1978-84.
+So the same camera photographed the late helicopter blocks and the land beside them in November 1972, before
+spraying, and again in October 1983, after.
+
+WHAT THE PREVIEWS SHOW
+- A November 1972 high-detail frame over the country south of Kaduna has a free preview of 19,040 by 1,920
+  pixels, roughly 15 m per pixel. It is cloud-free. Cleared fields show as pale patches against dark bush;
+  roads, stream lines and burn scars are plain (output/kh9_preview_1972-11-11_crop.png). Previews of the other
+  1972-84 missions are the same size (3-9 MB each).
+- Corona previews are tiny (1,480 by 115 pixels). They show cloud and nothing else. Corona needs the scans.
+- I looked at one frame closely. Cloud, haze and exposure on the others are unknown.
+
+BUILT-UP AREA FROM 1975 (GHSL), now that its host is open: output/builtup_1975.txt
+- It adds nothing. It reports some building in 65-83% of all 1 km cells in 1975, which cannot be right for this
+  country; its early years are modelled backwards from recent maps. Built-up area does not jump at the edge of
+  the helicopter blocks in 1975, 1990 or 2020 (jump in 1975: +0.015 ha per cell, se 0.035).
+
+WHAT A PILOT WOULD BE
+One block and its neighbour: south of Kaduna (sprayed 1975-76) and the still-infested land beside it, which is
+also where the violence gap was found. Take the November 1972 and October 1983 previews (about 20 frames), fix
+them to the ground, and measure the share of cleared land on each side of the block edge at both dates.
+The work is in fixing panoramic frames to the ground: the catalogue corners are rough and the film is
+stretched towards its ends. That is days of hand work, not hours, and it is the part that has not been done
+by anyone for this question.
+
+LIMITS
+- "Cleared land" from a single grey image mixes fields, fallow, burnt grass and bare rock. November (after
+  harvest, before most burning) is a good month; April is not.
+- The comparison land was itself mostly sprayed in 1976-78, so an October 1983 picture is five to seven years
+  after for one side and seven to eight for the other. The clean contrast is 1972 against 1978-79.
+- Nothing before 1965, so the early north-east areas stay without a before-picture.

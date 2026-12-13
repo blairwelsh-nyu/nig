@@ -1,0 +1,27 @@
+BUILT-UP LAND (GHSL), Zaria-Bauchi window: hectares built per 1 km cell, and share of cells with any building
+                                    b1975  b1990  b2020  any1975  any1990  any2020  growth 1975-2020 (x)
+status                                                                                                  
+fly-free or ground-sprayed by 1976  0.300  0.513  1.321    0.827    0.854    0.907                 4.404
+helicopter 1971-76                  0.037  0.078  0.250    0.652    0.662    0.680                 6.753
+still infested 1976                 0.081  0.155  0.449    0.737    0.748    0.763                 5.542
+
+Ground-sprayed areas of the north-east by spraying year
+         b1975  b1990  b2020  any1975  any2020
+grp                                           
+1956-64  0.077  0.167  0.407    0.754    0.800
+1965-67  0.092  0.166  0.398    0.511    0.548
+1968-70  0.077  0.140  0.312    0.648    0.676
+
+Edge between helicopter blocks and land still infested in 1976 (within 15 km, 2 km left out, state fixed effects)
+  b1975    jump going into the helicopter block +0.015 (0.035)   mean on the infested side 0.056
+  any1975  jump going into the helicopter block +0.001 (0.055)   mean on the infested side 0.754
+  b1990    jump going into the helicopter block +0.006 (0.057)   mean on the infested side 0.116
+  any1990  jump going into the helicopter block +0.007 (0.055)   mean on the infested side 0.766
+  b2020    jump going into the helicopter block -0.000 (0.125)   mean on the infested side 0.372
+  any2020  jump going into the helicopter block +0.008 (0.055)   mean on the infested side 0.783
+
+Growth by helicopter block: hectares built per cell in 1975 and 2020, inside and on the infested side within 15 km
+  helicopter 1975-76 (south of Kaduna)   inside 0.014 -> 0.117   infested side 0.033 -> 0.281
+  helicopter 1974-75 (west of Bauchi)    inside 0.069 -> 0.309   infested side 0.036 -> 0.241
+  helicopter 1971-72                     inside 0.050 -> 0.339   infested side 0.134 -> 0.615
+  helicopter 1971 (Anchau)               inside 0.073 -> 0.438   infested side 0.095 -> 0.670

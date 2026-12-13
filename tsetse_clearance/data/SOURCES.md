@@ -8,7 +8,10 @@ Nothing raw is stored here. Violence events (ACLED) and all rasters stay outside
   read out of `GLC_FCS30D_19852022maps_E0-E5.zip` and `..._E10-E15.zip`. Cropland = classes 10, 11, 12, 20;
   built-up = 190; woodland = forest classes 51-92 and shrubland 120-122.
 - Everything else (population, reserves, events, controls): the 1 km layers of `reserves_sanctuaries/code/01_build_layers.py`.
-- Not reachable: GHSL built-up 1975-2020 (jeodpp.jrc.ec.europa.eu, not on this session's allowed hosts).
+- Built-up area: GHSL GHS-BUILT-S R2023A, 30 arc-second, epochs 1975, 1990, 2020 (jeodpp.jrc.ec.europa.eu).
+- Declassified photographs: US Geological Survey EarthExplorer search of Declass 1, 2 and 3 on 13 December 2026,
+  box 6.5-14E, 8.5-13.5N. `declassified_frames.csv` holds the catalogue rows (id, date, camera, footprint, preview
+  address, whether already scanned). No image is stored except one cut from a preview in `output/`.
 
 ## Literature check
 
