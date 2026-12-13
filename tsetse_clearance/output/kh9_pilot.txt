@@ -1,0 +1,52 @@
+PILOT: THE BLOCK SOUTH OF KADUNA IN NOVEMBER 1972, THREE YEARS BEFORE IT WAS SPRAYED (13 December 2026)
+
+VERDICT. HALF WORKS. The free previews give a sharp, correctly placed picture of the land in November 1972.
+They do not give an after-picture: the October 1983 previews are too hazy and banded to measure anything.
+What the 1972 picture shows goes against the idea: the block that was sprayed had a little less open land than
+the land beside it before spraying, and has far less cropland than that land today. No sign of catching up.
+
+WHAT WAS DONE
+- Took the six November 1972 and six October 1983 high-detail frames over the block sprayed in 1975-76 and the
+  still-infested land within 15 km of it (free previews, about 16 m per pixel).
+- Fixed them to the ground. The catalogue corners place the middle of a frame within about 300 m but the ends
+  are out by up to 4 km. Matching the dark stream lines in each frame to valleys in a terrain model, piece by
+  piece along the frame, removes this. Leftover error for 1972: median 75-120 m, nine-tenths within 150-310 m
+  (output/kh9_registration_check.csv). The 1983 frames would not lock on to terrain; they did lock on to the
+  1972 mosaic (median 65-240 m).
+- Measured open land in 1972: the share of each 1 km cell brighter than half-way between riverside forest and
+  bare ground in the same frame, after taking out the brightness fall-off across each film strip, the fogged
+  film ends and rocky ground. Open land here means fields, fallow, open grass and bare soil together.
+
+WHAT WENT WRONG ON THE WAY (so the numbers below are read with care)
+- My first measure scored each pixel against its own neighbourhood. It flags about 12% everywhere by
+  construction and cannot show a difference in level. Dropped.
+- The second showed stripes along the film strips: camera fall-off, not land. Corrected, and the stripes went.
+- The measure has not been checked against hand-marked fields. Across cells it correlates 0.26-0.31 with
+  cropland in 1985 and 2020 and -0.35 with woodland in 1985: it carries signal, but it is rough.
+
+RESULTS (cells within 10 km of the block edge, 2 km left out each side; 1,665 inside, 1,891 on the infested side)
+- Open land, November 1972: 3.1% inside the future block, 4.3% on the side left infested. Difference -1.2 points
+  (se 1.0). No jump at the edge itself (-0.2 points, se 1.5).
+- Cropland, 2020 (WorldCover): 14% inside, 30% on the infested side. Difference -16 points (se 3.6).
+- So the sprayed block had about 0.7 times its neighbour's open land in 1972 and has about 0.5 times its
+  neighbour's cropland now. The two measures are not the same thing, so this is a ratio of ratios, not a rate
+  of growth. But it points away from "spraying brought the farms".
+- The sides differ in other ways: 15% of the block is in a reserve against 8% outside; the block is further
+  from roads (12 km against 8) and towns (38 against 31), and closer to rivers. Outside reserves the pattern is
+  the same (1972: -1.1 points, se 1.1; 2020: -16 points, se 3.8).
+- This fits the violence result from the first look in one respect: the infested side is where the people and
+  farms are, and it is where the events are.
+
+WHAT THIS MEANS FOR THE PROJECT
+- Method: the hard step works. Declassified frames can be placed to about 100 m without hand-picked points,
+  using stream lines against terrain. It should carry to the other blocks and to the scanned Corona frames.
+- Data: previews are enough for 1972. They are not enough for 1983. An after-picture needs either the full
+  scans of the 1978-79 or 1983 frames (ordered, for a fee) or Landsat from 1972 on, which could be trained on
+  the 1972 mosaic. Neither was tried.
+- Substance: one block, one date, a rough measure. On this evidence the helicopter block south of Kaduna was
+  emptier bush than its surroundings before spraying and stayed so. That is Bourn's point in reverse: here the
+  fly was sprayed where people were not pressing in, and they still did not come.
+
+NOT DONE
+No hand check of the 1972 measure. No after-picture. The western tenth of the block is outside the frames
+used. The other seven helicopter blocks were not touched.

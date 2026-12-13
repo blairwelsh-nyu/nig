@@ -22,3 +22,6 @@ Odeniran et al. 2025 (Acta Biotheoretica 73:1). Search summary only: Alsan 2015;
 2001; Putt et al. 1980; Baudron et al. 2011; Reid et al. 2000; Muriuki et al. 2005; Kazianga, Masters and
 McMillan 2014; McGuirk and Nunn; Lowes and Montero 2021. "No study exists" rests on searches, not on a full
 citation trawl.
+- KH-9 previews (Declass 3, missions 1204-3 of 11 November 1972 and 1218-2 of 26 October 1983): browse images
+  from ims.cr.usgs.gov, addresses in `declassified_frames.csv`. Not stored. Terrain: Mapzen/AWS terrain tiles,
+  zoom 12. Land cover 2020: ESA WorldCover v100, tile N09E006.

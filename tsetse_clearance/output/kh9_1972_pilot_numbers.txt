@@ -1,0 +1,49 @@
+1 km cells with the 1972 mosaic over at least half their area: 12476
+Checks on the measure, all cells: correlation of 1972 measures with cropland and tree cover in 2020 (WorldCover)
+             tone72  bright72_50  bright72_60  bright72_70  crop20  tree20  woody1985  crop1985  hyde1950
+tone72         1.00         0.76         0.65         0.53    0.22   -0.22      -0.30      0.26      0.15
+bright72_50    0.76         1.00         0.92         0.77    0.26   -0.16      -0.35      0.31      0.15
+bright72_60    0.65         0.92         1.00         0.93    0.26   -0.15      -0.33      0.30      0.12
+bright72_70    0.53         0.77         0.93         1.00    0.21   -0.12      -0.26      0.24      0.07
+
+BLOCK SPRAYED 1975-76 (south of Kaduna) AGAINST LAND STILL INFESTED IN 1976, within 15 km of the edge
+cells: inside 2427, infested side 2762 (of 2969 and 4237 in the full comparison; the rest is outside the mosaic or rough)
+            cells  tone72  bright72_50  bright72_60  crop20  tree20  crop1985  rough  pop_km2_2020
+bin                                                                                               
+(-15, -10]    762    20.7          2.4          0.8     8.0    23.1      10.6    3.7          76.6
+(-10, -5]     797    23.6          2.9          0.9     9.5    18.5      15.4    5.3          72.4
+(-5, -2]      541    24.5          2.5          0.7    14.1    12.8      16.9    6.9          69.7
+(-2, 0]       327    23.3          2.3          0.7    15.0    12.8      15.7    6.0          62.4
+(0, 2]        334    23.5          3.1          0.8    17.4    11.3      18.7    5.4          72.5
+(2, 5]        601    23.2          3.0          0.8    19.0    11.0      18.7    4.9          67.7
+(5, 10]       956    24.3          4.6          1.6    32.4     8.5      29.0    4.9         110.7
+(10, 15]      871    23.9          4.8          1.9    35.4     7.1      42.0    3.7         116.2
+
+Jump going into the sprayed block (local linear in distance, 2 km left out each side, clustered by 10 km square)
+  tone72          at the edge +0.027 (0.023)   simple difference within 10 km +0.001 (0.014)   mean on the infested side 0.239
+  bright72_50     at the edge -0.002 (0.015)   simple difference within 10 km -0.012 (0.010)   mean on the infested side 0.043
+  bright72_60     at the edge +0.000 (0.004)   simple difference within 10 km -0.005 (0.003)   mean on the infested side 0.015
+  bright72_70     at the edge +0.000 (0.001)   simple difference within 10 km -0.002 (0.001)   mean on the infested side 0.005
+  crop20          at the edge -0.017 (0.061)   simple difference within 10 km -0.159 (0.036)   mean on the infested side 0.302
+  tree20          at the edge -0.023 (0.037)   simple difference within 10 km +0.067 (0.025)   mean on the infested side 0.086
+  crop1985        at the edge +0.100 (0.082)   simple difference within 10 km -0.090 (0.053)   mean on the infested side 0.311
+  rough           at the edge +0.024 (0.019)   simple difference within 10 km +0.011 (0.011)   mean on the infested side 0.045
+  elev            at the edge -1.953 (32.979)   simple difference within 10 km -48.839 (22.227)   mean on the infested side 661.356
+  d_river         at the edge -4.775 (1.433)   simple difference within 10 km -4.839 (0.801)   mean on the infested side 7.584
+  squares: 67
+
+From 1972 to 2020, cell by cell: cropland share in 2020 on the 1972 measures, with a shift for the sprayed block
+  crop20 on bright72_50: slope 0.19 (0.13); sprayed block -0.169 (0.035)
+  crop20 on bright72_60: slope 0.70 (0.31); sprayed block -0.167 (0.036)
+
+Reserves and settlement, within 10 km of the edge (shares of cells; people per km2)
+               cells  in_large_reserve  in_any_reserve  pop_km2_1950_hyde  pop_km2_2020  dist_town_km  dist_road_km
+inside                                                                                                             
+infested side   1891              0.04            0.08          22.110001     90.279999     30.910000          8.40
+sprayed block   1665              0.15            0.15          14.740000     69.559998     38.459999         11.87
+  outside any reserve                            bright72_50  sprayed block minus infested side -0.011 (0.011)   n=2561
+  outside any reserve                            bright72_60  sprayed block minus infested side -0.006 (0.003)   n=2561
+  outside any reserve                            crop20       sprayed block minus infested side -0.155 (0.038)   n=2561
+  outside any reserve and within 5 km of a road  bright72_50  sprayed block minus infested side -0.026 (0.012)   n=828
+  outside any reserve and within 5 km of a road  bright72_60  sprayed block minus infested side -0.014 (0.005)   n=828
+  outside any reserve and within 5 km of a road  crop20       sprayed block minus infested side -0.134 (0.052)   n=828

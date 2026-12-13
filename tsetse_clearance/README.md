@@ -8,3 +8,6 @@ clearance line up with violence today? Read `output/first_look.txt` first (verdi
 - `data/SOURCES.md` lists sources and what the literature check could and could not open.
 - `code/03_builtup_1975.py` writes `output/builtup_1975.txt`.
 - `output/corona_look.txt`: what declassified satellite photographs exist before and after spraying, by area.
+- `code/kh9/` fixes KH-9 preview frames to the ground (set `FLY_WORK` to the work dir; run `dem12.py`, then
+  `rectify.py D3C1204-300372A`, `mosaic.py 1972 D3C1204-300372A`, `rect83.py D3C1218-200809A`).
+  `code/05_cleared_1972.py` measures open land in 1972 by 1 km cell. Read `output/kh9_pilot.txt`.
