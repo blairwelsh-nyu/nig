@@ -1,0 +1,24 @@
+lga,senatorial_zone,southern_kaduna_narrow,southern_kaduna_broad,chiefdoms_sourced,districts_2016,districts_2017,dose_status,note
+Birnin-Gwari,Central,0,0,Birnin Gwari Emirate,,,missing,
+Chikun,Central,0,1,,,,missing,JUDGEMENT: often counted in Southern Kaduna; chiefdom not sourced
+Giwa,Central,0,0,Zazzau Emirate (assumed),,,missing,
+Igabi,Central,0,0,Zazzau Emirate (assumed),,,missing,
+Kaduna North,Central,0,0,Zazzau Emirate (assumed),,,missing,
+Kaduna South,Central,0,0,Zazzau Emirate (assumed),,,missing,
+Kajuru,Central,0,1,Adara or Kajuru,12,1,from ministry figures via Daily Trust,JUDGEMENT: often counted in Southern Kaduna
+Ikara,North,0,0,Zazzau Emirate (assumed),,,missing,
+Kubau,North,0,0,Zazzau Emirate (assumed),,,missing,
+Kudan,North,0,0,Zazzau Emirate (assumed),,,missing,
+Lere,North,0,0,Lere; others not sourced,,,missing,JUDGEMENT: southern Lere is sometimes counted in Southern Kaduna
+Markafi,North,0,0,Zazzau Emirate (assumed),,,missing,
+Sabon-Gari,North,0,0,Zazzau Emirate (assumed),,,missing,
+Soba,North,0,0,Zazzau Emirate (assumed),,,missing,
+Zaria,North,0,0,Zazzau Emirate,,,missing,
+Jaba,South,1,1,Jaba,,,missing,
+Jema'a,South,1,1,Jema'a Emirate; others not sourced,,,missing,
+Kachia,South,1,1,Adara,14,2,from ministry figures via Daily Trust,
+Kagarko,South,1,1,Kagarko; Koro; Jere,,,missing,
+Kaura,South,1,1,Kagoro; Moro'a; others not sourced,,,missing,
+Kauru,South,1,1,Kauru; Kumana; Tsam,,,missing,
+Sanga,South,1,1,,,,missing,chiefdoms not sourced
+Zango-Kataf,South,1,1,Atyap; Bajju; Ikulu; Anghan,52,12,Atyap from Wikipedia; other three from an aggregator table,

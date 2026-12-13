@@ -1,0 +1,112 @@
+KADUNA 2017 REMOVAL OF DISTRICT AND VILLAGE HEADS: FIRST LOOK
+Written 13 Dec 2026.
+
+VERDICT
+  NO-GO as it stands, under the first test of the decision rule: the dose could be built for 6 of the
+  32 chiefdoms (3 of 23 LGAs). The event study in the brief was not run.
+  This is a problem of access, not of existence. The ministry's schedule of existing and approved
+  districts and approved village units is on the Ministry of Local Government Affairs website, laid
+  out by LGA, and is quoted piecemeal by Daily Trust and Wikipedia. The news sites, the state
+  government site and the Wayback Machine could not be reached from this environment.
+  Two things found on the outcome side would weaken the design even with the full schedule (below).
+
+WHAT WAS AND WAS NOT DONE
+  Done: facts check from search summaries (output/facts_checked.md); chiefdom table with what could be
+  sourced (data/chiefdoms.csv); LGA crosswalk (data/lga_crosswalk.csv); LGA-by-month ACLED panel for
+  the 23 Kaduna LGAs and 26 border LGAs, 2010 to Nov 2025; descriptives; estimation code, run once
+  with a stand-in regressor.
+  Not done: Step B (no list of the 77 districts found). Ward-level geography (no source says which
+  wards a chiefdom covers). The selection check against religion, forest distance and population
+  (needs the dose). The event study on the dose. The 2019 security allowance check.
+  Nigeria Watch: the scrape in the repo stops on 31 Dec 2016 and has no LGA field, so it has no
+  post-period. A new scrape of 2017 onwards would be needed.
+
+A. THE DOSE
+  Chiefdoms named with a source: 20 of 32. With district counts before and after: 6.
+    Atyap                      16 ->  5   share lost 0.69   (ministry figures via Wikipedia)
+    Bajju                      18 ->  5   share lost 0.72   (aggregator table, weak)
+    Ikulu                      10 ->  1   share lost 0.90   (aggregator table, weak)
+    Anghan                      8 ->  1   share lost 0.88   (aggregator table, weak)
+    Kachia LGA (Adara)         14 ->  2   share lost 0.86   (ministry figures via Daily Trust)
+    Kajuru LGA                 12 ->  1   share lost 0.92   (ministry figures via Daily Trust)
+  Village units after 2017: Atyap 61, Kachia 52, Kajuru 30. Village units before: none found.
+  Year of creation: Koro 2000 only.
+  Aggregates: six oldest first-class units 152 -> 37 (0.76); the other 26 together 238 -> 40 (0.83);
+  state 390 -> 77 (0.80).
+  All six filled rows are in or next to Southern Kaduna, so nothing can be said yet about how the
+  dose lines up with the zone.
+  Warning 1. Everyone lost most of their districts. As a share, the dose runs from about 0.7 to 0.9
+  in the rows found, and the old and new chiefdoms differ by 0.76 against 0.83. The variation that
+  exists will be in the number of heads lost per person or per settlement, which needs population
+  and makes the dose partly a measure of how finely an area had been divided in 2001.
+
+B. OUTCOMES (ACLED, events located to a town or its vicinity; 28 of 2,713 Kaduna events dropped)
+  Violent events per LGA per year
+                         n   2013  2014  2015  2016  2017  2018  2019  2020  2021  2022
+  Kaduna Central zone    7    1.6   1.9   1.6   1.4   1.7   5.7  10.9  25.7  42.3  37.9
+  Kaduna North zone      8    0.4   0.8   0.9   0.2   0.1   0.2   0.1   1.6   4.0   2.4
+  Kaduna South zone      8    1.5   3.4   1.0   2.4   2.0   1.6   2.8   6.8  12.6  10.9
+  border LGAs, 6 states 26    1.5   2.3   1.7   0.6   1.5   3.5   4.4  10.6  10.8  11.5
+  Abductions per LGA per year, 2013-16 then 2018-22: Central 0.2 then 7.0; North 0.0 then 0.8;
+  South 0.0 then 1.5; border 0.0 then 2.7.
+
+  Warning 2. The rise after 2017 is in the Central zone (Birnin Gwari, Chikun, Giwa, Igabi, Kajuru),
+  the forest and highway belt, and it starts in 2018 on both sides of the state border. The South
+  rises later and less. If the dose is higher in the South, the raw comparison will show a negative
+  "effect"; if it is higher where Zazzau's outlying districts were cut, it will show a positive one.
+  Either way it would be read off the Central zone.
+
+  Warning 3. The pre-period is thin. In 2013Q1-2017Q1 the 23 LGAs have 144 violent events; 79% of
+  LGA-quarters have none and 6 LGAs have none at all. Abductions: 6 events. Banditry as coded: 1.
+  For kidnapping and banditry there is no pre-trend to test; only all violent events, fatalities and
+  communal events have a usable pre-period, and those are concentrated in Jema'a, Sanga, Kaura,
+  Kaduna North and Zangon Kataf. Quarterly coefficients at LGA level will be noisy; half-years or
+  years would be more honest.
+
+C. STAND-IN REGRESSION (pipeline check; NOT the effect of losing heads)
+  Southern Kaduna zone (8 LGAs) x after June 2017, 23 LGAs, 2013Q1-2022Q4, LGA and quarter effects,
+  log(1+y), standard errors clustered by LGA, wild cluster bootstrap p in brackets.
+    all violent events   -0.24 (0.20) [0.23]     Poisson -1.40 (0.55)
+    fatalities           -0.44 (0.32) [0.18]     Poisson -1.21 (0.90)
+    abductions           -0.14 (0.11) [0.20]     Poisson not estimable
+    communal events      -0.09 (0.10) [0.42]     Poisson -1.68 (0.84)
+    banditry             -0.12 (0.15) [0.44]     Poisson not estimable
+  Violent events, variants: zone widened to Chikun and Kajuru +0.20 (0.24); without Birnin Gwari
+  -0.16 (0.20); placebo date June 2015 on data to 2017Q1 0.00 (0.10); after May 2018 only -0.24 (0.23).
+  The sign flips when two LGAs are moved across the zone line. A dose that tracked the zone would give
+  a result that depends on where Chikun and Kajuru sit.
+  Reference quarter. With 2017Q1 as the reference, every quarterly coefficient before and after is
+  around -0.5 (figure). 2017Q1 was the peak of the Southern Kaduna killings, so it is a poor baseline
+  for anything correlated with the South. Use 2016 as a whole, or drop 2016Q4-2017Q1.
+  Outcome placebo: Kaduna North and South have 40 protests before and 75 after, enough to use.
+
+D. WHAT WOULD CHANGE THE VERDICT
+  1. The ministry schedule, all LGAs. With it the dose is complete at LGA level (23 units) in an
+     afternoon; chiefdom level needs the same page's chiefdom rows. Then the selection check decides
+     between PARTIAL and NO-GO: given warning 2, a GO looks unlikely at LGA level.
+  2. A finer unit. The design has more hope within LGAs than between them: abolished districts
+     against retained district headquarters, with events placed by town. That needs the list of the
+     77 districts with headquarters (May 2018 coverage) and the 2001 list of created districts.
+  3. A new Nigeria Watch scrape for 2017 onwards.
+
+E. ARCHIVAL MATERIAL FOR A DISTRICT-LEVEL DESIGN
+  Committee report (January 2017): not found online; known only through Daily Trust, 21 May 2017.
+  2001 gazette creating the districts: not found online.
+  Ministry schedule: online on the ministry's site, with an archived copy cited by Wikipedia's Atyap
+  page; not reachable from here.
+  List of the 77 districts and heads, May 2018: reported by Daily Trust, PM News and Premium Times;
+  no search result reproduced the list.
+  Book: Ibrahim James, The Politics of Creation of Chiefdoms in Kaduna State (2007), cited by
+  Wikipedia; likely the best source for which chiefdoms and districts date from 2000-01. Not online.
+
+F. JUDGEMENT CALLS
+  Kachia and Kajuru counts are entered as two parts of the Adara chiefdom; the source lists them by
+  LGA and Kajuru may be its own chiefdom. Bajju, Ikulu and Anghan counts come from a table whose
+  origin is unknown; the Zangon Kataf subtotal (52 and 12) is consistent with them plus Atyap.
+  Zazzau is assumed to cover the North and Central LGAs not otherwise assigned; sources give 10 or 11
+  LGAs. Chikun and Kajuru are outside the narrow Southern Kaduna zone and inside the broad one.
+  Communal and banditry series are coded from ACLED actor labels; ACLED's "Kaduna Communal Militia"
+  label is used for bandits, so the two series overlap in meaning.
+
+Files: output/first_look_numbers.txt (all numbers above), output/event_study_zone_standin.png,
+output/facts_checked.md, data/chiefdoms.csv, data/lga_crosswalk.csv, data/derived/.

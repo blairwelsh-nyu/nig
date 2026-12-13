@@ -1,0 +1,46 @@
+A. DOSE COVERAGE
+  chiefdoms named with a source: 20 of 32; with district counts before and after: 6
+  districts covered by those rows: 78 of 390 before, 15 of 77 after
+    Atyap Chiefdom                                  16 ->  5   share lost 0.69
+    Bajju Chiefdom                                  18 ->  5   share lost 0.72
+    Adara Chiefdom (Kachia part)                    14 ->  2   share lost 0.86
+    Adara Chiefdom (Kajuru part) or Kajuru Chiefdo  12 ->  1   share lost 0.92
+    Ikulu Chiefdom                                  10 ->  1   share lost 0.90
+    Anghan Chiefdom                                  8 ->  1   share lost 0.88
+  six oldest first-class units together: 152 -> 37, share lost 0.76; the other 26: 238 -> 40, share lost 0.83
+  state: 390 -> 77, share lost 0.80
+  LGAs with a dose: 3 of 23 (Kajuru, Kachia, Zango-Kataf)
+
+B. VIOLENT EVENTS PER LGA PER YEAR (ACLED, geo-precision 1-2)
+  group                   n   2012  2013  2014  2015  2016  2017  2018  2019  2020  2021  2022  2023  2024
+  Kaduna Central          7    4.6   1.6   1.9   1.6   1.4   1.7   5.7  10.9  25.7  42.3  37.9  20.1  24.3
+  Kaduna North            8    1.5   0.4   0.8   0.9   0.2   0.1   0.2   0.1   1.6   4.0   2.4   2.4   2.2
+  Kaduna South            8    0.2   1.5   3.4   1.0   2.4   2.0   1.6   2.8   6.8  12.6  10.9   8.1  18.2
+  border LGAs (6 states)  26   1.5   1.5   2.3   1.7   0.6   1.5   3.5   4.4  10.6  10.8  11.5  10.9  15.2
+  abduction, per LGA per year: K-Central 2013-16 0.2, 2018-22 7.0; K-North 2013-16 0.0, 2018-22 0.8; K-South 2013-16 0.0, 2018-22 1.5; border 2013-16 0.0, 2018-22 2.7
+  bandit, per LGA per year: K-Central 2013-16 0.0, 2018-22 17.4; K-North 2013-16 0.0, 2018-22 1.1; K-South 2013-16 0.0, 2018-22 3.9; border 2013-16 0.0, 2018-22 4.8
+  communal, per LGA per year: K-Central 2013-16 0.4, 2018-22 3.3; K-North 2013-16 0.1, 2018-22 0.1; K-South 2013-16 1.3, 2018-22 2.3; border 2013-16 0.8, 2018-22 2.2
+
+C. PRE-PERIOD (2013Q1-2017Q1), 23 KADUNA LGAs BY QUARTER
+  violent       total   144   LGA-quarters with none  79%   LGAs with none at all 6
+  fatalities_v  total  1367   LGA-quarters with none  82%   LGAs with none at all 6
+  abduction     total     6   LGA-quarters with none  98%   LGAs with none at all 18
+  communal      total    64   LGA-quarters with none  92%   LGAs with none at all 12
+  bandit        total     1   LGA-quarters with none 100%   LGAs with none at all 22
+  pre-period violent events by LGA: Jema'a 22, Sanga 19, Kaduna North 17, Kaura 16, Sabon-Gari 11, Igabi 9, Zango-Kataf 9, Kaduna South 8, Birnin-Gwari 6, Chikun 6, Kagarko 5, Kauru 4, Kachia 4, Lere 3, Ikara 2, Kubau 2, Kajuru 1, Jaba 0, Giwa 0, Markafi 0, Kudan 0, Soba 0, Zaria 0
+
+D. STAND-IN: SOUTHERN KADUNA ZONE (8 LGAs) x AFTER JUNE 2017. NOT THE DOSE.
+   2013Q1-2022Q4, LGA and quarter effects, 23 clusters; 2017Q2 dropped as the transition quarter
+   outcome        log(1+y) coef (cluster s.e.) [wild p]     Poisson coef (s.e.)
+   violent        -0.237 (0.199) [0.234]                   -1.40 (0.55)
+   fatalities_v   -0.444 (0.315) [0.175]                   -1.21 (0.90)
+   abduction      -0.143 (0.111) [0.204]                   not estimable (almost no events before 2017)
+   communal       -0.088 (0.101) [0.415]                   -1.68 (0.84)
+   bandit         -0.121 (0.152) [0.435]                   not estimable (almost no events before 2017)
+   variants, violent events, log(1+y):
+     broad zone (adds Chikun, Kajuru)             +0.195 (0.243) [0.419]
+     drop Birnin Gwari                            -0.162 (0.195) [0.407]
+     placebo date June 2015, data to 2017Q1       -0.001 (0.103) [0.997]
+     after May 2018 only (2017Q3-2018Q2 dropped)  -0.244 (0.230) [0.294]
+   protests in Kaduna North and South: 40 in 2013Q1-2017Q1, 75 in 2017Q3-2022Q4 (outcome placebo is feasible once a dose exists)
+   quarterly coefficients, violent events: mean before 2017Q1 -0.489 (2013-14 -0.441, 2015-16 -0.536); 2017Q3-2018Q4 -0.656; 2019-20 -0.725; 2021-22 -0.700
