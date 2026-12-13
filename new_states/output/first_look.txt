@@ -1,0 +1,84 @@
+NEW STATES OF 1991 AND 1996: FIRST LOOK AT THE BORDERS
+Written 13 Dec 2026.
+
+VERDICT
+  Worth continuing, with a narrower question than the one I proposed.
+  The border design passes the test Sharia failed: religion does not jump at these borders.
+  Statehood as such shows no effect on infant deaths or on women's schooling.
+  What does show up is distance to the new capital. Inside the new states, after the split, infant
+  deaths rise by about 20 per 1,000 for each 100 km from the new capital (s.e. 6); distance to the
+  old capital stops mattering, and no such change appears on the old side. The periods before the
+  split are noisy, so this is a lead, not a result.
+
+DATA
+  DHS 1990, 2003, 2008, 2013, 2018, 2023-24: births files and cluster coordinates for all six;
+  women's files for all but 2008 (NGIR53 was not among the files sent; NGBR53 came twice).
+  3,961 clusters fall in the 14 states of 1990 that were later split; 123 clusters of the 1990
+  survey and about 400 to 630 of each later one lie within 50 km of a new border.
+  Sides: the part that kept the old capital is "old"; the part given a new capital is "new".
+
+A. BEFORE THE SPLITS (1990 survey, jump at the future border)
+                                      50 km band              100 km band
+  Muslim, share                    0.00 (0.06)              -0.01 (0.05)
+  years of schooling, women       +1.2  (0.6)               -0.3  (0.5)
+  electricity, share              +0.26 (0.12)              -0.06 (0.09)
+  infant deaths per 1,000         -50   (21)                -20   (16)
+  Religion is balanced. In the narrow band the future new side looks somewhat better off in 1990;
+  in the wide band it does not. With 123 clusters the narrow band is fragile, and the towns that
+  became capitals sit close to several borders.
+
+B. RELIGION IN LATER ROUNDS
+  Jump in Muslim share, all rounds pooled: +0.02 (0.02), 60,202 women.
+  Not every border is a split within one people. Clean: Abia|Imo, Anambra|Enugu, Ebonyi|Enugu,
+  Bayelsa|Rivers, Delta|Edo, Ekiti|Ondo, Osun|Oyo, Jigawa|Kano, Kebbi|Sokoto, Sokoto|Zamfara,
+  Borno|Yobe. Not clean: Nasarawa|Plateau (0.16 against 0.60 Muslim), Benue|Kogi, Kogi|Kwara,
+  and to a lesser degree Bauchi|Gombe and Adamawa|Taraba.
+
+C. STATEHOOD ITSELF: NO EFFECT FOUND
+  Women's years of schooling, jump at the border by age when the state was created:
+    16 or older (schooling over)  +0.24 (0.28)      born up to 10 years after   +0.07 (0.48)
+    6 to 15                       +0.22 (0.28)      born 11 or more years after +0.74 (1.12)
+  Infant deaths per 1,000, births before and after the split in the same survey cluster, new side
+  against old side: +3.1 (2.7) with all clusters; +3.0 (3.6) within 50 km; 1991 splits +5.6 (4.2);
+  1996 splits -0.2 (3.0). 349,667 births, 64,089 of them before the split.
+
+D. DISTANCE TO THE NEW CAPITAL
+  On the new side the capital came nearer for 91% of clusters: 130 km on average before, 65 after.
+  Infant deaths per 1,000, same within-cluster comparison, standard errors clustered by state:
+    new side x after                     +11.1 (4.0)
+    gain in nearness (100 km) x after    -11.3 (4.4)
+  Inside the new states only, with birth-year x state x survey effects:
+    distance to the new capital (100 km) x after   +19.6 (6.2)
+    distance to the old capital (100 km) x after    -0.8 (4.3)
+  Old side, distance to its own capital x after:    -3.8 (8.0)
+  Reading: places in a new state that ended up far from its capital did worse than before; places
+  that ended up near did about as well as the old side. Nobody gained against the old side.
+  Timing (gain x 5-year bin, reference the five years before): 11-20 years before +19 (16), 6-10
+  before -4 (10), then -8 (6), -18 (9), -12 (7), -8 (6), -9 (7) after. With state-specific year
+  effects the 6-10-years-before bin is -22 (16), which is as large as the effect. The timing does
+  not yet separate an effect of the split from a trend that was already there.
+
+WHAT WOULD MAKE THIS A PAPER
+  1. Settle the pre-period. More births before the splits: the 1999 DHS (no coordinates, state
+     only) will not help; the 2008 women's file is not needed for this; what helps is treating each
+     split border separately and adding controls for remoteness trends (distance to any large town,
+     urban cluster) so that "far from the capital" is not just "remote".
+  2. A mechanism that can be measured: health facilities by founding date and distance to the
+     capital, state budgets by LGA, roads. Antenatal care and place of delivery are in the births
+     and women's files already here.
+  3. The attitudes side: Afrobarometer 2000-2015 with respondent coordinates (trust in state
+     government, contact with officials, perceived service quality) at the same borders and by
+     distance to the capital. All post-split, so it can only show the gradient, not the change.
+  4. Check the literature on capital distance and state creation before going further. I have not.
+
+LIMITS AND JUDGEMENT CALLS
+  Capital coordinates were typed by hand and distances are straight lines. Ebonyi is treated as
+  split from the old Anambra State only, and Kogi's old capital is Makurdi east of 6.75E and Ilorin
+  west of it. Present-day state shapes stand in for the 1991 and 1996 lines. Women and births are
+  placed where the mother lives at interview; 62% of new-side women and 52% of old-side women in
+  rounds that ask have always lived there. DHS coordinates are displaced by up to 5 km (10 km for
+  a few rural clusters). Infant deaths come from mothers' recall. Nothing was adjusted for the
+  number of outcomes and cuts tried here.
+
+Files: output/first_look_numbers.txt, output/capital_distance_numbers.txt, code/01 to 03.
+data/derived/clusters.csv holds DHS cluster coordinates and is not committed.

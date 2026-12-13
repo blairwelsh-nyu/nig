@@ -1,0 +1,77 @@
+  women's file 2008: not in hand
+A. 1990, BEFORE ANY OF THE SPLITS: IS THERE ALREADY A JUMP AT THE FUTURE BORDER?
+  band 50 km
+    Muslim (share)                               jump -0.00 (0.06) [0.04]   old-side mean 0.40   n=3623, clusters=123
+    years of schooling, women 15-49              jump +1.16 (0.59) [0.70]   old-side mean 3.62   n=3616, clusters=123
+    no schooling (share)                         jump -0.08 (0.06) [0.06]   old-side mean 0.50   n=3624, clusters=123
+    married by 18 (share)                        jump -0.07 (0.05) [0.04]   old-side mean 0.51   n=3624, clusters=123
+    urban cluster (share)                        jump +0.18 (0.16) [0.15]   old-side mean 0.25   n=3624, clusters=123
+    electricity (share)                          jump +0.26 (0.12) [0.12]   old-side mean 0.31   n=3620, clusters=123
+    infant deaths per 1,000, births 1975-89      jump -50.5 (21.0) [27.5]   old-side mean 77.79   n=8363, clusters=123
+  band 100 km
+    Muslim (share)                               jump -0.01 (0.05) [0.05]   old-side mean 0.44   n=5235, clusters=177
+    years of schooling, women 15-49              jump -0.29 (0.46) [0.60]   old-side mean 3.35   n=5230, clusters=177
+    no schooling (share)                         jump +0.03 (0.05) [0.07]   old-side mean 0.54   n=5238, clusters=177
+    married by 18 (share)                        jump +0.03 (0.03) [0.03]   old-side mean 0.54   n=5238, clusters=177
+    urban cluster (share)                        jump +0.00 (0.11) [0.10]   old-side mean 0.25   n=5238, clusters=177
+    electricity (share)                          jump -0.06 (0.09) [0.09]   old-side mean 0.28   n=5230, clusters=177
+    infant deaths per 1,000, births 1975-89      jump -20.0 (15.6) [16.0]   old-side mean 90.67   n=12444, clusters=177
+  1990 by border, 50 km, raw weighted means old side then new side (women; clusters old/new)
+    Abia|Imo           Muslim 0.00 0.00   schooling 5.7 5.9   clusters 10/6
+    Anambra|Enugu      Muslim 0.00 0.00   schooling 4.6 6.4   clusters 3/5
+    Bauchi|Gombe       Muslim 1.00 1.00   schooling 0.0 0.3   clusters 2/3
+    Bayelsa|Rivers     Muslim 0.00 0.00   schooling 6.0 4.7   clusters 6/1
+    Benue|Kogi         Muslim 0.00 0.06   schooling 2.1 1.6   clusters 2/1
+    Delta|Edo          Muslim 0.05 0.01   schooling 9.3 6.1   clusters 2/7
+    Ebonyi|Enugu       Muslim 0.00 0.00   schooling 4.6 1.3   clusters 4/10
+    Ekiti|Ondo         Muslim 0.03 0.08   schooling 6.9 5.5   clusters 5/3
+    Jigawa|Kano        Muslim 1.00 0.98   schooling 0.5 0.3   clusters 13/3
+    Kebbi|Sokoto       Muslim 1.00 1.00   schooling 0.4 0.1   clusters 3/2
+    Nasarawa|Plateau   Muslim 0.31 0.43   schooling 3.2 2.9   clusters 2/3
+    Osun|Oyo           Muslim 0.46 0.27   schooling 5.8 6.2   clusters 11/9
+    Sokoto|Zamfara     Muslim 1.00 0.99   schooling 0.2 0.4   clusters 1/4
+
+B. RELIGION AT THE BORDER IN LATER ROUNDS (a trait the split should not move)
+    Muslim (share), 1990                         jump -0.00 (0.06) [0.04]   old-side mean 0.40   n=3623, clusters=123
+    Muslim (share), 2003                         jump -0.04 (0.06) [0.09]   old-side mean 0.52   n=3618, clusters=179
+    Muslim (share), 2013                         jump +0.02 (0.02) [0.03]   old-side mean 0.50   n=16765, clusters=386
+    Muslim (share), 2018                         jump +0.03 (0.04) [0.04]   old-side mean 0.43   n=18427, clusters=631
+    Muslim (share), 2023                         jump +0.03 (0.04) [0.04]   old-side mean 0.55   n=17769, clusters=622
+    Muslim (share), all rounds, survey x border effects jump +0.02 (0.02) [0.03]   old-side mean 0.49   n=60202, clusters=1941
+  by border, all rounds, 50 km: Muslim share old side, new side
+    Abia|Imo 0.00/0.00; Adamawa|Taraba 0.41/0.32; Anambra|Enugu 0.00/0.01; Bauchi|Gombe 0.99/0.85; Bayelsa|Rivers 0.01/0.01; Benue|Kogi 0.03/0.41; Borno|Yobe 0.96/0.94; Delta|Edo 0.03/0.01; Ebonyi|Enugu 0.00/0.00; Ekiti|Ondo 0.16/0.16; Jigawa|Kano 0.97/0.99; Kebbi|Sokoto 1.00/0.98; Kogi|Kwara 0.61/0.37; Nasarawa|Plateau 0.16/0.60; Osun|Oyo 0.44/0.44; Sokoto|Zamfara 1.00/1.00
+
+C. WOMEN'S SCHOOLING BY AGE WHEN THE STATE WAS CREATED (women 20+, all rounds, survey x border effects)
+    16 or older (schooling over)                 jump +0.24 (0.28) [0.40]   old-side mean 5.48   n=14137, clusters=1742
+    6 to 15 (in school age)                      jump +0.22 (0.28) [0.47]   old-side mean 7.62   n=14653, clusters=1801
+    0 to 5                                       jump +0.10 (0.36) [0.57]   old-side mean 8.14   n=9132, clusters=1616
+    born after, up to 10 years                   jump +0.07 (0.48) [0.69]   old-side mean 8.18   n=9082, clusters=1413
+    born 11+ years after                         jump +0.74 (1.12) [1.01]   old-side mean 8.78   n=805, clusters=322
+    16 or older (schooling over), no schooling   jump -0.02 (0.02) [0.03]   old-side mean 0.41   n=14149, clusters=1742
+    born after, up to 10 years, no schooling     jump +0.00 (0.04) [0.05]   old-side mean 0.29   n=9084, clusters=1413
+    born 11+ years after, no schooling           jump -0.07 (0.09) [0.09]   old-side mean 0.22   n=805, clusters=322
+  same, 1991 borders only, then 1996 borders only (years of schooling)
+    1991: 16 or older (schooling over)           jump +0.62 (0.33) [0.50]   old-side mean 4.56   n=7644, clusters=1052
+    1991: born after, up to 10 years             jump +0.20 (0.55) [0.75]   old-side mean 8.10   n=6924, clusters=998
+    1991: born 11+ years after                   jump +0.74 (1.12) [1.01]   old-side mean 8.78   n=805, clusters=322
+    1996: 16 or older (schooling over)           jump -0.40 (0.48) [0.69]   old-side mean 7.10   n=6493, clusters=690
+    1996: born after, up to 10 years             jump -0.12 (0.82) [0.98]   old-side mean 8.57   n=2158, clusters=415
+    1996: born 11+ years after                   too few observations
+  women who have always lived where interviewed (rounds that ask it), years of schooling
+    16 or older (schooling over)                 jump +0.42 (0.32) [0.39]   old-side mean 3.80   n=5226, clusters=1103
+    born 11+ years after                         jump -0.19 (1.38) [1.15]   old-side mean 8.60   n=520, clusters=245
+  share always lived there: old side 0.52, new side 0.62
+
+D. INFANT DEATHS PER 1,000 BY BIRTH YEAR RELATIVE TO THE SPLIT (all rounds, survey x border effects)
+    born -25 to -11 years                        jump -18.2 (21.4) [18.3]   old-side mean 106.23   n=10716, clusters=868
+    born -10 to -6 years                         jump -21.2 (18.2) [18.4]   old-side mean 89.55   n=10880, clusters=1283
+    born -5 to -1 years                          jump -31.5 (13.7) [10.6]   old-side mean 98.62   n=15803, clusters=1694
+    born +0 to +4 years                          jump -17.0 (12.4) [9.2]   old-side mean 98.61   n=23190, clusters=1918
+    born +5 to +9 years                          jump -8.8 (10.3) [10.4]   old-side mean 94.21   n=32124, clusters=2129
+    born +10 to +14 years                        jump -13.9 (8.9) [6.9]   old-side mean 78.12   n=36539, clusters=2137
+    born +15 to +19 years                        jump +4.6 (8.0) [8.4]   old-side mean 59.52   n=33601, clusters=1892
+    born +20 to +32 years                        jump +4.6 (7.5) [4.0]   old-side mean 58.90   n=40537, clusters=1500
+    before the split, all                        jump -25.3 (10.5) [9.2]   old-side mean 99.31   n=38375, clusters=1740
+    after the split, all                         jump -5.1 (5.1) [5.1]   old-side mean 75.37   n=165991, clusters=2228
+    after, band 100 km                           jump +2.0 (3.6) [3.6]   old-side mean 74.88   n=257522, clusters=3258
+    before, band 100 km                          jump -5.4 (7.4) [8.1]   old-side mean 102.40   n=58095, clusters=2561

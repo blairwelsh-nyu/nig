@@ -1,0 +1,17 @@
+new-side clusters: distance to capital before 130 km, after 65 km; gain quartiles (km) 30, 60, 107; share with a gain 91%
+births: 349667; before the split 64089; clusters 3959; states 29
+infant deaths per 1,000; np_ = new side x after; gp = gain (100 km) x after; hp = above-median gain x after
+  all clusters in the split groups                     np_ +3.1 (2.7)   n=349624
+  within 50 km of the border                           np_ +3.0 (3.6)   n=190119
+  all clusters, with gain                              np_ +11.1 (4.0)   gp -11.3 (4.4)   n=349624
+  all clusters, above-median gain                      np_ +11.2 (4.9)   hp -14.6 (6.7)   n=349624
+  new side only: gain x after                          gp -12.5 (4.0)   n=179923
+  1991 splits                                          np_ +5.6 (4.2)   n=214941
+  1996 splits                                          np_ -0.2 (3.0)   n=134674
+  by 5-year bin (reference: 5 to 1 years before)       e_m20 +11.7 (6.2)   e_m10 +1.7 (4.1)   e_p0 +7.6 (2.1)   e_p5 +1.4 (2.8)   e_p10 +2.7 (3.1)   e_p15 +8.1 (4.3)   e_p20 +8.1 (3.8)   n=349624
+gain (100 km) by 5-year bin, new side only, reference 5 to 1 years before
+  new side only                                        g_m20 +19.2 (15.9)   g_m10 -3.5 (9.5)   g_p0 -7.6 (5.8)   g_p5 -18.3 (8.6)   g_p10 -11.9 (7.0)   g_p15 -7.7 (6.2)   g_p20 -8.8 (6.9)   n=179923
+  new side, birth-year x state x survey effects        gp -10.8 (4.8)   n=179913
+  same, by bin                                         g_m20 -3.1 (18.8)   g_m10 -22.4 (16.3)   g_p0 -18.4 (9.5)   g_p5 -18.7 (13.2)   g_p10 -17.2 (10.7)   g_p15 -14.9 (9.5)   g_p20 -16.4 (9.7)   n=179913
+  new side: distance to new and to old capital x after dnp +19.6 (6.2)   dop -0.8 (4.3)   n=179913
+  old side placebo: distance to own capital x after    dop -3.8 (8.0)   n=169610
