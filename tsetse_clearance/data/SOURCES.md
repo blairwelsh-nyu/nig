@@ -25,3 +25,5 @@ citation trawl.
 - KH-9 previews (Declass 3, missions 1204-3 of 11 November 1972 and 1218-2 of 26 October 1983): browse images
   from ims.cr.usgs.gov, addresses in `declassified_frames.csv`. Not stored. Terrain: Mapzen/AWS terrain tiles,
   zoom 12. Land cover 2020: ESA WorldCover v100, tile N09E006.
+- Landsat MSS Collection 1 Level-1 (terrain corrected), paths 203/053 and 189/053, from the public bucket
+  gcp-public-data-landsat on storage.googleapis.com. Scene names are listed in `code/06_landsat_mss.py`. Not stored.

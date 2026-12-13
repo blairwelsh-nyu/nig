@@ -1,5 +1,9 @@
 PILOT: THE BLOCK SOUTH OF KADUNA IN NOVEMBER 1972, THREE YEARS BEFORE IT WAS SPRAYED (13 December 2026)
 
+CORRECTION (same day, after the Landsat check in output/mss_before_after.txt): the open-land measure below
+correlates 0.00 with Landsat taken five days earlier. Its numbers (3.1% against 4.3%) should be set aside. The
+mosaic, its placement and the method stand. Landsat puts the November 1972 gap at 9% against 25%.
+
 VERDICT. HALF WORKS. The free previews give a sharp, correctly placed picture of the land in November 1972.
 They do not give an after-picture: the October 1983 previews are too hazy and banded to measure anything.
 What the 1972 picture shows goes against the idea: the block that was sprayed had a little less open land than

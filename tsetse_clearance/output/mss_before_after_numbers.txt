@@ -1,0 +1,47 @@
+comparison area: 1580833 pixels of 66 m, 1248638 clear on all ten dates (79%)
+cells: 3074 inside the block, 3444 on the side still infested in 1976; 10 km squares: 84
+
+CHECKS ON THE MEASURE (correlation across 1 km cells)
+  MSS red, 6 November 1972, with the KH-9 photograph of 11 November 1972: rank with tone -0.08; open share with bright share 0.00  (n=3744)
+  red open share 19721106 with 19731119: 0.71
+  red open share 19731225 with 19740130: 0.32
+  red open share 19861226 with 19870127: 0.28
+  red open share 19731225 with 19861226: 0.19
+  red open share after (1986-87) with cropland 1985 (GLC_FCS30D) 0.55, with cropland 2020 (WorldCover, 1 km) 0.35; before (1972-74): 0.62 and 0.48
+
+SHARE OF PIXELS OPEN (red rank above 0.8), by date; cells within 10 km of the edge, 2 km left out each side
+  19721106  before           red: inside   8.7%  infested side  24.5%  gap -15.7   |  low NDVI: inside  13.6%  infested side  21.4%  gap  -7.8
+  19731119  before           red: inside  13.1%  infested side  24.7%  gap -11.6   |  low NDVI: inside  19.5%  infested side  20.1%  gap  -0.7
+  19731225  before           red: inside  12.3%  infested side  25.3%  gap -13.0   |  low NDVI: inside  20.2%  infested side  20.3%  gap  -0.1
+  19740130  before           red: inside  11.3%  infested side  28.0%  gap -16.6   |  low NDVI: inside  16.9%  infested side  24.2%  gap  -7.3
+  19751206  spraying season  red: inside  17.7%  infested side  21.2%  gap  -3.5   |  low NDVI: inside  23.0%  infested side  17.3%  gap  +5.8
+  19760111  spraying season  red: inside  16.5%  infested side  28.4%  gap -11.9   |  low NDVI: inside  17.8%  infested side  24.2%  gap  -6.4
+  19760129  spraying season  red: inside  11.6%  infested side  25.0%  gap -13.3   |  low NDVI: inside  16.4%  infested side  24.2%  gap  -7.8
+  19861226  after            red: inside  20.9%  infested side  18.9%  gap  +2.0   |  low NDVI: inside  27.7%  infested side  12.5%  gap +15.3
+  19870111  after            red: inside  10.9%  infested side  27.8%  gap -16.9   |  low NDVI: inside  23.6%  infested side  16.5%  gap  +7.1
+  19870127  after            red: inside  13.7%  infested side  24.3%  gap -10.5   |  low NDVI: inside  15.6%  infested side  22.9%  gap  -7.3
+
+CHANGE IN THE GAP (sprayed block minus infested side), cell by cell, clustered by 10 km square
+  red   after minus before (period means)    +0.058 (0.039)   outside reserves +0.061 (0.039)   with controls +0.088 (0.030)
+  red   spraying season minus before         +0.047 (0.027)   outside reserves +0.040 (0.026)   with controls +0.025 (0.028)
+  red   26 Dec 1986 minus 25 Dec 1973        +0.149 (0.070)   outside reserves +0.153 (0.072)   with controls +0.081 (0.055)
+  red   27 Jan 1987 minus 30 Jan 1974        +0.061 (0.083)   outside reserves +0.067 (0.085)   with controls +0.175 (0.046)
+  red   placebo: Nov 1973 minus Nov 1972     +0.041 (0.030)   outside reserves +0.041 (0.031)   with controls -0.006 (0.028)
+  ndvi  after minus before (period means)    +0.090 (0.024)   outside reserves +0.089 (0.025)   with controls +0.023 (0.022)
+  ndvi  spraying season minus before         +0.011 (0.020)   outside reserves +0.004 (0.020)   with controls -0.018 (0.016)
+  ndvi  26 Dec 1986 minus 25 Dec 1973        +0.154 (0.049)   outside reserves +0.153 (0.051)   with controls +0.058 (0.038)
+  ndvi  27 Jan 1987 minus 30 Jan 1974        -0.000 (0.046)   outside reserves +0.011 (0.046)   with controls +0.059 (0.027)
+  ndvi  placebo: Nov 1973 minus Nov 1972     +0.071 (0.044)   outside reserves +0.071 (0.046)   with controls -0.001 (0.035)
+
+BY DISTANCE FROM THE EDGE: red open share, before and after (negative = inside the sprayed block)
+            cells  before  spraying  after  crop2020  dist_new_road  change
+bin                                                                        
+(-15, -10]    938     5.9       9.3    9.7       6.8           11.3     3.7
+(-10, -5]    1013     9.9      13.1   13.6       8.3           11.0     3.7
+(-5, -2]      717    13.5      18.4   17.3      15.3           10.2     3.9
+(-2, 0]       406    15.0      20.2   17.0      17.4            9.5     1.9
+(0, 2]        408    17.6      20.4   17.8      20.9            9.0     0.2
+(2, 5]        750    20.0      22.0   19.9      25.7            8.7    -0.1
+(5, 10]      1189    29.2      26.7   26.0      37.8            9.2    -3.2
+(10, 15]     1097    38.2      28.4   31.2      39.8           10.7    -7.0
+jump in the change at the edge itself (local linear): +0.015 (0.056)

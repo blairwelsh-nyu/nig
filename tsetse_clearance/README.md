@@ -11,3 +11,5 @@ clearance line up with violence today? Read `output/first_look.txt` first (verdi
 - `code/kh9/` fixes KH-9 preview frames to the ground (set `FLY_WORK` to the work dir; run `dem12.py`, then
   `rectify.py D3C1204-300372A`, `mosaic.py 1972 D3C1204-300372A`, `rect83.py D3C1218-200809A`).
   `code/05_cleared_1972.py` measures open land in 1972 by 1 km cell. Read `output/kh9_pilot.txt`.
+- `code/06_landsat_mss.py` and `code/07_mss_analysis.py`: open land from Landsat MSS 1972-87 on each side of the
+  block edge. Read `output/mss_before_after.txt`; it corrects the open-land numbers of the KH-9 pilot.

@@ -1,0 +1,62 @@
+LANDSAT BEFORE AND AFTER: THE BLOCK SOUTH OF KADUNA, 1972-1987 (13 December 2026)
+
+VERDICT. NO EFFECT FOUND, AND THE TEST IS WEAK. The block sprayed in 1975-76 was much emptier than the land
+beside it before spraying and was still much emptier ten years after. The gap narrowed by 6 points (se 4),
+which is no more than it moved between two Novembers before any spraying. Landsat works as a measure; my
+photograph measure from the KH-9 pilot does not, and its numbers should be set aside.
+
+WHAT WAS DONE
+- Ten clear Landsat MSS scenes of the block, free from a public archive: four before spraying (6 November 1972,
+  19 November and 25 December 1973, 30 January 1974), three in the spraying season (6 December 1975, 11 and 29
+  January 1976), three after (26 December 1986, 11 and 27 January 1987). A hazy 24 November 1986 scene was
+  left out. No clear scene exists for 1977-85.
+- Measure: red brightness in the dry season. Bare fields, fallow and dry open grass are bright; trees and burnt
+  ground are dark. Each date is turned into ranks within the comparison area, and "open" is the top fifth.
+  This removes differences between sensors and haze. It also fixes the area's overall share at 20% on every
+  date, so the test is only whether the sprayed block's part of the open land rose.
+- Comparison: 1 km cells within 10 km of the block edge, 2 km left out each side; 84 squares of 10 km.
+
+IS THE MEASURE ANY GOOD
+- Yes, as a level. Open share before spraying correlates 0.62 with cropland in 1985 and 0.48 with cropland in
+  2020, cell by cell. The two Novembers before spraying correlate 0.71 with each other.
+- It is noisy in December and January: dates a month apart correlate only about 0.3. Grass burning moves from
+  place to place and darkens whatever it touches.
+- The photograph measure from the KH-9 pilot fails this check: it correlates 0.00 with Landsat taken five days
+  earlier. The mosaic and its placement stand. The open-land numbers in output/kh9_pilot.txt (3.1% against
+  4.3%) do not. The true gap in November 1972 was far larger.
+
+RESULTS (share of pixels open; sprayed block, then the side still infested in 1976)
+  6 Nov 1972    9%   25%        6 Dec 1975   18%   21%       26 Dec 1986   21%   19%
+  19 Nov 1973  13%   25%       11 Jan 1976   17%   28%       11 Jan 1987   11%   28%
+  25 Dec 1973  12%   25%       29 Jan 1976   12%   25%       27 Jan 1987   14%   24%
+  30 Jan 1974  11%   28%
+- Before spraying the block had about half its neighbour's open land on every date (gap -12 to -17 points).
+- After: gap +2, -17 and -11 points on the three dates. Average change in the gap, after minus before:
+  +5.8 points (se 3.9); with controls for rain, height, rivers, towns and 1950 density +8.8 (se 3.0).
+- Same calendar day, 13 years apart: 26 December 1986 against 25 December 1973, +14.9 (se 7.0); 27 January
+  1987 against 30 January 1974, +6.1 (se 8.3).
+- Placebo, before any spraying: November 1973 against November 1972, +4.1 (se 3.0). So a 4-point move
+  happens with no treatment at all.
+- At the edge itself the change does not jump (+1.5 points, se 5.6). By distance, the change is a smooth
+  slope: +4 deep inside the block, 0 at the edge, -3 to -7 far outside. That is what a general evening-out
+  looks like, not an effect that starts at the spray line.
+- Leaving out reserves changes nothing. The low-NDVI version gives the same sign with more noise.
+- A road that is not in the 1972 scenes runs north-south through the 1986 scenes, probably the Kaduna-Abuja
+  road. It crosses the comparison area and is a second thing that changed between the dates.
+
+READING
+The block was sprayed where few people farmed, and ten years later few people farmed there still. If spraying
+pulled farms in, it was by a few points at most, and the data cannot tell that from year-to-year noise or from
+the new road. This is one block. It agrees with Bourn's finding for his two areas and with cropland today
+(14% in the block against 30% beside it).
+
+WHAT WOULD MAKE THIS A REAL TEST
+- All eight helicopter blocks, not one. The same archive covers them; the 1971-73 blocks have no scene before
+  spraying (Landsat starts in mid-1972), so five blocks have a true before.
+- November scenes only, where the measure is stable. That needs 1984-87 November scenes without haze, or the
+  sharper Landsat TM from 1984.
+- A measure trained on marked fields rather than raw brightness. The KH-9 mosaic of November 1972 is the right
+  thing to mark them on.
+
+NOT DONE
+Only one block. No hand-marked fields. Burnt ground was not masked. Nothing between 1976 and 1986.
