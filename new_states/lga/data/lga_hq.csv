@@ -1,0 +1,775 @@
+pcode,lga,state,hq_name,hq_lat,hq_lon
+NGA.001.001,Aba North,Abia,,,
+NGA.001.002,Aba South,Abia,Aba,5.1066,7.3667
+NGA.001.003,Arochukwu,Abia,Arochukwu,5.3898,7.914
+NGA.001.004,Bende,Abia,Bende,5.5572,7.6368
+NGA.001.005,Ikwuano,Abia,Oboro District Court,5.4191,7.5592
+NGA.001.006,Isiala-Ngwa North,Abia,Omoba Station,5.25,7.4167
+NGA.001.007,Isiala-Ngwa South,Abia,,,
+NGA.001.008,Isiukwuato,Abia,Nbalano,5.7316,7.5016
+NGA.001.009,Obi Ngwa,Abia,Mboko,5.2,7.4167
+NGA.001.010,Ohafia,Abia,Ebem,5.6344,7.829
+NGA.001.011,Osisioma Ngwa,Abia,,,
+NGA.001.012,Ugwunagbo,Abia,,,
+NGA.001.013,Ukwa East,Abia,Akwete,4.8869,7.3569
+NGA.001.014,Ukwa West,Abia,,,
+NGA.001.015,Umuahia North,Abia,,,
+NGA.001.016,Umuahia South,Abia,,,
+NGA.001.017,Umu-Nneochi,Abia,Ishiagu,5.9406,7.5399
+NGA.002.001,Demsa,Adamawa,Demsa,9.4667,12.15
+NGA.002.002,Fufore,Adamawa,Fufore,9.2167,12.65
+NGA.002.003,Ganye,Adamawa,Ganye,8.4333,12.0667
+NGA.002.004,Gombi,Adamawa,Gombi,10.1614,12.7399
+NGA.002.005,Girei,Adamawa,,,
+NGA.002.006,Guyuk,Adamawa,Guyuk,9.9,11.9833
+NGA.002.007,Hong,Adamawa,Hong,10.2317,12.9304
+NGA.002.008,Jada,Adamawa,Jada,8.7667,12.15
+NGA.002.009,Lamurde,Adamawa,Lamurde,9.6,11.8
+NGA.002.010,Madagali,Adamawa,Madagali,10.8864,13.63
+NGA.002.011,Maiha,Adamawa,Maiha,9.9956,13.2181
+NGA.002.012,Mayo-Belwa,Adamawa,Mayo Belwa,9.05,12.05
+NGA.002.013,Michika,Adamawa,Michika,10.6159,13.3849
+NGA.002.014,Mubi North,Adamawa,Mubi,10.2676,13.2644
+NGA.002.015,Mubi South,Adamawa,,,
+NGA.002.016,Numan,Adamawa,Numan,9.4667,12.0333
+NGA.002.017,Shelleng,Adamawa,Shelleng,9.8975,12.0089
+NGA.002.018,Song,Adamawa,Song,9.8244,12.625
+NGA.002.019,Toungo,Adamawa,Toungo,8.1167,12.05
+NGA.002.020,Yola North,Adamawa,,,
+NGA.002.021,Yola South,Adamawa,,,
+NGA.003.001,Abak,Akwa Ibom,Abak,4.9797,7.7917
+NGA.003.002,Eastern Obolo,Akwa Ibom,Okoro Ete,4.5395,7.7517
+NGA.003.003,Eket,Akwa Ibom,Eket,4.6412,7.9209
+NGA.003.004,Esit - Eket,Akwa Ibom,,,
+NGA.003.005,Essien Udim,Akwa Ibom,Ikot Ebak Efagha,5.125,7.6572
+NGA.003.006,Etim Ekpo,Akwa Ibom,"Etim Ekpo, River",5.0095,7.6199
+NGA.003.007,Etinan,Akwa Ibom,Etinan,4.8426,7.8525
+NGA.003.008,Ibeno,Akwa Ibom,Ibeno,4.5687,7.9786
+NGA.003.009,Ibesikpo Asutan,Akwa Ibom,Afaha Ibesikpo,4.9711,7.9357
+NGA.003.010,Ibiono Ibom,Akwa Ibom,Oko Ita,5.1911,7.8962
+NGA.003.011,Ika,Akwa Ibom,Urua Inyang,5.022,7.5366
+NGA.003.012,Ikono,Akwa Ibom,Ikon I,5.3044,7.7483
+NGA.003.013,Ikot Abasi,Akwa Ibom,Opobo,4.5648,7.5478
+NGA.003.014,Ikot Ekpene,Akwa Ibom,Ikot-Ekpene,5.1794,7.7108
+NGA.003.015,Ini,Akwa Ibom,Odoro-Ikpe,5.3553,7.7508
+NGA.003.016,Itu,Akwa Ibom,Itu,5.2004,7.9847
+NGA.003.017,Mbo,Akwa Ibom,,,
+NGA.003.018,Mkpat Enin,Akwa Ibom,Mkpat Enin,4.7339,7.7486
+NGA.003.019,Nsit Atai,Akwa Ibom,Odot,4.83,8.039
+NGA.003.020,Nsit Ibom,Akwa Ibom,,,
+NGA.003.021,Nsit Ubium,Akwa Ibom,,,
+NGA.003.022,Obot Akara,Akwa Ibom,Obot-Akara,5.2718,7.6583
+NGA.003.023,Okobo,Akwa Ibom,Okobo,4.8249,8.1106
+NGA.003.024,Onna,Akwa Ibom,Abat,4.6163,7.8668
+NGA.003.025,Oron,Akwa Ibom,Oron,4.8256,8.2343
+NGA.003.026,Oruk Anam,Akwa Ibom,Ikot Ibritam,4.8056,7.6159
+NGA.003.027,Udung Uko,Akwa Ibom,Udung Uko,4.758,8.2426
+NGA.003.028,Ukanafun,Akwa Ibom,,,
+NGA.003.029,Uruan,Akwa Ibom,Abak-Ibiaku Uruan,5.0785,7.9387
+NGA.003.030,Urue-Offong/Oruko,Akwa Ibom,Oruko,4.7112,8.1793
+NGA.003.031,Uyo,Akwa Ibom,,,
+NGA.004.001,Aguata,Anambra,Ekwulobia,6.0238,7.0862
+NGA.004.002,Anambra East,Anambra,Aguleri,6.3224,6.8902
+NGA.004.003,Anambra West,Anambra,Nzam,6.4541,6.7292
+NGA.004.004,Anaocha,Anambra,Agulu,6.11,7.0724
+NGA.004.005,Awka North,Anambra,Achalla,6.3345,6.9898
+NGA.004.006,Awka South,Anambra,,,
+NGA.004.007,Ayamelum,Anambra,Omo,6.5199,6.9649
+NGA.004.008,Dunukofia,Anambra,Ukwulu,6.2717,6.9611
+NGA.004.009,Ekwusigo,Anambra,Ekwusigo,5.9715,6.8352
+NGA.004.010,Idemili North,Anambra,Uke,6.1046,6.9202
+NGA.004.011,Idemili South,Anambra,,,
+NGA.004.012,Ihiala,Anambra,Ihiala,5.8538,6.8603
+NGA.004.013,Njikoka,Anambra,Abagana,6.1842,6.9766
+NGA.004.014,Nnewi North,Anambra,Nnewi,6.0199,6.9148
+NGA.004.015,Nnewi South,Anambra,Ukpor,5.9407,6.9293
+NGA.004.016,Ogbaru,Anambra,Atani,6.0158,6.7446
+NGA.004.017,Onitsha North,Anambra,,,
+NGA.004.018,Onitsha South,Anambra,Onitsha,6.1454,6.7885
+NGA.004.019,Orumba North,Anambra,Ufuma,6.0848,7.2029
+NGA.004.020,Orumba South,Anambra,Umueje,6.0241,7.2667
+NGA.004.021,Oyi,Anambra,Nkwelle,6.2095,6.8387
+NGA.005.001,Alkaleri,Bauchi,Alkaleri,10.2661,10.3353
+NGA.005.002,Bauchi,Bauchi,,,
+NGA.005.003,Bogoro,Bauchi,Bogoro,9.65,9.6167
+NGA.005.004,Damban,Bauchi,Damban,11.6793,10.7074
+NGA.005.005,Darazo,Bauchi,Darazo,10.9938,10.4118
+NGA.005.006,Dass,Bauchi,Dass,10.0008,9.5161
+NGA.005.007,Gamawa,Bauchi,Gamawa,12.1343,10.5396
+NGA.005.008,Ganjuwa,Bauchi,Ganjuwa,10.8594,10.1688
+NGA.005.009,Giade,Bauchi,Giade,11.3928,10.1993
+NGA.005.010,Itas/Gadau,Bauchi,Itas,11.8592,9.9665
+NGA.005.011,Jama'are,Bauchi,Jamao?Çoare,11.6667,9.9314
+NGA.005.012,Katagum,Bauchi,Azare,11.6765,10.1948
+NGA.005.013,Kirfi,Bauchi,Kirifi,10.4111,10.3926
+NGA.005.014,Misau,Bauchi,Misau,11.3163,10.4703
+NGA.005.015,Ningi,Bauchi,Ningi,10.9688,9.3866
+NGA.005.016,Shira,Bauchi,Shira,11.4583,10.0468
+NGA.005.017,Tafawa-Balewa,Bauchi,Tafawa-Balewa,9.7583,9.5572
+NGA.005.018,Toro,Bauchi,Toro,10.0545,9.0604
+NGA.005.019,Warji,Bauchi,Warji,11.1833,9.75
+NGA.005.020,Zaki,Bauchi,Katagum,12.2867,10.3527
+NGA.006.001,Brass,Bayelsa,,,
+NGA.006.002,Ekeremor,Bayelsa,Ekeremor,5.0556,5.7801
+NGA.006.003,Kolokuma/Opokuma,Bayelsa,Opokuma,5.0763,6.2641
+NGA.006.004,Nembe,Bayelsa,Nembe,4.5394,6.4003
+NGA.006.005,Ogbia,Bayelsa,Ogbia,4.7077,6.3263
+NGA.006.006,Sagbama,Bayelsa,Sagbama,5.1633,6.2126
+NGA.006.007,Southern Ijaw,Bayelsa,Oporoma,4.8047,6.0789
+NGA.006.008,Yenegoa,Bayelsa,,,
+NGA.007.001,Ado,Benue,Igumale,6.7918,7.985
+NGA.007.002,Agatu,Benue,Obangedde,7.828,7.8141
+NGA.007.003,Apa,Benue,Okpogu,7.6393,7.9427
+NGA.007.004,Buruku,Benue,Buruku,7.4667,9.2
+NGA.007.005,Gboko,Benue,Gboko,7.3179,8.9951
+NGA.007.006,Guma,Benue,Gbajimba,7.8155,8.8604
+NGA.007.007,Gwer East,Benue,Aliade,7.2964,8.487
+NGA.007.008,Gwer West,Benue,Naka,7.5887,8.2087
+NGA.007.009,Katsina-Ala,Benue,Katsina Ala,7.1667,9.2833
+NGA.007.010,Konshisha,Benue,Konshisha,7.1246,8.6867
+NGA.007.011,Kwande,Benue,Adikpo,6.8879,9.2355
+NGA.007.012,Logo,Benue,Ugba,7.5,9.3333
+NGA.007.013,Makurdi,Benue,,,
+NGA.007.014,Obi,Benue,,,
+NGA.007.015,Ogbadibo,Benue,Otukpa,7.0892,7.6499
+NGA.007.016,Ohimini,Benue,,,
+NGA.007.017,Oju,Benue,Oju,6.8454,8.4174
+NGA.007.018,Okpokwu,Benue,,,
+NGA.007.019,Oturkpo,Benue,Oturkpo,7.1914,8.1333
+NGA.007.020,Tarka,Benue,Wannune,7.5618,8.8887
+NGA.007.021,Ukum,Benue,Zaki Biam,7.5167,9.6167
+NGA.007.022,Ushongo,Benue,,,
+NGA.007.023,Vandeikya,Benue,Vande Ikya,6.7838,9.0676
+NGA.008.001,Abadam,Borno,Abadam,13.6169,13.2644
+NGA.008.002,Askira/Uba,Borno,Askira,10.647,12.911
+NGA.008.003,Bama,Borno,Bama,11.5221,13.6856
+NGA.008.004,Bayo,Borno,,,
+NGA.008.005,Biu,Borno,Biu,10.6129,12.1946
+NGA.008.006,Chibok,Borno,Chibok,10.8658,12.847
+NGA.008.007,Damboa,Borno,Damboa,11.156,12.7576
+NGA.008.008,Dikwa,Borno,Dikwa,12.024,13.9165
+NGA.008.009,Gubio,Borno,Gubio,12.499,12.7848
+NGA.008.010,Guzamala,Borno,Gudumbali,12.944,13.184
+NGA.008.011,Gwoza,Borno,Gwoza,11.1036,13.713
+NGA.008.012,Hawul,Borno,Azare,10.4414,12.1193
+NGA.008.013,Jere,Borno,,,
+NGA.008.014,Kaga,Borno,Benisheik,11.8072,12.4909
+NGA.008.015,Kala/Balge,Borno,Kala-Belgue,12.0787,14.4519
+NGA.008.016,Konduga,Borno,Konduga,11.6558,13.4213
+NGA.008.017,Kukawa,Borno,Kukawa,12.9234,13.5606
+NGA.008.018,Kwaya Kusar,Borno,Kwaya,10.497,11.8422
+NGA.008.019,Mafa,Borno,Mafa,12.1,13.7
+NGA.008.020,Magumeri,Borno,Magumeri,12.1131,12.8274
+NGA.008.021,Maiduguri,Borno,,,
+NGA.008.022,Marte,Borno,Marte,12.3611,13.8246
+NGA.008.023,Mobbar,Borno,Damasak,13.0977,12.4952
+NGA.008.024,Monguno,Borno,Monguno,12.6786,13.6079
+NGA.008.025,Ngala,Borno,Ngala,12.1218,14.1917
+NGA.008.026,Nganzai,Borno,Gajiram,12.493,13.2091
+NGA.008.027,Shani,Borno,Shani,10.2162,12.062
+NGA.009.001,Abi,Cross River,,,
+NGA.009.002,Akamkpa,Cross River,Akankpa,5.3128,8.3554
+NGA.009.003,Akpabuyo,Cross River,Ikot Nakanda,4.8785,8.4861
+NGA.009.004,Bakassi,Cross River,,,
+NGA.009.005,Bekwara,Cross River,Bekwara,6.7368,8.9233
+NGA.009.006,Biase,Cross River,,,
+NGA.009.007,Boki,Cross River,Boji,6.2893,8.9103
+NGA.009.008,Calabar South,Cross River,,,
+NGA.009.009,Calabar-Municipal,Cross River,,,
+NGA.009.010,Etung,Cross River,Efferaya,5.858,8.7247
+NGA.009.011,Ikom,Cross River,Ikom,5.961,8.7107
+NGA.009.012,Obanliku,Cross River,Sankwala,6.5476,9.224
+NGA.009.013,Obubra,Cross River,Obubra,6.0753,8.329
+NGA.009.014,Obudu,Cross River,Obudu,6.6674,9.1716
+NGA.009.015,Odukpani,Cross River,Odukpani,5.132,8.3395
+NGA.009.016,Ogoja,Cross River,Ogoja,6.6547,8.7976
+NGA.009.017,Yakurr,Cross River,Ugep,5.8086,8.0812
+NGA.009.018,Yala,Cross River,Otukpo,6.815,8.6531
+NGA.010.001,Aniocha North,Delta,Issele-Uku,6.3152,6.4741
+NGA.010.002,Aniocha South,Delta,Ogwashi-Uku,6.1782,6.5243
+NGA.010.003,Bomadi,Delta,Bomadi,5.1593,5.9252
+NGA.010.004,Burutu,Delta,Burutu,5.3509,5.5076
+NGA.010.005,Ethiope East,Delta,Isiokolo,5.595,6.0005
+NGA.010.006,Ethiope West,Delta,,,
+NGA.010.007,Ika North East,Delta,Owa Oyiebu,6.1808,6.2012
+NGA.010.008,Ika South,Delta,Agbor,6.2662,6.1505
+NGA.010.009,Isoko North,Delta,Ozoro,5.5419,6.2275
+NGA.010.010,Isoko South,Delta,Ole,5.4616,6.2079
+NGA.010.011,Ndokwa East,Delta,Aboh,5.5464,6.5281
+NGA.010.012,Ndokwa West,Delta,Kwale,5.7063,6.4374
+NGA.010.013,Okpe,Delta,Orerokpe,5.6351,5.8896
+NGA.010.014,Oshimili North,Delta,Akwukwu-Igbo,6.3554,6.5911
+NGA.010.015,Oshimili South,Delta,,,
+NGA.010.016,Patani,Delta,Patani,5.2272,6.1924
+NGA.010.017,Sapele,Delta,Sapele,5.8941,5.6767
+NGA.010.018,Udu,Delta,Otor Udu,5.4527,5.8696
+NGA.010.019,Ughelli North,Delta,Ughelli,5.4899,6.0074
+NGA.010.020,Ughelli South,Delta,,,
+NGA.010.021,Ukwuani,Delta,Obiaruku,5.8467,6.1526
+NGA.010.022,Uvwie,Delta,Effurun,5.5546,5.7862
+NGA.010.023,Warri North,Delta,Koko,6.0011,5.4675
+NGA.010.024,Warri South,Delta,Warri,5.5167,5.75
+NGA.010.025,Warri South West,Delta,,,
+NGA.011.001,Abakaliki,Ebonyi,,,
+NGA.011.002,Afikpo North,Ebonyi,Afikpo,5.8931,7.9374
+NGA.011.003,Afikpo South,Ebonyi,Edda,5.9355,7.8564
+NGA.011.004,Ebonyi,Ebonyi,,,
+NGA.011.005,Ezza North,Ebonyi,Okposi,6.2857,8.0134
+NGA.011.006,Ezza South,Ebonyi,,,
+NGA.011.007,Ikwo,Ebonyi,Ikwo,6.0716,8.1028
+NGA.011.008,Ishielu,Ebonyi,Ezillo,6.4277,7.7926
+NGA.011.009,Ivo,Ebonyi,Ishiagu,5.9529,7.5601
+NGA.011.010,Izzi,Ebonyi,,,
+NGA.011.011,Ohaozara,Ebonyi,Uburu,6.0446,7.7692
+NGA.011.012,Ohaukwu,Ebonyi,Ezamgbo,6.3945,7.9765
+NGA.011.013,Onicha,Ebonyi,Isu,6.1667,7.8167
+NGA.012.001,Akoko-Edo,Edo,Igarra,7.2827,6.0878
+NGA.012.002,Egor,Edo,Uselu,6.3845,5.611
+NGA.012.003,Esan Central,Edo,Irrua,6.7337,6.2187
+NGA.012.004,Esan North East,Edo,Uromi,6.7073,6.3284
+NGA.012.005,Esan South East,Edo,Ubiaja,6.655,6.3869
+NGA.012.006,Esan West,Edo,Ekpoma,6.7421,6.139
+NGA.012.007,Etsako Central,Edo,Fugar,7.0833,6.5
+NGA.012.008,Etsako East,Edo,Agenebode,7.106,6.6966
+NGA.012.009,Etsako West,Edo,Auchi,7.0667,6.2667
+NGA.012.010,Igueben,Edo,Igueben,6.601,6.2417
+NGA.012.011,Ikpoba-Okha,Edo,Idogbo,6.2667,5.7167
+NGA.012.012,Oredo,Edo,,,
+NGA.012.013,Orhionmwon,Edo,Abudu,6.2934,6.0364
+NGA.012.014,Ovia North East,Edo,Okada,6.7327,5.3899
+NGA.012.015,Ovia South West,Edo,Iguobazowa,6.566,5.3534
+NGA.012.016,Owan East,Edo,Afuze,6.9675,6.0432
+NGA.012.017,Owan West,Edo,,,
+NGA.012.018,Uhunmwonde,Edo,Ehor,6.6156,5.9838
+NGA.013.001,Ado Ekiti,Ekiti,,,
+NGA.013.002,Aiyekire (Gbonyin),Ekiti,Ode,7.6457,5.552
+NGA.013.003,Efon,Ekiti,Efon-Alaiye,7.65,4.9167
+NGA.013.004,Ekiti East,Ekiti,Omuo-Ekiti,7.7573,5.7228
+NGA.013.005,Ekiti South West,Ekiti,Ilawe-Ekiti,7.5986,5.1086
+NGA.013.006,Ekiti West,Ekiti,Aramoko-Ekiti,7.7093,5.0447
+NGA.013.007,Emure,Ekiti,Emure-Ekiti,7.4361,5.4593
+NGA.013.008,Ido-Osi,Ekiti,Osi Ekiti,7.7883,5.1583
+NGA.013.009,Ijero,Ekiti,Ijero-Ekiti,7.8139,5.0742
+NGA.013.010,Ikere,Ekiti,Ikere-Ekiti,7.4913,5.2322
+NGA.013.011,Ikole,Ekiti,Ikole,7.7897,5.5106
+NGA.013.012,Ilejemeji,Ekiti,Iye,7.9432,5.2516
+NGA.013.013,Irepodun/Ifelodun,Ekiti,Igede,7.6668,5.132
+NGA.013.014,Ise/Orun,Ekiti,Ise-Ekiti,7.4632,5.4281
+NGA.013.015,Moba,Ekiti,Otun,7.9877,5.1299
+NGA.013.016,Oye,Ekiti,Oye,7.7998,5.3324
+NGA.014.001,Aninri,Enugu,Ndeaboh,6.0425,7.5821
+NGA.014.002,Awgu,Enugu,Awgu,6.0742,7.4786
+NGA.014.003,Enugu East,Enugu,,,
+NGA.014.004,Enugu North,Enugu,,,
+NGA.014.005,Enugu South,Enugu,,,
+NGA.014.006,Ezeagu,Enugu,Ezeagu,6.3832,7.2898
+NGA.014.007,Igbo-Etiti,Enugu,Ogbede,6.6703,7.3687
+NGA.014.008,Igbo-Eze North,Enugu,Enugu-Ezike,6.9825,7.457
+NGA.014.009,Igbo-Eze South,Enugu,Ibegwa-Aka,6.9167,7.4
+NGA.014.010,Isi-Uzo,Enugu,Ikem,6.779,7.7169
+NGA.014.011,Nkanu East,Enugu,Amagunze,6.3267,7.6539
+NGA.014.012,Nkanu West,Enugu,Agbani,6.3079,7.5519
+NGA.014.013,Nsukka,Enugu,Nsukka,6.8561,7.3927
+NGA.014.014,Oji-River,Enugu,Oji River,6.2611,7.261
+NGA.014.015,Udenu,Enugu,Obolo,6.9154,7.5194
+NGA.014.016,Udi,Enugu,Udi,6.3144,7.4258
+NGA.014.017,Uzo-Uwani,Enugu,Umulokpa,6.5062,7.1002
+NGA.015.001,Abaji,Federal Capital Territory,Abaji,8.4667,6.95
+NGA.015.002,Abuja Municipal,Federal Capital Territory,Karu,8.9961,7.5756
+NGA.015.003,Bwari,Federal Capital Territory,,,
+NGA.015.004,Gwagwalada,Federal Capital Territory,Gwagwalada,8.9414,7.0919
+NGA.015.005,Kuje,Federal Capital Territory,,,
+NGA.015.006,Kwali,Federal Capital Territory,Kwali,8.8672,7.005
+NGA.016.001,Akko,Gombe,Akko,10.289,10.9732
+NGA.016.002,Balanga,Gombe,Balanga,10.0167,11.55
+NGA.016.003,Billiri,Gombe,Billiri,9.8647,11.2253
+NGA.016.004,Dukku,Gombe,Dukku,10.8231,10.7717
+NGA.016.005,Funakaye,Gombe,Bajoga,10.8509,11.4314
+NGA.016.006,Gombe,Gombe,,,
+NGA.016.007,Kaltungo,Gombe,Kaltungo,9.8833,11.3667
+NGA.016.008,Kwami,Gombe,Mallam Sidi,10.471,11.3117
+NGA.016.009,Nafada,Gombe,Nafada,11.0956,11.3327
+NGA.016.010,Shomgom,Gombe,Chongwom,9.7833,11.25
+NGA.016.011,Yamaltu/Deba,Gombe,Deba Habe,10.2086,11.3859
+NGA.017.001,Aboh-Mbaise,Imo,,,
+NGA.017.002,Ahiazu-Mbaise,Imo,Oru,5.5341,7.2671
+NGA.017.003,Ehime-Mbano,Imo,Umueze,5.6325,7.3054
+NGA.017.004,Ezinihitte,Imo,Okpofe,5.4741,7.3003
+NGA.017.005,Ideato North,Imo,Urualla,5.8531,7.0993
+NGA.017.006,Ideato South,Imo,Dikenafai,5.7671,7.1531
+NGA.017.007,Ihitte/Uboma,Imo,,,
+NGA.017.008,Ikeduru,Imo,Ihuo,5.5667,7.1
+NGA.017.009,Isiala Mbano,Imo,Umu Elemai,5.6833,7.2333
+NGA.017.010,Isu,Imo,Isu-Njaba,5.7082,7.0656
+NGA.017.011,Mbaitoli,Imo,,,
+NGA.017.012,Ngor-Okpala,Imo,Umu Neke,5.3321,7.1447
+NGA.017.013,Njaba,Imo,,,
+NGA.017.014,Nkwerre,Imo,Nkwerre,5.7556,7.1063
+NGA.017.015,Nwangele,Imo,,,
+NGA.017.016,Obowo,Imo,,,
+NGA.017.017,Oguta,Imo,Oguta,5.7089,6.8103
+NGA.017.018,Ohaji/Egbema,Imo,Ose-Mmahu,5.5398,6.7255
+NGA.017.019,Okigwe,Imo,Okigwi,5.8352,7.3599
+NGA.017.020,Orlu,Imo,Orlu,5.7946,7.0349
+NGA.017.021,Orsu,Imo,Awo Idemiri,5.8239,6.936
+NGA.017.022,Oru East,Imo,Omuma,5.7569,6.9475
+NGA.017.023,Oru West,Imo,Mgbidi,5.7301,6.891
+NGA.017.024,Owerri North,Imo,,,
+NGA.017.025,Owerri West,Imo,Umuoguma,5.4678,6.9676
+NGA.017.026,Owerri-Municipal,Imo,,,
+NGA.017.027,Unuimo,Imo,Okwe,5.7687,7.2175
+NGA.018.001,Auyo,Jigawa,Auyo,12.3581,9.9681
+NGA.018.002,Babura,Jigawa,Babura,12.773,9.0158
+NGA.018.003,Biriniwa,Jigawa,Birinawa,12.7903,10.2348
+NGA.018.004,Birni Kudu,Jigawa,Birnin Kudu,11.4459,9.4984
+NGA.018.005,Buji,Jigawa,Buji,11.5186,9.6712
+NGA.018.006,Dutse,Jigawa,,,
+NGA.018.007,Gagarawa,Jigawa,Gagarawa,12.4074,9.5277
+NGA.018.008,Garki,Jigawa,Garki,12.4364,9.1888
+NGA.018.009,Gumel,Jigawa,Gumel,12.6279,9.3912
+NGA.018.010,Guri,Jigawa,Guri,12.7267,10.4205
+NGA.018.011,Gwaram,Jigawa,Gwaram,11.2764,9.8858
+NGA.018.012,Gwiwa,Jigawa,Gwiwa,12.78,8.3379
+NGA.018.013,Hadejia,Jigawa,Hadejia,12.4498,10.0444
+NGA.018.014,Jahun,Jigawa,Jahun,12.0741,9.6279
+NGA.018.015,Kafin Hausa,Jigawa,Kaffin-Hausa,12.2375,9.908
+NGA.018.016,Kaugama,Jigawa,Kuagama,12.4754,9.7349
+NGA.018.017,Kazaure,Jigawa,Kazaure,12.6513,8.4162
+NGA.018.018,Kiri Kasamma,Jigawa,Kiri Kasamma,12.6932,10.2551
+NGA.018.019,Kiyawa,Jigawa,Kiyawa,11.7828,9.6125
+NGA.018.020,Maigatari,Jigawa,Maigatari,12.8078,9.4617
+NGA.018.021,Malam Madori,Jigawa,Malam-Maduri,12.565,9.9573
+NGA.018.022,Miga,Jigawa,Miga,12.2393,9.7122
+NGA.018.023,Ringim,Jigawa,Ringim,12.1548,9.1619
+NGA.018.024,Roni,Jigawa,Roni,12.6571,8.2653
+NGA.018.025,Sule-Tankarkar,Jigawa,Sule Tankarka,12.669,9.2264
+NGA.018.026,Taura,Jigawa,Taura,12.2272,9.2806
+NGA.018.027,Yankwashi,Jigawa,Yankwashi,12.7428,8.54
+NGA.019.001,Birnin-Gwari,Kaduna,Birnin-Gwari,11.0154,6.7804
+NGA.019.002,Chikun,Kaduna,Chikun,10.2691,7.1084
+NGA.019.003,Giwa,Kaduna,Giwa,11.3,7.45
+NGA.019.004,Igabi,Kaduna,Igabi,10.7889,7.7749
+NGA.019.005,Ikara,Kaduna,Ikara,11.1775,8.2267
+NGA.019.006,Jaba,Kaduna,Kwoi,9.45,8.0
+NGA.019.007,Jema'a,Kaduna,Jemaa,9.4667,8.3833
+NGA.019.008,Kachia,Kaduna,Kachia,9.8667,7.95
+NGA.019.009,Kaduna North,Kaduna,,,
+NGA.019.010,Kaduna South,Kaduna,Kaduna South,10.4751,7.4196
+NGA.019.011,Kagarko,Kaduna,Kagarko,9.4833,7.6833
+NGA.019.012,Kajuru,Kaduna,Kauru,10.3192,7.6892
+NGA.019.013,Kaura,Kaduna,,,
+NGA.019.014,Kauru,Kaduna,Kajuru,10.576,8.1478
+NGA.019.015,Kubau,Kaduna,Kubau,10.7991,8.1538
+NGA.019.016,Kudan,Kaduna,Kudan,11.3069,7.7316
+NGA.019.017,Lere,Kaduna,Lere,10.387,8.5726
+NGA.019.018,Markafi,Kaduna,Makarfi,11.3701,7.8838
+NGA.019.019,Sabon-Gari,Kaduna,Sabon Gari,11.1167,7.7333
+NGA.019.020,Sanga,Kaduna,Sanga,9.3167,8.45
+NGA.019.021,Soba,Kaduna,Soba,10.9813,8.0575
+NGA.019.022,Zango-Kataf,Kaduna,Zangon Katab,9.8333,8.4
+NGA.019.023,Zaria,Kaduna,Zaria Native Area N,11.0667,7.7
+NGA.020.001,Ajingi,Kano,Ajingi,11.967,9.0368
+NGA.020.002,Albasu,Kano,Albasu,11.6752,9.1387
+NGA.020.003,Bagwai,Kano,Bagwai,12.1577,8.1358
+NGA.020.004,Bebeji,Kano,Bebeji,11.6673,8.2622
+NGA.020.005,Bichi,Kano,Bichi,12.2343,8.2412
+NGA.020.006,Bunkure,Kano,Bunkure,11.6967,8.5399
+NGA.020.007,Dala,Kano,,,
+NGA.020.008,Dambatta,Kano,Dambatta,12.433,8.5154
+NGA.020.009,Dawakin Kudu,Kano,Dawakin Kudu,11.8351,8.5976
+NGA.020.010,Dawakin Tofa,Kano,Dawakin Tofa,12.1027,8.3314
+NGA.020.011,Doguwa,Kano,Ririwai,10.7386,8.7445
+NGA.020.012,Fagge,Kano,Fagge,12.0067,8.5292
+NGA.020.013,Gabasawa,Kano,Gabasawa,12.1781,8.914
+NGA.020.014,Garko,Kano,Garko,11.6492,8.8047
+NGA.020.015,Garum Mallam,Kano,Garum Mallam,11.6838,8.3705
+NGA.020.016,Gaya,Kano,Gaya,11.8614,8.9971
+NGA.020.017,Gezawa,Kano,Gezawa,12.0339,8.7244
+NGA.020.018,Gwale,Kano,,,
+NGA.020.019,Gwarzo,Kano,Gwarzo,11.9152,7.9346
+NGA.020.020,Kabo,Kano,Kabo,11.8547,8.1699
+NGA.020.021,Kano Municipal,Kano,,,
+NGA.020.022,Karaye,Kano,Karaye,11.7821,8.0162
+NGA.020.023,Kibiya,Kano,Kibiya,11.5263,8.6623
+NGA.020.024,Kiru,Kano,Kiru,11.7003,8.1348
+NGA.020.025,Kumbotso,Kano,Kumbotso,11.888,8.5022
+NGA.020.026,Kunchi,Kano,Kunchi,12.5013,8.2718
+NGA.020.027,Kura,Kano,Kura,11.7697,8.4303
+NGA.020.028,Madobi,Kano,Madobi,11.7763,8.2883
+NGA.020.029,Makoda,Kano,Makoda,12.4187,8.4325
+NGA.020.030,Minjibir,Kano,Minjibir,12.1782,8.6592
+NGA.020.031,Nasarawa,Kano,,,
+NGA.020.032,Rano,Kano,Rano,11.5491,8.5746
+NGA.020.033,Rimin Gado,Kano,Rimin Gado,11.9639,8.2503
+NGA.020.034,Rogo,Kano,Rogo,11.5531,7.8251
+NGA.020.035,Shanono,Kano,Shanono,12.0497,7.994
+NGA.020.036,Sumaila,Kano,Sumaila,11.5276,8.9563
+NGA.020.037,Takai,Kano,Takai,11.5833,9.1167
+NGA.020.038,Tarauni,Kano,Nassarawa,11.977,8.5616
+NGA.020.039,Tofa,Kano,Tofa,12.0574,8.2731
+NGA.020.040,Tsanyawa,Kano,Tsanyawa,12.2936,7.9875
+NGA.020.041,Tudun Wada,Kano,Tudun Wada,11.2434,8.4038
+NGA.020.042,Ungogo,Kano,Ungogo,12.0905,8.4966
+NGA.020.043,Warawa,Kano,,,
+NGA.020.044,Wudil,Kano,Wudil,11.8107,8.845
+NGA.021.001,Bakori,Katsina,Bakori,11.5544,7.4243
+NGA.021.002,Batagarawa,Katsina,Batagarawa,12.9031,7.6194
+NGA.021.003,Batsari,Katsina,Batsari,12.7515,7.2447
+NGA.021.004,Baure,Katsina,Baure,12.8361,8.7464
+NGA.021.005,Bindawa,Katsina,Bindawa,12.6677,7.8094
+NGA.021.006,Charanchi,Katsina,Charanchi,12.6709,7.7319
+NGA.021.007,Dan Musa,Katsina,Dan Musa,12.2616,7.3341
+NGA.021.008,Dandume,Katsina,Dan Dume,11.4462,7.1277
+NGA.021.009,Danja,Katsina,Danja,11.3764,7.5625
+NGA.021.010,Daura,Katsina,Daura,13.0359,8.3163
+NGA.021.011,Dutsi,Katsina,Dutsi,12.8254,8.1429
+NGA.021.012,Dutsin-Ma,Katsina,Dutsin Ma,12.4517,7.498
+NGA.021.013,Faskari,Katsina,Faskari,11.7196,7.0272
+NGA.021.014,Funtua,Katsina,Funtua,11.5233,7.3081
+NGA.021.015,Ingawa,Katsina,Ingawa,12.6397,8.0503
+NGA.021.016,Jibia,Katsina,Jibiya,13.0978,7.2225
+NGA.021.017,Kafur,Katsina,Kafur,11.644,7.694
+NGA.021.018,Kaita,Katsina,Kaita,13.0806,7.7538
+NGA.021.019,Kankara,Katsina,Kankara,11.9302,7.4127
+NGA.021.020,Kankia,Katsina,Kankiya,12.5432,7.8254
+NGA.021.021,Katsina,Katsina,,,
+NGA.021.022,Kurfi,Katsina,Kurfi,12.6675,7.4846
+NGA.021.023,Kusada,Katsina,Kusada,12.4661,7.983
+NGA.021.024,Mai'adua,Katsina,Maiaduwa,13.1905,8.2117
+NGA.021.025,Malumfashi,Katsina,Malumfashi,11.7853,7.6218
+NGA.021.026,Mani,Katsina,Mani,12.8532,7.8774
+NGA.021.027,Mashi,Katsina,Mashi,12.9784,7.9529
+NGA.021.028,Matazu,Katsina,Matazu,12.2339,7.6742
+NGA.021.029,Musawa,Katsina,Musawa,12.1272,7.6698
+NGA.021.030,Rimi,Katsina,Rimi,12.8488,7.7148
+NGA.021.031,Sabuwa,Katsina,,,
+NGA.021.032,Safana,Katsina,Sandamu,12.408,7.417
+NGA.021.033,Sandamu,Katsina,Safana,12.9604,8.3621
+NGA.021.034,Zango,Katsina,Zango,13.0515,8.4876
+NGA.022.001,Aleiro,Kebbi,Aliero,12.2877,4.4712
+NGA.022.002,Arewa-Dandi,Kebbi,,,
+NGA.022.003,Argungu,Kebbi,Argungu,12.7433,4.5269
+NGA.022.004,Augie,Kebbi,Augie,12.8879,4.5998
+NGA.022.005,Bagudo,Kebbi,Bagudo,11.4033,4.2296
+NGA.022.006,Birnin Kebbi,Kebbi,,,
+NGA.022.007,Bunza,Kebbi,Bunza,12.0916,4.013
+NGA.022.008,Dandi,Kebbi,Kamba,11.8486,3.6576
+NGA.022.009,Fakai,Kebbi,Fakai,11.5048,5.1113
+NGA.022.010,Gwandu,Kebbi,Gwandu,12.4938,4.6423
+NGA.022.011,Jega,Kebbi,Jega,12.2175,4.3792
+NGA.022.012,Kalgo,Kebbi,Kalgo,12.3246,4.1981
+NGA.022.013,Koko/Besse,Kebbi,Koko,11.4215,4.5169
+NGA.022.014,Maiyama,Kebbi,Maiyama,12.0841,4.3677
+NGA.022.015,Ngaski,Kebbi,Ngaski,10.4071,4.7178
+NGA.022.016,Sakaba,Kebbi,Sakaba,11.0667,5.6
+NGA.022.017,Shanga,Kebbi,Shanga,11.2106,4.5788
+NGA.022.018,Suru,Kebbi,Suru,11.924,4.1822
+NGA.022.019,Wasagu/Danko,Kebbi,Wasagu,11.3764,5.7954
+NGA.022.020,Yauri,Kebbi,Yelwa,10.8359,4.739
+NGA.022.021,Zuru,Kebbi,Zuru,11.4241,5.2288
+NGA.023.001,Adavi,Kogi,,,
+NGA.023.002,Ajaokuta,Kogi,Ajaokuta,7.4605,6.6947
+NGA.023.003,Ankpa,Kogi,Ankpa,7.3706,7.6253
+NGA.023.004,Bassa,Kogi,Oguma,7.8981,7.0524
+NGA.023.005,Dekina,Kogi,Dekina,7.6947,7.0222
+NGA.023.006,Ibaji,Kogi,"Ofu, River",6.7914,6.9415
+NGA.023.007,Idah,Kogi,Idah,7.1065,6.7342
+NGA.023.008,Igalamela-Odolu,Kogi,Ajaka,7.1711,6.8265
+NGA.023.009,Ijumu,Kogi,,,
+NGA.023.010,Kabba/Bunu,Kogi,Kabba,7.8287,6.0731
+NGA.023.011,Kogi,Kogi,Koton Karifi,8.1,6.8
+NGA.023.012,Lokoja,Kogi,,,
+NGA.023.013,Mopa-Muro,Kogi,Mopa,8.1,5.9
+NGA.023.014,Ofu,Kogi,Gwalawo,7.2357,6.9256
+NGA.023.015,Ogori/Magongo,Kogi,Ogori,7.4588,6.1876
+NGA.023.016,Okehi,Kogi,Ogaminana,7.6004,6.2014
+NGA.023.017,Okene,Kogi,Okene,7.5456,6.2538
+NGA.023.018,Olamabolo,Kogi,Okpo,7.1844,7.5596
+NGA.023.019,Omala,Kogi,Abejukolo,7.818,7.5309
+NGA.023.020,Yagba East,Kogi,Isanlu Itedo,8.2833,5.8333
+NGA.023.021,Yagba West,Kogi,Odo Ere,8.25,5.55
+NGA.024.001,Asa,Kwara,Afon,8.3167,4.5333
+NGA.024.002,Baruten,Kwara,Kosubosu,9.5833,3.25
+NGA.024.003,Edu,Kwara,Lafiagi,8.8667,5.4167
+NGA.024.004,Ekiti,Kwara,Araromi-Opin,8.0667,5.25
+NGA.024.005,Ifelodun,Kwara,Share,8.8167,4.9833
+NGA.024.006,Ilorin East,Kwara,,,
+NGA.024.007,Ilorin South,Kwara,Fufu,8.45,4.7167
+NGA.024.008,Ilorin West,Kwara,"Moro, River",8.5667,4.5
+NGA.024.009,Irepodun,Kwara,Ilala,8.3333,4.8333
+NGA.024.010,Isin,Kwara,Isanlu Isin,8.2333,5.0833
+NGA.024.011,Kaiama,Kwara,Kaiama,9.6225,3.9481
+NGA.024.012,Moro,Kwara,,,
+NGA.024.013,Offa,Kwara,Offa,8.15,4.7167
+NGA.024.014,Oke-Ero,Kwara,Ilofa,8.1,5.15
+NGA.024.015,Oyun,Kwara,Ilemona,8.1167,4.6667
+NGA.024.016,Pategi,Kwara,Pategi,8.7333,5.75
+NGA.025.001,Agege,Lagos,Agege,6.6143,3.3244
+NGA.025.002,Ajeromi-Ifelodun,Lagos,,,
+NGA.025.003,Alimosho,Lagos,Alimosho,6.6108,3.2961
+NGA.025.004,Amuwo-Odofin,Lagos,Amuwo,6.4699,3.2958
+NGA.025.005,Apapa,Lagos,Apapa,6.4456,3.3592
+NGA.025.006,Badagry,Lagos,Badagri,6.4167,2.8833
+NGA.025.007,Epe,Lagos,Epe,6.5833,3.9833
+NGA.025.008,Eti-Osa,Lagos,,,
+NGA.025.009,Ibeju/Lekki,Lagos,Ibeju,6.487,3.8928
+NGA.025.010,Ifako-Ijaye,Lagos,Ifako,6.6439,3.3264
+NGA.025.011,Ikeja,Lagos,,,
+NGA.025.012,Ikorodu,Lagos,Ikorodu,6.6155,3.5087
+NGA.025.013,Kosofe,Lagos,,,
+NGA.025.014,Lagos Island,Lagos,,,
+NGA.025.015,Lagos Mainland,Lagos,,,
+NGA.025.016,Mushin,Lagos,Mushin,6.5263,3.3571
+NGA.025.017,Ojo,Lagos,Ojo,6.4538,3.2058
+NGA.025.018,Oshodi-Isolo,Lagos,Oshodi,6.5582,3.3466
+NGA.025.019,Shomolu,Lagos,Shomolu,6.5403,3.3717
+NGA.025.020,Surulere,Lagos,,,
+NGA.026.001,Akwanga,Nasarawa,Akwanga,8.9167,8.3833
+NGA.026.002,Awe,Nasarawa,Awe,8.1,9.1333
+NGA.026.003,Doma,Nasarawa,Doma,8.3833,8.35
+NGA.026.004,Karu,Nasarawa,,,
+NGA.026.005,Keana,Nasarawa,Keana,8.1333,8.8
+NGA.026.006,Keffi,Nasarawa,Keffi,8.8486,7.8736
+NGA.026.007,Kokona,Nasarawa,,,
+NGA.026.008,Lafia,Nasarawa,,,
+NGA.026.009,Nasarawa,Nasarawa,Nassarawa,8.5294,7.7242
+NGA.026.010,Nasarawa-Eggon,Nasarawa,Nassarawan Eggon,8.7167,8.5333
+NGA.026.011,Obi,Nasarawa,Obi,8.3667,8.7667
+NGA.026.012,Toto,Nasarawa,Toto,8.3789,7.0844
+NGA.026.013,Wamba,Nasarawa,Wamba,8.9333,8.6
+NGA.027.001,Agaie,Niger,Agaie,9.0167,6.3167
+NGA.027.002,Agwara,Niger,Agwarra,10.7041,4.5822
+NGA.027.003,Bida,Niger,Bida,9.0833,6.0167
+NGA.027.004,Borgu,Niger,New Bussa,9.8833,4.5167
+NGA.027.005,Bosso,Niger,Bosso,9.6533,6.5161
+NGA.027.006,Chanchaga,Niger,,,
+NGA.027.007,Edati,Niger,Enagi,9.1333,5.55
+NGA.027.008,Gbako,Niger,Lemu,9.4,6.0333
+NGA.027.009,Gurara,Niger,,,
+NGA.027.010,Katcha,Niger,Katcha,8.7667,6.3167
+NGA.027.011,Kontagora,Niger,Kontagora,10.3999,5.4695
+NGA.027.012,Lapai,Niger,Lapai,9.0667,6.7167
+NGA.027.013,Lavun,Niger,Kutigi,9.2,5.6
+NGA.027.014,Magama,Niger,Nasko,10.4872,4.8792
+NGA.027.015,Mariga,Niger,Mariga,10.1337,6.0248
+NGA.027.016,Mashegu,Niger,,,
+NGA.027.017,Mokwa,Niger,Mokwa,9.2833,5.05
+NGA.027.018,Muya,Niger,,,
+NGA.027.019,Paikoro,Niger,,,
+NGA.027.020,Rafi,Niger,Kagara,10.1844,6.2534
+NGA.027.021,Rijau,Niger,Rijau,11.103,5.2507
+NGA.027.022,Shiroro,Niger,Shiroro,9.9617,6.8369
+NGA.027.023,Suleja,Niger,Suleja,9.1758,7.1808
+NGA.027.024,Tafa,Niger,,,
+NGA.027.025,Wushishi,Niger,Wushishi,9.7206,6.0797
+NGA.028.001,Abeokuta North,Ogun,,,
+NGA.028.002,Abeokuta South,Ogun,,,
+NGA.028.003,Ado-Odo/Ota,Ogun,Ado Odo,6.6,2.9333
+NGA.028.004,Egbado North,Ogun,Aiyetoro,7.2333,3.0333
+NGA.028.005,Egbado South,Ogun,Ilaro,6.8865,3.0205
+NGA.028.006,Ewekoro,Ogun,Ewekoro,6.9071,3.2087
+NGA.028.007,Ifo,Ogun,Ifo,6.8144,3.1958
+NGA.028.008,Ijebu East,Ogun,Ogbere,6.7379,4.1604
+NGA.028.009,Ijebu North,Ogun,Ijebu-Igbo,6.9798,4.0033
+NGA.028.010,Ijebu North East,Ogun,,,
+NGA.028.011,Ijebu Ode,Ogun,Ijebu-Ode,6.8161,3.9159
+NGA.028.012,Ikenne,Ogun,Ikenne,6.8658,3.7152
+NGA.028.013,Imeko-Afon,Ogun,Imeko,7.45,2.85
+NGA.028.014,Ipokia,Ogun,Ipokia,6.5333,2.85
+NGA.028.015,Obafemi-Owode,Ogun,Owode,6.9486,3.5051
+NGA.028.016,Odeda,Ogun,Odeda,7.2333,3.5333
+NGA.028.017,Odogbolu,Ogun,Odogbolu,6.8365,3.7641
+NGA.028.018,Ogun waterside,Ogun,Abigi,6.4812,4.3967
+NGA.028.019,Remo North,Ogun,Isara,6.9928,3.6819
+NGA.028.020,Shagamu,Ogun,Shagamu,6.8432,3.6478
+NGA.029.001,Akoko North East,Ondo,Ikare,7.5167,5.75
+NGA.029.002,Akoko North West,Ondo,Oke Agbe,7.6448,5.7615
+NGA.029.003,Akoko South East,Ondo,Isua,7.4378,5.8987
+NGA.029.004,Akoko South West,Ondo,Oka,7.4477,5.6204
+NGA.029.005,Akure North,Ondo,Iju,7.3938,5.2633
+NGA.029.006,Akure South,Ondo,,,
+NGA.029.007,Ese-Odo,Ondo,Igbekebo,6.3546,4.8627
+NGA.029.008,Idanre,Ondo,,,
+NGA.029.009,Ifedore,Ondo,Igbara-Oke,7.4109,5.0615
+NGA.029.010,Ilaje,Ondo,Igbokoda,6.3496,4.8033
+NGA.029.011,Ile-Oluji-Okeigbo,Ondo,Ile Oluji,7.2167,4.8667
+NGA.029.012,Irele,Ondo,Irele,6.4869,4.87
+NGA.029.013,Odigbo,Ondo,Ore,6.7457,4.8775
+NGA.029.014,Okitipupa,Ondo,Okitipupa,6.5047,4.7839
+NGA.029.015,Ondo East,Ondo,Owena,7.1954,5.0217
+NGA.029.016,Ondo West,Ondo,Ondo,7.1,4.8333
+NGA.029.017,Ose,Ondo,Ifon,6.9241,5.776
+NGA.029.018,Owo,Ondo,Owo,7.1962,5.5868
+NGA.030.001,Aiyedade,Osun,Gbongan,7.4667,4.35
+NGA.030.002,Aiyedire,Osun,Ile Igbo,7.6167,4.25
+NGA.030.003,Atakumosa East,Osun,Iperindo,7.5,4.8167
+NGA.030.004,Atakumosa West,Osun,Osu,7.5833,4.6167
+NGA.030.005,Boluwaduro,Osun,Otan Aiyegbaju,7.95,4.8
+NGA.030.006,Boripe,Osun,Iragbiji,7.9,4.6833
+NGA.030.007,Ede North,Osun,Ede,7.7333,4.4333
+NGA.030.008,Ede South,Osun,,,
+NGA.030.009,Egbedore,Osun,,,
+NGA.030.010,Ejigbo,Osun,Ejigbo,7.9,4.3167
+NGA.030.011,Ife Central,Osun,,,
+NGA.030.012,Ife East,Osun,Ile-Ife,7.4667,4.5667
+NGA.030.013,Ife North,Osun,Ipetumodu,7.5167,4.45
+NGA.030.014,Ife South,Osun,Ifetedo,7.1833,4.7
+NGA.030.015,Ifedayo,Osun,Oke Ila,7.95,4.9833
+NGA.030.016,Ifelodun,Osun,Ikirun,7.9167,4.6667
+NGA.030.017,Ila,Osun,Ila Orangun,8.0167,4.9
+NGA.030.018,Ilesha East,Osun,Ilesha,7.6167,4.7333
+NGA.030.019,Ilesha West,Osun,,,
+NGA.030.020,Irepodun,Osun,Ilobu,7.8333,4.4833
+NGA.030.021,Irewole,Osun,,,
+NGA.030.022,Isokan,Osun,Ikire,7.35,4.1833
+NGA.030.023,Iwo,Osun,Iwo,7.6333,4.1833
+NGA.030.024,Obokun,Osun,Ibokun,7.7833,4.7167
+NGA.030.025,Odo-Otin,Osun,Okuku Railway Stati,8.0333,4.6833
+NGA.030.026,Ola-oluwa,Osun,Ibode-Osi,7.75,4.2333
+NGA.030.027,Olorunda,Osun,,,
+NGA.030.028,Oriade,Osun,Ijebu Ijesha,7.6833,4.8167
+NGA.030.029,Orolu,Osun,Ifon,7.8667,4.4833
+NGA.030.030,Osogbo,Osun,,,
+NGA.031.001,Afijio,Oyo,Jobele,7.7667,3.9167
+NGA.031.002,Akinyele,Oyo,Moniya,7.5283,3.9119
+NGA.031.003,Atiba,Oyo,Ofe,8.1333,3.9167
+NGA.031.004,Atigbo,Oyo,Tede,8.55,3.45
+NGA.031.005,Egbeda,Oyo,Egbeda,7.3667,4.05
+NGA.031.006,Ibadan North,Oyo,,,
+NGA.031.007,Ibadan North East,Oyo,,,
+NGA.031.008,Ibadan North West,Oyo,,,
+NGA.031.009,Ibadan South East,Oyo,,,
+NGA.031.010,Ibadan South West,Oyo,,,
+NGA.031.011,Ibarapa Central,Oyo,Igbo Ora,7.4333,3.2833
+NGA.031.012,Ibarapa East,Oyo,Eruwa,7.5333,3.4167
+NGA.031.013,Ibarapa North,Oyo,Aiyete,7.55,3.2167
+NGA.031.014,Ido,Oyo,,,
+NGA.031.015,Irepo,Oyo,Kishi,9.0833,3.85
+NGA.031.016,Iseyin,Oyo,Iseyin,7.9667,3.6
+NGA.031.017,Itesiwaju,Oyo,Otu,8.2,3.4167
+NGA.031.018,Iwajowa,Oyo,Iwere Ile,8.0,3.0833
+NGA.031.019,Kajola,Oyo,Kajola,8.0833,3.3333
+NGA.031.020,Lagelu,Oyo,,,
+NGA.031.021,Ogbomosho North,Oyo,Ogbomoso,8.1333,4.2667
+NGA.031.022,Ogbomosho South,Oyo,,,
+NGA.031.023,Ogo Oluwa,Oyo,Arowomole,8.05,4.2
+NGA.031.024,Olorunsogo,Oyo,Igbeti,8.75,4.1333
+NGA.031.025,Oluyole,Oyo,Idi Ayunre,7.2333,3.8667
+NGA.031.026,Ona-Ara,Oyo,Akanran,7.2833,4.0333
+NGA.031.027,Orelope,Oyo,Igboho,8.8333,3.75
+NGA.031.028,Ori Ire,Oyo,Ikoyi,8.25,4.1667
+NGA.031.029,Oyo East,Oyo,Oyo,7.85,3.9333
+NGA.031.030,Oyo West,Oyo,,,
+NGA.031.031,Saki East,Oyo,Ago-Amodu,8.6167,3.6167
+NGA.031.032,Saki West,Oyo,Saki,8.6667,3.3833
+NGA.031.033,Surulere,Oyo,Iresa,8.0833,4.4
+NGA.032.001,Barikin Ladi,Plateau,Barikin Ladi,9.5333,8.9
+NGA.032.002,Bassa,Plateau,Bassa,9.9333,8.7333
+NGA.032.003,Bokkos,Plateau,Bokkos,9.3,9.0
+NGA.032.004,Jos East,Plateau,,,
+NGA.032.005,Jos North,Plateau,,,
+NGA.032.006,Jos South,Plateau,Bukuru,9.8,8.8667
+NGA.032.007,Kanam,Plateau,Dengi,9.3667,9.95
+NGA.032.008,Kanke,Plateau,,,
+NGA.032.009,Langtang North,Plateau,Langtang,9.1333,9.7833
+NGA.032.010,Langtang South,Plateau,,,
+NGA.032.011,Mangu,Plateau,Mongu,9.5167,9.1
+NGA.032.012,Mikang,Plateau,,,
+NGA.032.013,Pankshin,Plateau,Pankshin,9.3333,9.45
+NGA.032.014,Qua'an Pan,Plateau,,,
+NGA.032.015,Riyom,Plateau,Riyom,9.6333,8.7667
+NGA.032.016,Shendam,Plateau,Shendam,8.8833,9.5333
+NGA.032.017,Wase,Plateau,Wase,9.1,9.9667
+NGA.033.001,Abua/Odual,Rivers,Abua,4.8568,6.6442
+NGA.033.002,Ahoada East,Rivers,Ahoada,5.074,6.6535
+NGA.033.003,Ahoada West,Rivers,Akinima,5.0858,6.4709
+NGA.033.004,Akuku Toru,Rivers,Abonnema,4.7084,6.7931
+NGA.033.005,Andoni,Rivers,Ngo,4.4833,7.4146
+NGA.033.006,Asari-Toru,Rivers,,,
+NGA.033.007,Bonny,Rivers,,,
+NGA.033.008,Degema,Rivers,Degema,4.7461,6.7677
+NGA.033.009,Eleme,Rivers,Ogali,4.786,7.1269
+NGA.033.010,Emohua,Rivers,Emohua,4.8816,6.8625
+NGA.033.011,Etche,Rivers,Okehi,5.1361,7.1357
+NGA.033.012,Gokana,Rivers,Kpor,4.6538,7.284
+NGA.033.013,Ikwerre,Rivers,Isiokpo,5.0014,6.8741
+NGA.033.014,Khana,Rivers,Bori,4.6737,7.362
+NGA.033.015,Obia/Akpor,Rivers,Obia,4.8393,7.0412
+NGA.033.016,Ogba/Egbema/Ndoni,Rivers,Omoku,5.3435,6.6532
+NGA.033.017,Ogu/Bolo,Rivers,Ogu,4.7306,7.1967
+NGA.033.018,Okrika,Rivers,Okrika,4.7416,7.0849
+NGA.033.019,Omumma,Rivers,Eberi,5.0907,7.2348
+NGA.033.020,Opobo/Nkoro,Rivers,Nkoro,4.5456,7.4612
+NGA.033.021,Oyigbo,Rivers,Obigbo,4.8754,7.1488
+NGA.033.022,Port-Harcourt,Rivers,,,
+NGA.033.023,Tai,Rivers,Okoloma-Tai,4.7661,7.28
+NGA.034.001,Binji,Sokoto,Binji,13.2228,4.9096
+NGA.034.002,Bodinga,Sokoto,Bodinga,12.8761,5.1719
+NGA.034.003,Dange-Shuni,Sokoto,Dange,12.8513,5.347
+NGA.034.004,Gada,Sokoto,Gada,13.7556,5.6614
+NGA.034.005,Gwadabawa,Sokoto,Gwadabawa,13.3561,5.2366
+NGA.034.006,Goronyo,Sokoto,Goronyo,13.4423,5.6763
+NGA.034.007,Gudu,Sokoto,Balle,13.4686,4.679
+NGA.034.008,Illela,Sokoto,Illela,13.7292,5.2975
+NGA.034.009,Isa,Sokoto,Isa,13.2003,6.4071
+NGA.034.010,Kebbe,Sokoto,Kebbe,12.1288,4.7351
+NGA.034.011,Kware,Sokoto,Kware,13.213,5.2632
+NGA.034.012,Rabah,Sokoto,Rabah,13.1213,5.5074
+NGA.034.013,Sabon Birni,Sokoto,Sabon Birni,13.561,6.325
+NGA.034.014,Shagari,Sokoto,Shagari,12.6275,4.9936
+NGA.034.015,Silame,Sokoto,Silame,13.0372,4.8439
+NGA.034.016,Sokoto North,Sokoto,Sokoto,13.0609,5.239
+NGA.034.017,Sokoto South,Sokoto,,,
+NGA.034.018,Tambuwal,Sokoto,Tambuwal,12.4039,4.6469
+NGA.034.019,Tangaza,Sokoto,Tangaza,13.3653,4.9373
+NGA.034.020,Tureta,Sokoto,Tureta,12.5914,5.5443
+NGA.034.021,Wamako,Sokoto,Wamako,13.0287,5.1053
+NGA.034.022,Wurno,Sokoto,Wurno,13.2878,5.4233
+NGA.034.023,Yabo,Sokoto,Yabo,12.7217,5.0156
+NGA.035.001,Ardo-Kola,Taraba,,,
+NGA.035.002,Bali,Taraba,Bali,7.8667,10.9667
+NGA.035.003,Donga,Taraba,Donga,7.7167,10.05
+NGA.035.004,Gashaka,Taraba,Serti,7.5,11.3667
+NGA.035.005,Gassol,Taraba,Mutum Biyu,8.6333,10.7667
+NGA.035.006,Ibi,Taraba,Ibi,8.1833,9.75
+NGA.035.007,Jalingo,Taraba,,,
+NGA.035.008,Karim-Lamido,Taraba,Dani,9.4167,10.85
+NGA.035.009,Kurmi,Taraba,Baissa,7.25,10.6167
+NGA.035.010,Lau,Taraba,Lau,9.2167,11.2833
+NGA.035.011,Sardauna,Taraba,Gembu,6.7,11.2667
+NGA.035.012,Takum,Taraba,Takum,7.2667,9.9833
+NGA.035.013,Ussa,Taraba,Lissam,7.1833,10.0333
+NGA.035.014,Wukari,Taraba,Wukari,7.85,9.7833
+NGA.035.015,Yorro,Taraba,Yorro,8.7167,11.6167
+NGA.035.016,Zing,Taraba,Zing,8.9,11.7
+NGA.036.001,Bade,Yobe,Gashua,12.871,11.0482
+NGA.036.002,Bursari,Yobe,Dapchi,12.4904,11.4944
+NGA.036.003,Damaturu,Yobe,,,
+NGA.036.004,Fika,Yobe,Fika,11.2834,11.308
+NGA.036.005,Fune,Yobe,Funi,11.6678,11.5369
+NGA.036.006,Geidam,Yobe,Geidam,12.897,11.9304
+NGA.036.007,Gujba,Yobe,Gujba,11.5032,11.9367
+NGA.036.008,Gulani,Yobe,Gulani,10.7239,11.6897
+NGA.036.009,Jakusko,Yobe,Jakusko,12.3691,10.7731
+NGA.036.010,Karasuwa,Yobe,Karasua,12.9621,10.5611
+NGA.036.011,Machina,Yobe,Machina,13.1364,10.0492
+NGA.036.012,Nangere,Yobe,Nangere,11.864,11.0698
+NGA.036.013,Nguru,Yobe,Nguru,12.8791,10.4526
+NGA.036.014,Potiskum,Yobe,Potiskum,11.7091,11.0694
+NGA.036.015,Tarmua,Yobe,Babban Gida,12.1076,11.7539
+NGA.036.016,Yunusari,Yobe,,,
+NGA.036.017,Yusufari,Yobe,Yusufari,13.0683,11.1758
+NGA.037.001,Anka,Zamfara,Anka,12.1138,5.9243
+NGA.037.002,Bakura,Zamfara,Bakura,12.7105,5.8749
+NGA.037.003,Birnin Magaji,Zamfara,Birni Mogaji,12.5436,6.8113
+NGA.037.004,Bukkuyum,Zamfara,Bukkuyum,12.1377,5.4665
+NGA.037.005,Bungudu,Zamfara,Bungudu,12.2672,6.5475
+NGA.037.006,Gummi,Zamfara,Gummi,12.1436,5.1081
+NGA.037.007,Gusau,Zamfara,,,
+NGA.037.008,Kaura Namoda,Zamfara,Kaura Namoda,12.5898,6.5779
+NGA.037.009,Maradun,Zamfara,Maradun,12.5657,6.244
+NGA.037.010,Maru,Zamfara,Maru,12.3342,6.4057
+NGA.037.011,Shinkafi,Zamfara,Shinkafi,13.0753,6.5105
+NGA.037.012,Talata Mafara,Zamfara,Talata Mafara,12.5732,6.0597
+NGA.037.013,Tsafe,Zamfara,Chafe,11.9553,6.9223
+NGA.037.014,Zurmi,Zamfara,Zurmi,12.7776,6.7834
