@@ -1,0 +1,127 @@
+1. INSIDE SPIELBERGER'S MAP WINDOW (Zaria-Bauchi), 1 km cells
+status               fly-free or ground-sprayed by 1976  helicopter 1971-76  still infested 1976
+cells                                           65557.0             15483.0              49032.0
+crop1985                                           49.4                37.7                 46.2
+crop1990                                           49.4                37.6                 46.2
+crop1995                                           49.5                37.6                 46.4
+crop2000                                           49.5                37.9                 47.4
+crop2010                                           50.0                39.3                 48.7
+crop2022                                           49.7                36.0                 44.5
+woody1985                                           8.9                48.2                 39.2
+woody2022                                           8.9                50.2                 42.9
+built2022                                           2.4                 0.4                  0.8
+pop/km2 2020                                      461.5                98.9                141.9
+pop/km2 1950 (HYDE)                                77.9                23.5                 27.6
+cattle/km2                                         33.8                29.6                 34.4
+rain                                              918.7              1243.9               1220.5
+in large reserve %                                  7.4                24.7                 15.4
+events/100k                                        12.0                10.3                 42.7
+abductions/100k                                     4.0                 4.3                 13.3
+
+2. GROUND-SPRAYED AREAS OF THE NORTH-EAST BY SPRAYING YEAR, with the unsprayed land within 20 km of them
+grp                  sprayed 1956-64  sprayed 1965-67  sprayed 1968-70  unsprayed, within 20 km
+cells                         9617.0          10728.0          14509.0                  48937.0
+crop1985                        56.8             36.3             39.8                     48.3
+crop1990                        57.0             36.3             39.9                     48.5
+crop1995                        57.2             36.5             40.1                     48.7
+crop2000                        58.0             37.6             41.3                     49.8
+crop2010                        59.3             40.2             43.7                     51.7
+crop2022                        58.2             35.9             46.9                     52.3
+woody1985                        3.9             16.2              6.1                      5.5
+woody2022                        6.6             26.7              5.1                      9.3
+built2022                        0.6              0.8              0.8                      0.6
+pop/km2 2020                   158.4            159.4             89.1                    142.8
+pop/km2 1950 (HYDE)             29.9             24.7             18.3                     25.3
+cattle/km2                      37.5             31.4             26.9                     36.0
+rain                           723.0            839.1            891.7                    721.5
+in large reserve %               2.8              2.2              8.1                      7.0
+events/100k                     13.4             24.8             30.7                     17.0
+abductions/100k                  1.7              2.1              4.4                      1.1
+  ground-sprayed cells: crop1985 on year sprayed (rain, latitude, 1950 density held fixed; clustered by the 16 areas): -0.0387 (0.0148)
+  ground-sprayed cells: crop2022 on year sprayed (rain, latitude, 1950 density held fixed; clustered by the 16 areas): -0.0203 (0.0161)
+  ground-sprayed cells: woody1985 on year sprayed (rain, latitude, 1950 density held fixed; clustered by the 16 areas): -0.0083 (0.0066)
+
+3. THE EDGE BETWEEN HELICOPTER BLOCKS AND LAND STILL INFESTED IN 1976
+   cells within 15 km of the edge; negative distance = inside a helicopter block; 2 km left out each side for tracing error
+             cells  crop1985  crop2000  crop2022  woody1985  pop/km2 2020  hyde1950    rain  events/100k  abd/100k
+bin                                                                                                               
+(-15, -10]  1785.0      26.5      26.9      25.3       61.1          89.9      20.8  1342.3         20.8       8.2
+(-10, -5]   1896.0      30.5      31.3      27.4       59.9          86.0      20.3  1348.4         19.0       5.8
+(-5, -2]    1282.0      31.8      32.7      28.2       57.3          96.2      22.0  1348.7         24.1      14.5
+(-2, 0]      719.0      28.6      29.4      25.1       60.4         103.2      22.4  1349.2         32.1      14.4
+(0, 2]       743.0      29.3      30.1      26.2       59.0         111.0      23.1  1346.9         92.4      50.5
+(2, 5]      1470.0      29.5      30.4      27.1       57.4         109.8      24.1  1342.1         30.2      13.3
+(5, 10]     2463.0      35.1      36.2      34.7       50.8         128.0      25.8  1333.7         61.2      24.9
+(10, 15]    2602.0      41.0      42.1      41.7       45.2         126.0      28.7  1312.6         28.0      13.4
+  rain       jump going into the helicopter block   -3.626 (10.938)   mean on the infested side 1327.191   n=11498
+  elev       jump going into the helicopter block  -22.689 (17.890)   mean on the infested side  661.936   n=11498
+  lh50       jump going into the helicopter block   -0.063 (0.130)   mean on the infested side    3.178   n=11498
+  d_river    jump going into the helicopter block   -4.025 (1.198)   mean on the infested side    7.243   n=11498
+  d_town     jump going into the helicopter block   -0.998 (2.110)   mean on the infested side   26.795   n=11498
+  crop1985   jump going into the helicopter block   +0.097 (0.046)   mean on the infested side    0.362   n=11498
+  crop1990   jump going into the helicopter block   +0.097 (0.046)   mean on the infested side    0.362   n=11498
+  crop1995   jump going into the helicopter block   +0.097 (0.046)   mean on the infested side    0.363   n=11498
+  crop2000   jump going into the helicopter block   +0.100 (0.046)   mean on the infested side    0.372   n=11498
+  crop2010   jump going into the helicopter block   +0.100 (0.047)   mean on the infested side    0.383   n=11498
+  crop2022   jump going into the helicopter block   +0.091 (0.048)   mean on the infested side    0.358   n=11498
+  woody1985  jump going into the helicopter block   -0.065 (0.064)   mean on the infested side    0.501   n=11498
+  woody2022  jump going into the helicopter block   -0.058 (0.065)   mean on the infested side    0.512   n=11498
+  lpop       jump going into the helicopter block   -0.037 (0.177)   mean on the infested side    4.189   n=11498
+  cattle     jump going into the helicopter block   -0.047 (1.363)   mean on the infested side   31.024   n=11498
+  in_big     jump going into the helicopter block   +0.062 (0.061)   mean on the infested side    0.062   n=11498
+   violence 2011-2025 at the same edge (Poisson, exposure 2020 population, state fixed effects, clustered by 25 km square)
+   rate ratio = helicopter side over infested side at the edge; then the same with simple means within 10 km and no slope
+     2 km left out    ev      local linear 0.32 [0.06-1.60]   means within 10 km, with controls 0.36 [0.15-0.84]   events 359 in 83 cells with any (of 11498), 39 squares
+     2 km left out    ev_p    local linear 0.24 [0.10-0.57]   means within 10 km, with controls 0.31 [0.15-0.66]   events 164 in 66 cells with any (of 11498), 39 squares
+     2 km left out    abd     local linear 0.50 [0.08-3.23]   means within 10 km, with controls 0.35 [0.12-1.00]   events 155 in 51 cells with any (of 11498), 39 squares
+     2 km left out    bandit  local linear 0.31 [0.06-1.69]   means within 10 km, with controls 0.35 [0.15-0.82]   events 346 in 80 cells with any (of 11498), 39 squares
+     nothing left out ev      local linear 0.30 [0.11-0.86]   means within 10 km, with controls 0.32 [0.16-0.64]   events 443 in 94 cells with any (of 12960), 39 squares
+     nothing left out ev_p    local linear 0.50 [0.20-1.26]   means within 10 km, with controls 0.42 [0.27-0.66]   events 202 in 75 cells with any (of 12960), 39 squares
+     nothing left out abd     local linear 0.35 [0.12-1.01]   means within 10 km, with controls 0.29 [0.13-0.69]   events 199 in 58 cells with any (of 12960), 39 squares
+     nothing left out bandit  local linear 0.28 [0.09-0.81]   means within 10 km, with controls 0.30 [0.15-0.62]   events 423 in 91 cells with any (of 12960), 39 squares
+     5 km left out    ev      local linear 0.05 [0.00-0.48]   means within 10 km, with controls 0.28 [0.11-0.74]   events 293 in 63 cells with any (of 8746), 39 squares
+     5 km left out    ev_p    local linear 0.13 [0.02-0.76]   means within 10 km, with controls 0.32 [0.10-1.02]   events 124 in 47 cells with any (of 8746), 39 squares
+     5 km left out    abd     local linear 0.04 [0.00-0.68]   means within 10 km, with controls 0.17 [0.06-0.49]   events 122 in 39 cells with any (of 8746), 39 squares
+     5 km left out    bandit  local linear 0.04 [0.00-0.39]   means within 10 km, with controls 0.26 [0.10-0.67]   events 282 in 61 cells with any (of 8746), 39 squares
+   events by helicopter block (within 15 km of the edge): inside / infested side, per 100,000
+     helicopter 1975-76 (south of Kaduna)   inside  45.5 ( 74 events, 2969 cells)   infested side  92.8 (272 events, 4237 cells)
+     helicopter 1974-75 (west of Bauchi)    inside   3.7 (  2 events, 617 cells)   infested side   0.0 (  0 events, 559 cells)
+     helicopter 1971-72                     inside   1.1 (  1 events, 760 cells)   infested side   2.6 (  5 events, 1083 cells)
+     helicopter 1971 (Anchau)               inside   0.0 (  0 events, 343 cells)   infested side   1.9 (  3 events, 656 cells)
+
+4. CHANGE IN CROPLAND 1985-2022 in the window (5 km blocks; state fixed effects; clustered by 25 km square)
+  crop1985 [controls]: helicopter-sprayed against still infested -0.066 (0.031); fly-free against still infested -0.118 (0.022)  n=5205
+  dcrop    [controls]: helicopter-sprayed against still infested -0.003 (0.019); fly-free against still infested +0.012 (0.017)  n=5205
+  dcrop    [with 1985 level]: helicopter-sprayed against still infested -0.009 (0.018); fly-free against still infested +0.001 (0.017)  n=5205
+
+5. VIOLENCE 2011-2025 ON 5 km BLOCKS (Poisson, exposure = 2020 population, state fixed effects, clustered by 25 km square)
+   rate ratios; controls: rainfall, elevation, ruggedness, 1950 density, distance to river, town, road
+  a. inside the window, against helicopter-sprayed blocks (5205 blocks: {'free': 2628, 'inf76': 1954, 'heli': 623})
+     ev      still infested 1976 2.59 [1.29-5.21]   fly-free by 1976 1.54 [0.71-3.32]   events 5568
+     ev      same with LGA fixed effects: still infested 1976 1.98 [0.46-8.44]
+     ev_p    still infested 1976 1.72 [0.95-3.08]   fly-free by 1976 1.48 [0.77-2.84]   events 2659
+     ev_p    same with LGA fixed effects: still infested 1976 1.23 [0.30-5.07]
+     abd     still infested 1976 2.04 [0.96-4.33]   fly-free by 1976 1.12 [0.46-2.73]   events 1824
+     abd     same with LGA fixed effects: still infested 1976 2.18 [0.68-7.02]
+     bandit  still infested 1976 2.66 [1.30-5.43]   fly-free by 1976 1.56 [0.71-3.46]   events 4931
+     bandit  same with LGA fixed effects: still infested 1976 2.08 [0.00-7981287898.35]
+  b. the whole north, Bourn's (1983) classes of fly belt against land never in a belt, with and without distance to a large reserve
+     blocks by class: {'none': 22488, 'cleared': 2211, 'vanished': 2141, 'extant': 1971}
+     share of each class inside or within 5 km of a large reserve: {'cleared': 23.7, 'extant': 51.4, 'none': 16.4, 'vanished': 27.2}
+     ev      extant in 1980: 1.92 [1.26-2.92] | with reserve bands 1.65 [1.07-2.56] | and tree cover 1.68 [1.08-2.62]
+             cleared: 0.74 [0.55-0.98] | 0.67 [0.51-0.89]      vanished: 1.02 [0.51-2.02] | 1.04 [0.55-1.96]
+             0-5 km from a large reserve: without fly classes 2.19 [1.55-3.11] | with 2.13 [1.52-2.99]
+     abd     extant in 1980: 1.77 [1.15-2.72] | with reserve bands 1.51 [0.98-2.33] | and tree cover 1.55 [1.00-2.40]
+             cleared: 0.79 [0.57-1.08] | 0.67 [0.47-0.94]      vanished: 0.93 [0.47-1.84] | 0.99 [0.54-1.84]
+             0-5 km from a large reserve: without fly classes 2.57 [1.76-3.75] | with 2.50 [1.74-3.60]
+     bandit  extant in 1980: 1.69 [1.09-2.62] | with reserve bands 1.47 [0.94-2.28] | and tree cover 1.49 [0.95-2.32]
+             cleared: 1.08 [0.76-1.53] | 0.89 [0.61-1.31]      vanished: 1.02 [0.50-2.09] | 1.07 [0.56-2.04]
+             0-5 km from a large reserve: without fly classes 2.52 [1.77-3.60] | with 2.42 [1.71-3.41]
+     jih     extant in 1980: 1.78 [0.55-5.76] | with reserve bands 1.32 [0.40-4.29] | and tree cover 1.51 [0.39-5.82]
+             cleared: 0.54 [0.34-0.87] | 0.55 [0.35-0.87]      vanished: 0.54 [0.19-1.50] | 0.75 [0.24-2.35]
+             0-5 km from a large reserve: without fly classes 2.95 [1.67-5.22] | with 2.90 [1.65-5.09]
+  c. by period, extant-in-1980 belts against land never in a belt (reserve bands held fixed)
+     2011-15  extant 1.38 [0.66-2.87]   cleared 0.69 [0.46-1.04]   events 2556
+     2016-19  extant 1.69 [0.88-3.24]   cleared 0.64 [0.45-0.93]   events 2600
+     2020-22  extant 1.95 [1.11-3.44]   cleared 0.75 [0.52-1.08]   events 5862
+     2023-25  extant 1.37 [0.92-2.04]   cleared 0.62 [0.43-0.88]   events 9950

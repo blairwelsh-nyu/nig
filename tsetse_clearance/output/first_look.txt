@@ -1,0 +1,80 @@
+TSETSE CLEARANCE, DEVELOPMENT AND VIOLENCE: FIRST LOOK (13 December 2026)
+
+VERDICT. Development version: NOT YET. The idea is new, but every outcome I can reach starts after the spraying
+ended, so nothing here can show that clearance caused anything. It becomes a project only with a measure of
+farms or settlement from before 1971. Violence version: PARTIAL. Violence is concentrated in fly country that
+was never cleared, and this is not just the reserves finding again, but the one sharp comparison (the edge of
+the helicopter blocks) rests on a single block south of Kaduna.
+
+WHAT WAS DONE
+The dated spraying maps traced for the dropped fly project (16 ground-sprayed areas in the north-east, 1955-70;
+8 helicopter blocks around Zaria, Bauchi and south of Kaduna, 1971-76; land still infested in 1976; Bourn's 1983
+belt classes) were laid over a 1 km grid with: cropland, woodland and built-up land in 1985, 1990, 1995, 2000,
+2010 and 2022 (GLC_FCS30D, from Landsat); population 2000-2020; cattle 2020; the reserve layer and the 2011-2025
+violence events built for reserves_sanctuaries. The built-up series that starts in 1975 (GHSL) could not be
+fetched: its host is not allowed in this session.
+
+WHAT THE LITERATURE CHECK FOUND (searches only; most pages could not be opened, see data/SOURCES.md)
+- No study uses dated maps of a tsetse campaign in a before-and-after or staggered design, in any country.
+  Alsan (2015) used climate suitability and named campaign evidence as the missing piece.
+- No study links clearance to geocoded violence.
+- No one appears to have digitised the Nigerian campaign maps. The FAO atlas for Nigeria (2020) holds fly records
+  from 1990 on, not control operations.
+- The standing objection is Bourn's (1983 thesis; Bourn and others 2001): he compared one area inside and one
+  outside the eradication zone and found the same rate of land-use change, and argues that farmers cleared the
+  fly by clearing the bush, campaign or no campaign. Studies in Zimbabwe are split.
+- Nearest published design: Kazianga, Masters and McMillan (2014) on river-blindness control in Burkina Faso.
+
+DEVELOPMENT: WHAT THE GRID SHOWS
+1. Around Zaria and Bauchi, helicopter-sprayed land and land still infested in 1976 look alike today: 99 and 142
+   people per km2, 30 and 34 cattle per km2, cropland 38% and 46% in 1985. Land already free of fly by 1976 is
+   a different country (462 people per km2, 9% woodland).
+2. At the edge between helicopter blocks and land still infested in 1976 (cells within 15 km, state fixed
+   effects), rainfall, height, 1950 density, population today and cattle do not jump. Cropland is 10 points
+   higher just inside the sprayed blocks (se 5), in 1985 and in every later year alike. The blocks also sit
+   4 km closer to rivers, so the two sides are not perfectly matched.
+3. Change in cropland 1985-2022 is the same in sprayed and still-infested land (-0.3 points, se 1.9).
+4. In the north-east, areas ground-sprayed earlier had more cropland in 1985 (3.9 points per year earlier,
+   se 1.5, holding rainfall, latitude and 1950 density fixed). Sixteen areas, and the programme moved from the
+   settled north to the empty south, so this cannot be told apart from where it started.
+5. The land-cover series is a weak witness. It shows cropland in the window flat at 47% from 1985 to 2022, which
+   is not believable for northern Nigeria; its early years look like the recent map carried backwards. Points 2
+   and 3 are therefore close to a comparison of today's land cover, not of 1985.
+Reading: nothing contradicts Bourn. By the time any satellite series starts, sprayed and unsprayed land are
+already alike or already different, and the data cannot say which came first.
+
+VIOLENCE: WHAT THE GRID SHOWS (2011-2025, per person, 5 km blocks, state fixed effects and controls)
+6. Across the north, belts still infested in 1980 have 1.9 times the events of land never in a belt (95% interval
+   1.3-2.9). Half of that land lies in or within 5 km of a large reserve, against 16% elsewhere. Holding
+   distance to a reserve fixed the ratio is 1.65 (1.07-2.56), and adding tree cover does not move it. The
+   reserve result is untouched by the fly classes (2.19 before, 2.13 after). So the two are separate patterns.
+7. Belts the programme cleared have fewer events than land never in a belt: 0.67 (0.51-0.89).
+8. The gap for never-cleared belts is there in every period and largest in 2020-22 (1.95).
+9. Inside the Zaria-Bauchi window, land still infested in 1976 has 2.6 times the events of helicopter-sprayed
+   land (1.3-5.2); with LGA fixed effects 2.0, interval far too wide to say anything (0.5-8.4).
+10. At the edge of the helicopter blocks the sprayed side has about a third of the events of the infested side
+   (0.36, 0.15-0.84, within 10 km with controls), while population, cattle and woodland do not jump. But 346 of
+   the 357 events near an edge belong to one block, south of Kaduna (sprayed 1975-76): 46 events per 100,000
+   inside, 93 outside. The other blocks have almost no events on either side. This is one case, not a test.
+Reading: the earlier fly work found this at LGA level; the grid confirms it and shows it is not the reserves
+pattern under another name. It is still a description. The fly survived where people were few and bush thick,
+and the land marked infested in 1976 was mostly sprayed in 1976-78, so "never cleared" is not what that map shows.
+
+WHAT WOULD MAKE EITHER VERSION A PROJECT
+The missing piece is a picture of the land before spraying. Candidates, none examined:
+- US reconnaissance photographs (Corona, 1960-72), declassified and sold cheaply by the US Geological Survey.
+  They predate the helicopter blocks and the late ground areas, and show fields and compounds at a few metres.
+  This is the option closest in kind to the campaign maps: new, hand-built and not used by anyone on this.
+- The 1:50,000 map series of the 1960s (from air photos of about 1958-66), which marks every hamlet.
+- Village and district populations in the 1952 and 1963 censuses.
+- Bourn's thesis, chapter 5, and the Reading study by Putt and others (1980), both of which used 1970s air
+  photos around Lafia and Azare. Neither could be opened from here.
+- The dates of ground spraying in blocks B and C in 1970-78, still missing.
+With a before-picture, the helicopter blocks give a real design: eight blocks sprayed in six successive dry
+seasons, with unsprayed land beside each. Violence would then be a late outcome of the same design, not a
+separate project.
+
+NOT DONE
+No Corona scene was looked at, so I do not know the coverage over Zaria and Bauchi. The 1975 built-up series
+was not tested. Survey outcomes (DHS) were not redone; the earlier fly work found too few births near the
+dated areas.

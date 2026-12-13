@@ -1,0 +1,21 @@
+# Sources
+
+Nothing raw is stored here. Violence events (ACLED) and all rasters stay outside the repo.
+
+- Spraying maps: `tsetse/data/derived/*.geojson` on branch `claude/sleepy-pasteur-g7ivtc` (traced from Davies 1964, 1971;
+  Spielberger et al. 1977; Na'isa 1979; Bourn 1983). Cattle: the GLW4 2020 clip in the same branch.
+- Land cover 1985-2022: GLC_FCS30D v1.1 (Zhang et al.), Zenodo record 15063683, tiles E5N10, E5N15, E10N10, E10N15
+  read out of `GLC_FCS30D_19852022maps_E0-E5.zip` and `..._E10-E15.zip`. Cropland = classes 10, 11, 12, 20;
+  built-up = 190; woodland = forest classes 51-92 and shrubland 120-122.
+- Everything else (population, reserves, events, controls): the 1 km layers of `reserves_sanctuaries/code/01_build_layers.py`.
+- Not reachable: GHSL built-up 1975-2020 (jeodpp.jrc.ec.europa.eu, not on this session's allowed hosts).
+
+## Literature check
+
+Done by web search on 13 December 2026. Most publisher and archive hosts were blocked, so nearly every item was
+seen only as a search summary. Opened: FAO pages (ILCA subhumid-zone symposium section 7; MacLennan in World
+Animal Review; PAAT series 6) and PubMed abstracts of de Gier et al. 2020 (Acta Tropica 204:105328) and
+Odeniran et al. 2025 (Acta Biotheoretica 73:1). Search summary only: Alsan 2015; Bourn 1983 thesis; Bourn et al.
+2001; Putt et al. 1980; Baudron et al. 2011; Reid et al. 2000; Muriuki et al. 2005; Kazianga, Masters and
+McMillan 2014; McGuirk and Nunn; Lowes and Montero 2021. "No study exists" rests on searches, not on a full
+citation trawl.
