@@ -1,0 +1,273 @@
+RESERVES AND VIOLENCE: NUMBERS BEHIND THE FIRST LOOK (descriptive; see reserves_first_look.txt for the reading)
+Blocks: 42,961 in the country, 34,174 in the three northern zones. ACLED political violence 2010 to 6 Dec 2025 on the grid: 33,379 events (18,914 precisely located), 7,705 abductions.
+
+1. SHARES BY DISTANCE FROM THE EDGE OF A LARGE RESERVE (100 sq km or more)
+
+1a. Three northern zones
+band       land %   pop %  events %  precise %  abduct %  deaths %  events/100k  precise/100k
+inside       10.8     3.7       3.7        4.1       3.4       4.8         28.0          16.2
+0-5 km        8.8     6.3      10.4        9.8      13.0       8.4         46.3          22.8
+5-10 km       9.7     8.1      10.3       10.1      12.9       8.9         35.7          18.2
+10-25 km     26.2    25.7      29.0       26.9      38.2      23.3         32.0          15.4
+25+ km       44.6    56.1      46.6       49.1      32.6      54.7         23.4          12.8
+  inside or within  5 km: land 19.5%, population 10.1%, events 14.1%, precise events 14.0%, abductions 16.3%
+  inside or within 10 km: land 29.2%, population 18.2%, events 24.4%, precise events 24.0%, abductions 29.2%
+  inside or within 25 km: land 55.4%, population 43.9%, events 53.4%, precise events 50.9%, abductions 67.4%
+  totals: events 24,051, precise 12,491, abductions 6,041
+
+1b. Zamfara, Katsina, Kaduna, Niger, Borno
+band       land %   pop %  events %  precise %  abduct %  deaths %  events/100k  precise/100k
+inside       10.6     5.0       4.1        4.5       3.4       5.4         46.2          24.9
+0-5 km        9.0     8.4      11.5       10.4      13.8       8.4         75.7          33.9
+5-10 km       9.9    10.6      12.6       11.9      14.7      10.2         65.8          30.6
+10-25 km     26.3    27.7      30.6       28.4      41.3      23.6         61.2          27.9
+25+ km       44.1    48.3      41.2       44.7      26.9      52.5         47.2          25.2
+  inside or within  5 km: land 19.7%, population 13.3%, events 15.6%, precise events 14.9%, abductions 17.1%
+  inside or within 10 km: land 29.6%, population 24.0%, events 28.2%, precise events 26.9%, abductions 31.8%
+  inside or within 25 km: land 55.9%, population 51.7%, events 58.8%, precise events 55.3%, abductions 73.1%
+  totals: events 14,563, precise 7,171, abductions 3,856
+
+1c. North West only
+band       land %   pop %  events %  precise %  abduct %  deaths %  events/100k  precise/100k
+inside       14.5     4.1       4.4        5.6       3.5       6.2         24.8          14.9
+0-5 km       12.3     7.0      16.1       15.4      15.1      16.9         53.2          24.1
+5-10 km      12.3     9.2      18.3       18.7      17.4      18.9         45.9          22.2
+10-25 km     28.6    25.2      40.6       37.9      45.1      39.2         37.2          16.5
+25+ km       32.3    54.5      20.5       22.5      18.9      18.8          8.7           4.5
+  inside or within  5 km: land 26.8%, population 11.1%, events 20.5%, precise events 21.0%, abductions 18.6%
+  inside or within 10 km: land 39.1%, population 20.3%, events 38.9%, precise events 39.6%, abductions 36.0%
+  inside or within 25 km: land 67.7%, population 45.5%, events 79.5%, precise events 77.5%, abductions 81.1%
+  totals: events 9,322, precise 4,432, abductions 3,486
+
+1d. North East only
+band       land %   pop %  events %  precise %  abduct %  deaths %  events/100k  precise/100k
+inside        8.1     3.0       3.8        3.6       2.0       4.7         48.0          25.9
+0-5 km        6.2     5.8       6.4        6.1       8.7       5.1         42.2          23.0
+5-10 km       7.6     7.2       5.8        5.2       7.9       5.3         30.7          15.8
+10-25 km     22.5    25.4      14.8       14.4      16.2      11.7         22.2          12.4
+25+ km       55.7    58.7      69.3       70.7      65.2      73.2         45.1          26.2
+  inside or within  5 km: land 14.2%, population 8.8%, events 10.1%, precise events 9.7%, abductions 10.7%
+  inside or within 10 km: land 21.9%, population 16.0%, events 15.9%, precise events 14.9%, abductions 18.6%
+  inside or within 25 km: land 44.3%, population 41.3%, events 30.7%, precise events 29.3%, abductions 34.8%
+  totals: events 8,131, precise 4,638, abductions 797
+
+1e. Three northern zones, distance to a reserve of any size
+band       land %   pop %  events %  precise %  abduct %  deaths %  events/100k  precise/100k
+inside       12.9     6.4       6.1        6.3       6.2       7.1         26.8          14.4
+0-5 km       19.2    24.1      31.3       31.5      29.9      30.2         36.7          19.2
+5-10 km      20.6    22.8      23.2       23.2      23.1      22.3         28.7          14.9
+10-25 km     36.7    38.1      32.5       32.2      35.3      31.5         24.1          12.4
+25+ km       10.5     8.5       6.8        6.8       5.5       8.9         22.7          11.8
+  inside or within  5 km: land 32.2%, population 30.5%, events 37.4%, precise events 37.8%, abductions 36.1%
+  inside or within 10 km: land 52.8%, population 53.4%, events 60.7%, precise events 61.0%, abductions 59.2%
+  inside or within 25 km: land 89.5%, population 91.5%, events 93.2%, precise events 93.2%, abductions 94.5%
+  totals: events 24,051, precise 12,491, abductions 6,041
+
+1f. The south (separate sample)
+band       land %   pop %  events %  precise %  abduct %  deaths %  events/100k  precise/100k
+inside       15.9     3.1       2.0        1.7       2.6       3.2          8.3           5.0
+0-5 km       11.9     5.7       7.6        7.3       8.2       8.1         16.9          11.2
+5-10 km      10.7     6.8       6.1        5.6       8.0       6.9         11.5           7.2
+10-25 km     27.9    29.5      32.9       33.0      36.4      31.6         14.1           9.8
+25+ km       33.5    55.0      51.4       52.4      44.9      50.2         11.9           8.3
+  inside or within  5 km: land 27.8%, population 8.7%, events 9.6%, precise events 9.0%, abductions 10.8%
+  inside or within 10 km: land 38.6%, population 15.5%, events 15.7%, precise events 14.7%, abductions 18.7%
+  inside or within 25 km: land 66.5%, population 45.0%, events 48.6%, precise events 47.6%, abductions 55.1%
+  totals: events 9,191, precise 6,320, abductions 1,645
+
+2. LAW VERSUS TREES AND 3. PLACEBOS (5 km blocks, three northern zones)
+Blocks 34,174; by band {0: 3680, 1: 2993, 2: 3299, 3: 8964, 4: 15238} (0 inside .. 4 beyond 25 km); around woodland patches {0: 6332, 1: 3687, 2: 2321, 3: 4666, 4: 17168}
+Blocks within 10 km of converted / middle / intact reserves: 2641 / 3632 / 3396
+
+All events 2010-25: rate ratios against blocks 25+ km from a large reserve. [95% interval clustered by reserve] (95% interval, Conley 100 km)
+                                   inside                              0-5 km                             5-10 km                            10-25 km
+M1      1.37 [0.80- 2.36] (0.81- 2.33)   2.13 [1.49- 3.04] (1.43- 3.16)   1.56 [0.97- 2.49] (1.03- 2.36)   1.21 [0.76- 1.94] (0.76- 1.94)
+M2      1.30 [0.80- 2.12] (0.81- 2.10)   1.99 [1.56- 2.54] (1.51- 2.64)   1.52 [1.05- 2.22] (1.08- 2.15)   1.29 [0.94- 1.75] (0.93- 1.78)
+M3      1.36 [0.82- 2.26] (0.82- 2.26)   2.02 [1.60- 2.56] (1.53- 2.68)   1.52 [1.05- 2.22] (1.07- 2.16)   1.29 [0.95- 1.76] (0.93- 1.79)
+M4      1.05 [0.56- 1.97] (0.56- 1.97)   1.40 [0.95- 2.04] (0.97- 2.01)   1.12 [0.68- 1.86] (0.74- 1.71)   0.99 [0.69- 1.42] (0.73- 1.35)
+M3w     1.05 [0.70- 1.56] (0.68- 1.61)   1.04 [0.74- 1.46] (0.74- 1.45)   0.80 [0.60- 1.08] (0.58- 1.12)   0.86 [0.66- 1.12] (0.65- 1.14)   <- bands around unreserved woodland, same model
+M4w     0.91 [0.52- 1.59] (0.52- 1.58)   0.98 [0.63- 1.52] (0.66- 1.45)   0.81 [0.55- 1.18] (0.55- 1.19)   0.84 [0.60- 1.18] (0.59- 1.19)   <- bands around unreserved woodland, same model
+M5   within 10 km of a reserve that is:  converted to farms 1.18 [0.83-1.67] (0.88-1.58); middle 1.29 [0.93-1.78] (0.94-1.75); intact 1.96 [1.35-2.85] (1.25-3.07)
+
+Abductions 2010-25: rate ratios against blocks 25+ km from a large reserve. [95% interval clustered by reserve] (95% interval, Conley 100 km)
+                                   inside                              0-5 km                             5-10 km                            10-25 km
+M1      1.18 [0.72- 1.91] (0.71- 1.95)   2.76 [1.77- 4.32] (1.70- 4.49)   2.16 [1.31- 3.56] (1.35- 3.45)   2.10 [1.40- 3.16] (1.43- 3.11)
+M2      0.96 [0.67- 1.37] (0.66- 1.38)   2.23 [1.65- 3.01] (1.59- 3.12)   1.76 [1.22- 2.55] (1.19- 2.60)   1.78 [1.37- 2.30] (1.34- 2.36)
+M3      0.97 [0.66- 1.42] (0.66- 1.42)   2.23 [1.67- 2.97] (1.61- 3.09)   1.75 [1.21- 2.54] (1.17- 2.61)   1.78 [1.38- 2.29] (1.34- 2.35)
+M4      0.92 [0.61- 1.38] (0.60- 1.39)   1.62 [1.13- 2.30] (1.10- 2.37)   1.33 [0.92- 1.92] (0.92- 1.92)   1.29 [1.01- 1.65] (0.98- 1.70)
+M3w     1.04 [0.67- 1.59] (0.67- 1.60)   1.09 [0.78- 1.53] (0.76- 1.57)   0.86 [0.63- 1.19] (0.61- 1.22)   1.02 [0.75- 1.38] (0.73- 1.41)   <- bands around unreserved woodland, same model
+M4w     1.14 [0.67- 1.93] (0.69- 1.88)   1.24 [0.76- 2.01] (0.77- 1.98)   1.02 [0.65- 1.59] (0.68- 1.52)   1.07 [0.73- 1.56] (0.74- 1.55)   <- bands around unreserved woodland, same model
+M5   within 10 km of a reserve that is:  converted to farms 1.10 [0.80-1.51] (0.83-1.44); middle 1.15 [0.84-1.57] (0.82-1.61); intact 1.63 [1.13-2.35] (1.13-2.35)
+
+Precisely located events only: rate ratios against blocks 25+ km from a large reserve. [95% interval clustered by reserve] (95% interval, Conley 100 km)
+                                   inside                              0-5 km                             5-10 km                            10-25 km
+M1      1.44 [0.90- 2.32] (0.90- 2.31)   1.97 [1.40- 2.76] (1.40- 2.76)   1.52 [1.06- 2.19] (1.10- 2.11)   1.09 [0.70- 1.69] (0.69- 1.72)
+M2      1.41 [0.91- 2.19] (0.92- 2.16)   1.90 [1.46- 2.47] (1.46- 2.47)   1.52 [1.14- 2.03] (1.16- 2.00)   1.16 [0.83- 1.60] (0.81- 1.64)
+M3      1.47 [0.95- 2.29] (0.96- 2.27)   1.93 [1.49- 2.49] (1.48- 2.51)   1.52 [1.14- 2.03] (1.16- 2.00)   1.16 [0.84- 1.61] (0.81- 1.65)
+M4      1.12 [0.65- 1.93] (0.68- 1.85)   1.40 [0.94- 2.08] (0.99- 1.97)   1.13 [0.74- 1.72] (0.80- 1.58)   0.91 [0.59- 1.41] (0.62- 1.34)
+M3w     1.07 [0.76- 1.49] (0.75- 1.52)   1.03 [0.72- 1.47] (0.72- 1.46)   0.79 [0.60- 1.04] (0.57- 1.10)   0.88 [0.68- 1.14] (0.67- 1.16)   <- bands around unreserved woodland, same model
+M4w     0.89 [0.51- 1.56] (0.53- 1.48)   0.94 [0.59- 1.50] (0.61- 1.46)   0.77 [0.53- 1.12] (0.51- 1.15)   0.83 [0.58- 1.17] (0.58- 1.18)   <- bands around unreserved woodland, same model
+M5   within 10 km of a reserve that is:  converted to farms 1.23 [0.90-1.68] (0.93-1.62); middle 1.30 [1.00-1.69] (1.01-1.68); intact 2.11 [1.55-2.88] (1.47-3.03)
+
+Events 2018-25: rate ratios against blocks 25+ km from a large reserve. [95% interval clustered by reserve] (95% interval, Conley 100 km)
+                                   inside                              0-5 km                             5-10 km                            10-25 km
+M1      1.35 [0.82- 2.24] (0.84- 2.19)   2.26 [1.56- 3.28] (1.52- 3.38)   1.76 [1.08- 2.85] (1.16- 2.67)   1.43 [0.94- 2.18] (0.96- 2.13)
+M2      1.24 [0.80- 1.91] (0.81- 1.88)   2.06 [1.61- 2.64] (1.55- 2.74)   1.65 [1.14- 2.39] (1.17- 2.33)   1.45 [1.12- 1.88] (1.13- 1.87)
+M3      1.27 [0.80- 2.01] (0.80- 2.00)   2.07 [1.63- 2.63] (1.57- 2.74)   1.65 [1.13- 2.39] (1.16- 2.34)   1.46 [1.13- 1.88] (1.13- 1.88)
+M4      1.04 [0.62- 1.75] (0.60- 1.80)   1.49 [1.07- 2.07] (1.06- 2.09)   1.25 [0.81- 1.91] (0.83- 1.88)   1.14 [0.91- 1.43] (0.92- 1.42)
+M3w     1.05 [0.69- 1.59] (0.67- 1.63)   1.07 [0.77- 1.49] (0.78- 1.49)   0.91 [0.69- 1.20] (0.66- 1.24)   0.94 [0.73- 1.20] (0.72- 1.22)   <- bands around unreserved woodland, same model
+M4w     0.87 [0.49- 1.53] (0.51- 1.50)   0.97 [0.63- 1.50] (0.66- 1.43)   0.84 [0.57- 1.25] (0.57- 1.24)   0.88 [0.63- 1.24] (0.62- 1.26)   <- bands around unreserved woodland, same model
+M5   within 10 km of a reserve that is:  converted to farms 1.17 [0.83-1.67] (0.89-1.55); middle 1.28 [0.95-1.74] (0.96-1.71); intact 1.81 [1.27-2.58] (1.20-2.74)
+
+Events 2010-17: rate ratios against blocks 25+ km from a large reserve. [95% interval clustered by reserve] (95% interval, Conley 100 km)
+                                   inside                              0-5 km                             5-10 km                            10-25 km
+M1      1.83 [0.68- 4.96] (0.64- 5.27)   1.66 [0.98- 2.82] (0.92- 3.00)   0.81 [0.41- 1.60] (0.39- 1.66)   0.46 [0.21- 1.04] (0.19- 1.15)
+M2      1.90 [0.66- 5.43] (0.65- 5.54)   1.75 [1.19- 2.56] (1.17- 2.60)   0.92 [0.48- 1.78] (0.47- 1.79)   0.57 [0.27- 1.18] (0.26- 1.24)
+M3      2.24 [0.74- 6.80] (0.73- 6.87)   1.94 [1.32- 2.85] (1.31- 2.89)   0.97 [0.49- 1.90] (0.49- 1.92)   0.56 [0.27- 1.19] (0.25- 1.25)
+M4      1.57 [0.32- 7.81] (0.31- 7.97)   1.49 [0.74- 3.03] (0.71- 3.15)   0.82 [0.24- 2.77] (0.30- 2.23)   0.55 [0.21- 1.44] (0.25- 1.23)
+M3w     0.84 [0.45- 1.59] (0.44- 1.62)   0.81 [0.44- 1.50] (0.44- 1.50)   0.34 [0.19- 0.62] (0.18- 0.65)   0.51 [0.32- 0.83] (0.34- 0.78)   <- bands around unreserved woodland, same model
+M4w     0.97 [0.33- 2.83] (0.32- 2.94)   0.93 [0.43- 2.01] (0.45- 1.93)   0.52 [0.28- 0.99] (0.25- 1.07)   0.55 [0.28- 1.08] (0.32- 0.94)   <- bands around unreserved woodland, same model
+M5   within 10 km of a reserve that is:  converted to farms 1.22 [0.67-2.24] (0.71-2.10); middle 0.64 [0.34-1.20] (0.33-1.24); intact 2.67 [1.48-4.82] (1.24-5.78)
+
+3b. GRAZING RESERVES (LGA level; states that appear in the list). The list has no coordinates, so no distance bands.
+LGA class                           LGAs  events/100k  abductions/100k  share of blocks within 10 km of a large reserve
+has a gazetted grazing reserve        73         30.4              6.4                                             28.2
+none listed                          163         33.0              7.7                                             32.0
+only never-gazetted ones              78         37.6              9.4                                             31.5
+  ev: rate ratio against LGAs with none listed (M2 controls, clustered by LGA): gazetted 1.03 [0.75-1.41], never gazetted 0.97 [0.76-1.24]
+  abd: rate ratio against LGAs with none listed (M2 controls, clustered by LGA): gazetted 1.03 [0.72-1.48], never gazetted 1.14 [0.84-1.55]
+
+4. SELECTION: WHERE WERE RESERVES PUT?
+4a. Block means, with differences in standard deviations after taking out state means
+                                            inside   0-10 km    10+ km  woodland | in v ring  in v far in v wood
+elevation, m                                 398.6     379.7     372.2     431.2 |      0.15      0.08     -0.15
+ruggedness (sd of elevation, m)                7.5       5.8       6.0      11.7 |      0.19      0.23     -0.09
+rainfall, mm a year                         1082.7    1037.7    1008.9    1376.6 |      0.17      0.41     -0.18
+km to a river                                 10.6       9.5       8.9       8.5 |      0.15      0.17      0.08
+people per sq km 1900 (HYDE)                   8.9      14.8      19.9      14.0 |     -0.27     -0.48     -0.26
+people per sq km 1950 (HYDE)                  12.0      21.9      31.2      20.8 |     -0.22     -0.40     -0.22
+share in a tsetse belt (Davies 1977)           0.4       0.3       0.2       0.3 |      0.26      0.49      0.37
+km to a railway                               96.7      85.9      83.3      99.4 |      0.11      0.16      0.13
+km to a 1950s provincial capital             118.9     112.7     115.6     131.2 |      0.11      0.13     -0.13
+km to the international border               143.9     168.1     144.8     171.1 |     -0.15     -0.16     -0.26
+canopy 2000, %                                11.2       7.7       6.6      15.7 |      0.48      0.73      0.09
+  blocks: inside 3680, 0-10 km 6292, 10+ km 24202, unreserved woodland patches at least 5 km from a large reserve 5711
+
+4b and 5. AT THE BOUNDARY OF LARGE RESERVES (1 km cells within 10 km of the line, north): 227,970 cells; nearest boundary segment is a long straight edge away from rivers and main roads for 13%, follows a river or stream for 24%, a main road for 14%
+Jump at the line (inside minus outside), local linear within 5 km, cells within 1 km of the line left out, reserve effects, clustered by reserve
+                                            mean 1-2 km outside |    all boundaries: jump (se) |  straight segments only: jump (se)
+  covariates fixed before or slow-moving
+    elevation, m                                        374.671 |          6.446 (2.818)*        |          0.591 (5.565) 
+    ruggedness                                            5.259 |          1.109 (0.487)*        |          0.519 (0.790) 
+    rainfall, mm                                       1029.509 |         -1.433 (2.188)         |         -2.214 (3.857) 
+    km to a river                                        10.041 |         -0.015 (0.103)         |         -0.733 (0.249)*
+    people per sq km 1950 (HYDE, coarse)                 18.996 |         -0.116 (0.350)         |          0.588 (0.648) 
+    in a tsetse belt                                      0.310 |         -0.009 (0.008)         |         -0.014 (0.010) 
+    km to a railway                                      87.051 |          0.280 (0.621)         |          2.273 (0.767)*
+    km to a provincial capital                          110.583 |          0.300 (0.320)         |          0.962 (0.556) 
+  land cover
+    canopy 2000, %                                        7.781 |          0.771 (0.207)*        |          0.246 (0.213) 
+    tree or shrub share 2020                              0.340 |          0.043 (0.015)*        |         -0.007 (0.033) 
+    cropland share 2020                                   0.419 |         -0.068 (0.016)*        |         -0.035 (0.036) 
+  state presence and settlement
+    people per sq km 2020                               111.974 |        -32.925 (9.107)*        |          0.097 (5.252) 
+    settlements per sq km (GRID3)                         0.618 |         -0.110 (0.038)*        |         -0.083 (0.078) 
+    buildings per sq km (GRID3)                          37.762 |        -27.856 (8.433)*        |          0.937 (6.879) 
+    share of cells with any road                          0.372 |         -0.111 (0.015)*        |         -0.031 (0.037) 
+    share with a main road                                0.060 |         -0.048 (0.007)*        |          0.013 (0.012) 
+    km to a main road                                    10.140 |         -0.128 (0.124)         |          0.005 (0.519) 
+    schools per sq km                                     0.088 |         -0.072 (0.010)*        |         -0.015 (0.011) 
+    health facilities per sq km                           0.028 |         -0.025 (0.005)*        |         -0.002 (0.006) 
+    night lights 2020                                     0.016 |         -0.006 (0.007)         |          0.002 (0.002) 
+  * = differs from zero at the 5% level. Cells used: all boundaries 102887, straight segments 13664
+
+Profile by km from the line (negative = inside), all boundaries
+        km   cells  pop/km2  settl/km2  any road  schools/100k  clinics/100k  lights  crop %  wood %  canopy00
+ -10 to  -8    5340     32.0       0.26      0.13          39.0          13.2   0.000     9.1    69.8      13.9
+  -8 to  -6    8002     34.0       0.28      0.15          31.1          10.5   0.000    11.4    66.2      12.3
+  -6 to  -4   12678     39.6       0.34      0.18          26.1          16.4   0.000    15.9    59.8      10.9
+  -4 to  -2   22092     52.3       0.43      0.20          31.8           8.9   0.001    22.6    51.2       9.9
+  -2 to   0   23687     76.4       0.55      0.27          44.7          14.7   0.009    30.3    43.5       9.0
+   0 to   2   25182    108.2       0.71      0.36          88.9          28.8   0.017    40.0    35.4       7.9
+   2 to   4   33398    114.0       0.76      0.38          92.9          28.9   0.019    44.4    32.2       7.7
+   4 to   6   32264    124.4       0.79      0.38          94.2          26.6   0.026    46.3    31.2       7.6
+   6 to   8   32646    133.3       0.82      0.39         101.5          27.4   0.026    47.2    30.6       7.6
+   8 to  10   32681    145.0       0.83      0.39          92.5          27.2   0.030    48.0    30.6       7.6
+
+5b. STATE PRESENCE BY BAND (5 km blocks, north)
+band       blocks  pop/km2  settl/100km2  any road  km to main road  schools/100k  clinics/100k  lights
+inside       3680     56.0          42.5      0.21             14.2          47.4          15.6   0.003
+0-5 km       2993    118.4          76.0      0.37             10.0          90.8          27.0   0.024
+5-10 km      3299    136.9          81.7      0.39              9.3          95.9          27.4   0.028
+10-25 km     8964    162.9          87.4      0.42              8.4          91.2          27.4   0.033
+25+ km      15238    204.4         102.9      0.50              8.0          89.5          26.5   0.043
+
+6. TIMING: rate ratio for blocks inside or within 10 km of a large reserve against the rest, M2 controls, year by year [clustered by reserve]
+  north
+    2010:   169 events, rate ratio  0.71 [0.21- 2.32]
+    2011:   256 events, rate ratio  0.95 [0.47- 1.91]
+    2012:   567 events, rate ratio  1.65 [0.84- 3.24]
+    2013:   555 events, rate ratio  1.32 [0.72- 2.44]
+    2014:   766 events, rate ratio  1.41 [0.85- 2.34]
+    2015:   711 events, rate ratio  1.67 [0.98- 2.83]
+    2016:   482 events, rate ratio  2.16 [1.25- 3.73]
+    2017:   638 events, rate ratio  2.34 [1.09- 5.04]
+    2018:  1015 events, rate ratio  1.56 [0.90- 2.70]
+    2019:  1064 events, rate ratio  2.22 [1.64- 3.02]
+    2020:  2020 events, rate ratio  1.80 [1.26- 2.56]
+    2021:  2209 events, rate ratio  1.42 [1.07- 1.88]
+    2022:  2424 events, rate ratio  1.18 [0.89- 1.56]
+    2023:  2434 events, rate ratio  1.55 [1.07- 2.22]
+    2024:  3160 events, rate ratio  1.27 [0.95- 1.71]
+    2025:  5581 events, rate ratio  1.14 [0.94- 1.40]
+  North West
+    2010:    19 events, too few
+    2011:    47 events, rate ratio  1.90 [0.91- 3.98]
+    2012:   123 events, rate ratio  1.34 [0.53- 3.39]
+    2013:   107 events, rate ratio  0.90 [0.35- 2.33]
+    2014:   117 events, rate ratio  1.36 [0.79- 2.35]
+    2015:    67 events, rate ratio  1.34 [0.50- 3.61]
+    2016:    49 events, rate ratio  2.21 [1.07- 4.60]
+    2017:    54 events, rate ratio  1.11 [0.52- 2.36]
+    2018:   165 events, rate ratio  2.37 [1.30- 4.33]
+    2019:   356 events, rate ratio  2.80 [1.93- 4.06]
+    2020:   699 events, rate ratio  1.98 [1.20- 3.25]
+    2021:   915 events, rate ratio  1.57 [1.08- 2.28]
+    2022:  1052 events, rate ratio  1.06 [0.77- 1.47]
+    2023:   969 events, rate ratio  1.45 [0.93- 2.27]
+    2024:  1459 events, rate ratio  1.06 [0.77- 1.47]
+    2025:  3124 events, rate ratio  1.01 [0.82- 1.24]
+  North East
+    2010:    55 events, rate ratio  8.56 [1.85-39.70]
+    2011:   134 events, rate ratio  2.76 [0.62-12.28]
+    2012:   332 events, rate ratio  2.90 [1.33- 6.36]
+    2013:   308 events, rate ratio  3.72 [1.40- 9.85]
+    2014:   455 events, rate ratio  2.46 [1.09- 5.57]
+    2015:   482 events, rate ratio  2.72 [1.31- 5.65]
+    2016:   318 events, rate ratio  2.63 [1.10- 6.29]
+    2017:   439 events, rate ratio  4.25 [1.51-11.92]
+    2018:   492 events, rate ratio  2.22 [0.59- 8.37]
+    2019:   496 events, rate ratio  2.63 [1.48- 4.66]
+    2020:   846 events, rate ratio  2.40 [1.18- 4.88]
+    2021:   638 events, rate ratio  1.46 [0.69- 3.11]
+    2022:   637 events, rate ratio  2.86 [1.57- 5.23]
+    2023:   773 events, rate ratio  3.96 [1.49-10.56]
+    2024:   763 events, rate ratio  3.29 [1.57- 6.89]
+    2025:   963 events, rate ratio  2.84 [1.27- 6.37]
+  North Central
+    2010:    95 events, rate ratio  0.10 [0.01- 1.30]
+    2011:    75 events, rate ratio  0.12 [0.02- 0.86]
+    2012:   112 events, rate ratio  0.44 [0.15- 1.33]
+    2013:   140 events, rate ratio  0.37 [0.07- 1.94]
+    2014:   194 events, rate ratio  0.70 [0.29- 1.67]
+    2015:   162 events, rate ratio  0.61 [0.24- 1.52]
+    2016:   115 events, rate ratio  1.07 [0.45- 2.53]
+    2017:   145 events, rate ratio  0.65 [0.27- 1.54]
+    2018:   358 events, rate ratio  0.47 [0.20- 1.10]
+    2019:   212 events, rate ratio  1.06 [0.52- 2.17]
+    2020:   475 events, rate ratio  0.87 [0.50- 1.51]
+    2021:   656 events, rate ratio  0.90 [0.58- 1.42]
+    2022:   735 events, rate ratio  0.71 [0.39- 1.26]
+    2023:   692 events, rate ratio  0.89 [0.55- 1.45]
+    2024:   938 events, rate ratio  1.12 [0.65- 1.95]
+    2025:  1494 events, rate ratio  1.06 [0.74- 1.51]

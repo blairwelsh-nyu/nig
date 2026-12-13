@@ -1,0 +1,122 @@
+VERDICT: NO-GO as a desk study today, on the rule's second test. Gazette years cannot be assembled from online
+sources for any of the five states (6 of 296 polygons carry a year), no datable de-gazettements exist for the north,
+and the one grazing-reserve list with gazetted / never-gazetted status places reserves in LGAs only. On the evidence
+alone the answer would be PARTIAL: there is a clear gradient around reserves that unreserved woodland does not
+show, but it sits around reserves that still hold bush and not around reserves turned to farms, and the drop in
+state presence at the line disappears on straight surveyed boundaries. Archive work would turn this into a study.
+
+STATE-MADE WILDERNESS: RESERVES AND ARMED-GROUP VIOLENCE, FIRST LOOK
+13 December 2026. Descriptive throughout; nothing here is a causal estimate. All numbers are in numbers.txt.
+This builds on forest_reserves/ (branch claude/sleepy-pasteur-g7ivtc), which looked at six bandit states only.
+
+WHAT WAS DONE
+5 km blocks (34,174) across the North West, North East and North Central zones. Exposure is distance from the block
+to the edge of the nearest large reserve (100 sq km or more; overlapping polygons merged into 126 northern
+"complexes"). Outcome is ACLED political violence from 2010 to 6 December 2025: 24,051 events in the north, 12,491
+of them precisely located, 6,041 abductions (the repo's own coding). Nigeria Watch is left out because it places
+events in LGAs only. Errors are clustered by reserve and, separately, Conley at 100 km; the two agree closely.
+
+1. WHERE THE VIOLENCE IS
+Land inside or within 10 km of a large reserve is 29% of the north and holds 18% of its people, 24% of events and
+29% of abductions. Per person, events are highest in the first 5 km outside the line (46 per 100,000 against 23
+beyond 25 km) and low inside (28). The pattern is strongest in the North West (39% of events within 10 km on 20% of
+people; 53 per 100,000 at 0-5 km against 9 beyond 25 km) and weak in the south. In raw shares it is absent in the
+North East, where the Lake Chad and Maiduguri fighting is far from large reserves; with controls and state effects
+it appears there too (section 6).
+Precisely located events give the same ordering at about half the level.
+
+2. LAW VERSUS TREES
+With canopy in 2000, ruggedness, elevation, rainfall, population, distance to the border, to a state boundary and to
+a river, and state effects, blocks 0-5 km from a large reserve have 2.0 times the events of blocks beyond 25 km
+(interval 1.6 to 2.5), 1.5 times at 5-10 km, 1.3 at 10-25 km. Abductions: 2.2, 1.8, 1.8. Precise events: 1.9, 1.5,
+1.2. Canopy controls change nothing. In the same model, unreserved woodland patches of the same size and canopy
+show no gradient at all (1.0 at 0-5 km, interval 0.7 to 1.5). That part favours the legal-status argument.
+
+Two results cut the other way.
+  - Inside the same LGA the gradient shrinks to 1.4 for events (interval 0.95 to 2.0) and 1.6 for abductions (1.1 to
+    2.3). So much of it is a difference between districts, as the earlier six-state look found.
+  - Reserves that have been turned to farms show little: blocks within 10 km of the third of large reserves with the
+    most cropland inside have 1.2 times the events (0.8 to 1.7); the third with the least cropland, 2.0 (1.4 to 2.9).
+    Legal status without standing bush does not predict violence. What the data support is "reservation kept large
+    blocks of bush, and violence gathers beside them", not "the legal line itself".
+
+3. PLACEBOS AND REVERSALS
+  - Matched unreserved woodland: no gradient (above).
+  - Never-gazetted grazing reserves: only at LGA level, because the list has no coordinates. LGAs with a gazetted
+    grazing reserve and LGAs with only never-gazetted ones look the same as LGAs with none (rate ratios 1.03 and
+    0.97). This is too coarse to be a test of anything.
+  - De-gazetted reserves: none to test. PADDDtracker has two Nigerian events, both Okomu in the south. The converted
+    reserves in section 2 are the nearest thing: a reversal on the ground rather than in law.
+
+4. SELECTION
+Reserves were put on emptier, wetter, more tsetse-ridden land. Against other blocks in the same state, reserve
+blocks had about half the population density in 1900 and 1950 (HYDE; 0.4 to 0.5 standard deviations lower), more
+rainfall (0.4), more tsetse belt (0.5) and more canopy (0.7). Against unreserved woodland patches they are closer
+but still less peopled (0.2 to 0.3 lower). They were not notably further from railways or provincial capitals.
+At the line itself, the slow-moving covariates are mostly smooth, except that land just inside is slightly higher and
+rougher (6 m and 1 m): boundaries follow terrain. Only 13% of boundary cells sit on long straight edges away from
+rivers and main roads; 24% follow a river or stream and 14% a main road.
+
+5. MECHANISM: IS THE STATE THINNER AT THE LINE?
+Across all boundaries, yes. Just inside the line there are 33 fewer people per sq km (112 just outside), fewer
+settlements, a third fewer cells with any road, and almost no schools or clinics; per person, schools fall from
+about 90 per 100,000 outside to 26-45 inside and health facilities from 28 to 9-16. Cropland falls 7 points and
+woodland rises 4. Night lights are too dim to show anything. But on the straight surveyed segments, the ones least
+likely to follow a pre-existing feature, none of these jumps is there (people 0.1, schools and clinics near zero,
+cropland -3.5 with a standard error of 3.6). Either the drop at other boundaries reflects where lines were drawn, or
+the straight edges are where the polygons are least accurate. This cannot be told apart with the present maps.
+
+6. TIMING
+North West: near-reserve blocks had about 1.3 times the events of other blocks in 2012-17 (few events), 2.4 in 2018,
+2.8 in 2019, 2.0 in 2020, 1.6 in 2021, then 1.0 to 1.5 in 2022-25 as events rose from 165 a year to over 3,000.
+That is what the claim predicts: banditry took hold beside reserves and then spread. North East: 2.2 to 4.3 in
+almost every year from 2012, with wide intervals. North Central: below or near 1 throughout.
+
+7. HOW GOOD ARE THE POLYGONS?
+20 reserves were checked against satellite land cover (polygon_check.png and .csv). Forest-reserve polygons from
+the Federal Department of Forestry layer mostly sit on the visible edge between farms and bush: Zamfara, Gundumi,
+Isa Zurmi, Zugurma, Ruma, Kogo and Maru Bongudu within about 1 km, Kamuku, Kogin Kano and Birnin Gwari within 2.5.
+Several game-reserve and park polygons are schematic shapes: Dagida and Yankari are visibly off by 5 km or more,
+and Sambisa, Kuyambana and Marguba are smooth outlines inside unbroken bush where no edge can be checked. Of the 15
+with a clear edge, the best-fit shift is under 1 km for 6, 1 to 3 km for 4 and over 3 km for 5. (Kainji Lake is one
+of the five but looks well placed by eye; the lake confuses the measure.) Bands of 5 km are
+usable for the forest-reserve layer and not for the named game reserves, which are the famous sanctuaries. Reported
+and mapped areas also disagree (Kamuku 1,211 against 346 sq km; Kogo 4,055 against 639).
+
+WHAT COULD AND COULD NOT BE ASSEMBLED
+  - Gazette years: about a dozen reserves across the five states from secondary sources, some conflicting
+    (data/gazette_years_found.csv). The Wallace-pARCs archive is 953 machine-made climate reports with no gazette
+    information. No state list with years was found.
+  - Grazing reserves: 413 listed, 141 gazetted, 260 not (data/grazing_reserves_fudeco.csv). Zamfara 6 and 30, Borno
+    15 and 41, Niger 2 and 16, Kaduna 3 and 4; Katsina and Kano are missing. LGA known for most; only 80 could be
+    placed by matching names to settlements, 20 of them in the five states. No years.
+  - De-gazettements: no usable list (data/dereservations_found.csv).
+
+OTHER LIMITS
+Events are placed at the nearest named settlement, which pulls bush events toward towns and may explain the low rate
+inside reserves. Remote areas are under-reported, which works against the hypothesis. Population is modelled partly
+from land cover. Crop suitability (GAEZ) could not be fetched; rainfall stands in. The canopy-lost split uses
+cropland in 2020, after the violence began, and people fleeing violence abandon farms, so it could run either way.
+The provincial capital list is from memory and unchecked.
+
+ARCHIVE WORK A FULL PAPER WOULD NEED, AND WHERE IT SEEMS TO BE HELD
+  1. Constitution orders for Native Authority and government forest reserves (Northern Region legal notices, with
+     boundary schedules): Northern Nigeria / Northern Region Gazette. Kew holds 1900-13 (CO 586) and the Nigeria
+     Gazette (CO 658); the regional gazette for 1954-67 was not found digitised anywhere. National Archives Kaduna
+     and the British Library are the likely holders.
+  2. Forestry Department annual reports, which list reserves constituted each year by province: microfilm set
+     "Annual Departmental Reports relating to Nigeria and British Cameroons 1887-1960", digitised by subscription
+     at British Online Archives; Bodleian forestry collection; one 1949-50 report at the National Library of Nigeria.
+  3. Reserve files and working plans: National Archives Kaduna (Forestry Kaduna 1915-60; Ministry of Animal and
+     Forest Resources; Ministry of Animal Health and Forestry 1924-68, several thousand files by one guide).
+  4. Grazing reserve files, 1965 onward, with survey plans: National Livestock Projects Division, Kaduna, and the
+     state ministries. The L-PRES project is reported to have taken GPS coordinates of reserves; a request there is
+     the most direct route to locations for the never-gazetted ones.
+  5. Proposed-but-never-constituted forest reserves, which the annual reports and provincial files should record,
+     would be a better placebo than grazing reserves.
+  6. For game reserves, surveyed boundaries to replace the schematic polygons.
+
+IF THIS GOES FURTHER
+The sharpest desk test available now is the one in section 2: the same reserves, split by whether the bush is still
+there. It should be redone with land cover from before 2010 (not WorldCover 2020), with outcome measures that do not
+depend on where a report places an event, and on the forest-reserve layer alone, where the polygons are good.

@@ -1,0 +1,21 @@
+name,designation,site_id,gis_area_km2,reported_area_km2,uncultivated_inside,contrast_as_mapped,contrast_best,shift_east_km,shift_north_km,shift_km,clear_edge,at_search_limit
+Sambisa,Game Reserve,7870,523.4,686.0,0.997,-0.0,0.003,-5.9,4.8,7.6,False,True
+Kamuku,National Park,7874,346.2,1211.3,0.925,0.199,0.261,-0.8,-1.6,1.8,True,False
+Kuyambana,Game Reserve,5156,1708.2,2614.0,0.974,0.081,0.128,-5.9,5.6,8.1,False,True
+Ruma,Forest Reserve,36330,812.2,0.0,0.937,0.22,0.25,0.8,-0.4,0.9,True,False
+Kogin Kano,Forest Reserve,36389,757.4,0.0,0.987,0.33,0.348,-1.2,-2.0,2.3,True,False
+Kainji Lake,National Park,819,5824.5,5380.0,0.944,0.277,0.321,5.5,1.2,5.7,True,False
+Alawa,Forest Reserve,36556,311.4,0.0,0.989,0.113,0.12,0.0,-1.2,1.2,False,False
+Zamfara,Forest Reserve,36183,2087.1,0.0,0.754,0.229,0.229,-0.4,0.0,0.4,True,False
+Gundumi,Forest Reserve,36177,899.6,0.0,0.881,0.149,0.158,0.0,-0.4,0.4,True,False
+Birnin Gwari,Forest Reserve,36374,320.4,0.0,0.808,0.119,0.18,-0.4,2.4,2.4,True,False
+Dagida,Game Reserve,7863,364.7,294.22,0.361,-0.042,0.294,-5.9,-4.4,7.4,True,True
+Zugurma,Forest Reserve,36570,1466.9,0.0,0.923,0.624,0.627,0.0,-0.4,0.4,True,False
+Borgu,Forest Reserve,36573,3288.6,0.0,0.972,0.119,0.145,4.7,-3.2,5.7,False,False
+Isa Zurmi,Forest Reserve,36182,411.5,0.0,0.925,0.33,0.333,0.4,0.0,0.4,True,False
+Maru Bongudu,Forest Reserve,36376,195.9,0.0,0.902,0.2,0.23,-0.8,0.8,1.1,True,False
+Marguba,Forest Reserve,36441,352.7,0.0,0.997,-0.002,0.051,-5.9,6.0,8.4,False,True
+Gujba,Forest Reserve,36431,407.6,448.0,0.586,0.183,0.289,-5.1,6.0,7.9,True,True
+Lame-Burra,Game Reserve,7860,2337.3,2057.67,0.88,0.159,0.176,0.8,-3.2,3.3,True,False
+Yankari,Game Reserve,1332,2387.4,2254.0,0.961,0.341,0.448,5.9,-0.8,6.0,True,True
+Kogo,National Park,62087,638.8,4055.0,0.747,0.313,0.328,-0.4,-0.8,0.9,True,False

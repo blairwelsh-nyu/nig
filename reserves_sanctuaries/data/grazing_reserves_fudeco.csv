@@ -1,0 +1,414 @@
+state,n,name,lga_as_written,lga_gadm,size_ha,size_ha_num,status,remarks,lat,lon,placed,osm_name,n_candidates,raw
+Adamawa,1,Michika No. 3 Bazza Delic,Michika,Michika,495.2,495.2,Gazetted,,,,,,0,1 Michika No. 3 Bazza Delic Michika Adamawa 495.2 Gazetted
+Adamawa,2,Gwlak Gulka,Madagali,Madagali,594.2,594.2,Gazetted,,,,,,0,2 Gwlak Gulka Madagali Adamawa 594.2 Gazetted
+Adamawa,3,Maiha-Sorau,Maiha,Maiha,"20,163.3",20163.3,Gazetted,,9.75,13.25,lga_match,Sorau,3,"3 Maiha-Sorau Maiha Adamawa 20,163.3 Gazetted"
+Adamawa,4,Maiha,Maiha,Maiha,296.52,296.52,Gazetted,,9.9965,13.2165,lga_match,Maiha,2,4 Maiha Maiha Adamawa 296.52 Gazetted
+Adamawa,5,Mayo Ngoli,Bayo Belwa,Mayo-Belwa,395/36,395.36,Gazetted,,,,,,0,5 Mayo Ngoli Bayo Belwa Adamawa 395/36 Gazetted
+Adamawa,6,Karlahi,Fufore,Fufore,316.88,316.88,Gazetted,,9.0904,12.7006,lga_match,Karlahi,1,6 Karlahi Fufore Adamawa 316.88 Gazetted
+Adamawa,7,Daware-Guru,Fufore,Fufore,3953.6,3953.6,Gazetted,,9.4167,12.6,state_unique,Daware,1,7 Daware-Guru Fufore Adamawa 3953.6 Gazetted
+Adamawa,8,Njamare Gurin,Fufore,Fufore,3953.6,3953.6,Gazetted,,,,,,0,8 Njamare Gurin Fufore Adamawa 3953.6 Gazetted
+Adamawa,9,Woru Munchi Mbula,Demsa,Demsa,1976.8,1976.8,Gazetted,,,,,,0,9 Woru Munchi Mbula Demsa Adamawa 1976.8 Gazetted
+Adamawa,10,Kedemure,Demsa,Demsa,1779.17,1779.17,Gazetted,,,,,,0,10 Kedemure Demsa Adamawa 1779.17 Gazetted
+Adamawa,11,Gombe Mbula,Demsa,Demsa,1930.4,1930.4,Gazetted,,,,,,0,11 Gombe Mbula Demsa Adamawa 1930.4 Gazetted
+Adamawa,12,Dauchi Song,Song,Song,1581.44,1581.44,Gazetted,,,,,,0,12 Dauchi Song Song Adamawa 1581.44 Gazetted
+Adamawa,13,Bele Pucchi,Yola South,YolaSouth,691.88,691.88,Gazetted,,,,,,0,13 Bele Pucchi Yola South Adamawa 691.88 Gazetted
+Adamawa,14,Jibiro Jabbi Lamba,Girei,Girie,2866.36,2866.36,Gazetted,,,,,,0,14 Jibiro Jabbi Lamba Girei Adamawa 2866.36 Gazetted
+Adamawa,15,Malkohi,Yola South,YolaSouth,1482.6,1482.6,Gazetted,,,,,,0,15 Malkohi Yola South Adamawa 1482.6 Gazetted
+Adamawa,16,Ladd Dankifi,Yola South,YolaSouth,2174.8,2174.8,Gazetted,,,,,,0,16 Ladd Dankifi Yola South Adamawa 2174.8 Gazetted
+Adamawa,17,Sebore Sambo Mbala,Yola South,YolaSouth,889.56,889.56,Gazetted,,,,,,0,17 Sebore Sambo Mbala Yola South Adamawa 889.56 Gazetted
+Adamawa,18,Woru Yalde,Mayo Belwa,Mayo-Belwa,2075.64,2075.64,Gazetted,,,,,,0,18 Woru Yalde Mayo Belwa Adamawa 2075.64 Gazetted
+Adamawa,19,Nasarawa-Jada,Mayo Belwa,Mayo-Belwa,4942,4942.0,Gazetted,,8.7571,12.1547,lga_match,Jada,1,19 Nasarawa-Jada Mayo Belwa Adamawa 4942 Gazetted
+Adamawa,20,Taading Yelwa,Jada,Jada,494.2,494.2,Gazetted,,,,,,0,20 Taading Yelwa Jada Adamawa 494.2 Gazetted
+Adamawa,21,Kuya Gaya,Hong,Hong,1482.6,1482.6,Gazetted,,,,,,0,21 Kuya Gaya Hong Adamawa 1482.6 Gazetted
+Adamawa,22,Shau Shau,Hong,Hong,1779.12,1779.12,Gazetted,,,,,,0,22 Shau Shau Hong Adamawa 1779.12 Gazetted
+Adamawa,23,Wawi Gorotoro,Guyuk,Guyuk,1581.44,1581.44,Gazetted,,,,,,0,23 Wawi Gorotoro Guyuk Adamawa 1581.44 Gazetted
+Adamawa,24,Gwagara-Shelleng,Guyuk,Guyuk,5040.84,5040.84,Gazetted,,,,,,0,24 Gwagara-Shelleng Guyuk Adamawa 5040.84 Gazetted
+Adamawa,25,Jankolo Shelleng,Guyuk,Guyuk,1779.12,1779.12,Gazetted,,,,,,0,25 Jankolo Shelleng Guyuk Adamawa 1779.12 Gazetted
+Adamawa,26,Gengle,Mayo Belowa,Mayo-Belwa,1976.8,1976.8,Gazetted,,,,,,0,26 Gengle Mayo Belowa Adamawa 1976.8 Gazetted
+Adamawa,27,Gongoshi,Mayo Belowa,Mayo-Belwa,9488.64,9488.64,Gazetted,,,,,,0,27 Gongoshi Mayo Belowa Adamawa 9488.64 Gazetted
+Adamawa,28,Madagali,Madagali,Madagali,2372.16,2372.16,Gazetted,,,,,,0,28 Madagali Madagali Adamawa 2372.16 Gazetted
+Adamawa,29,Mubi,No.1 Mubi,,988.4,988.4,Gazetted,,10.2676,13.2644,state_unique,Mubi,1,29 Mubi No.1 Mubi Adamawa 988.4 Gazetted
+Adamawa,30,Woru Ngiki,Michika,Michika,691.88,691.88,Not Gazetted,,,,,,0,30 Woru Ngiki Michika Adamawa 691.88 Not Gazetted
+Adamawa,31,Checklek,Michika,Michika,4942,4942.0,Not Gazetted,,,,,,0,31 Checklek Michika Adamawa 4942 Not Gazetted
+Adamawa,32,Shamula,Michika,Michika,494.2,494.2,Not Gazetted,,,,,,0,32 Shamula Michika Adamawa 494.2 Not Gazetted
+Adamawa,33,Pam Bala,Michika,Michika,395.36,395.36,Not Gazetted,,,,,,0,33 Pam Bala Michika Adamawa 395.36 Not Gazetted
+Adamawa,34,Hurum Duhu,Michika,Michika,1482.6,1482.6,Not Gazetted,,,,,,0,34 Hurum Duhu Michika Adamawa 1482.6 Not Gazetted
+Adamawa,35,Tingno,Madagali,Madagali,103.84,103.84,Not Gazetted,,,,,,0,35 Tingno Madagali Adamawa 103.84 Not Gazetted
+Adamawa,36,Kpasham,Lamurde,Lamurde,1779.12,1779.12,Not Gazetted,,,,,,0,36 Kpasham Lamurde Adamawa 1779.12 Not Gazetted
+Adamawa,37,Bodwai,Demsa,Demsa,1581.44,1581.44,Not Gazetted,,10.0035,12.0581,state_unique,Bodwai,1,37 Bodwai Demsa Adamawa 1581.44 Not Gazetted
+Adamawa,38,Tala Shelleng,Yuyuk,Guyuk,1087.24,1087.24,Not Gazetted,,,,,,0,38 Tala Shelleng Yuyuk Adamawa 1087.24 Not Gazetted
+Adamawa,39,Kaurame,Mayo Belwa,Mayo-Belwa,2471,2471.0,Not Gazetted,,,,,,0,39 Kaurame Mayo Belwa Adamawa 2471 Not Gazetted
+Adamawa,40,Binyeri Tala,Mayo Belwa,Mayo-Belwa,2965.2,2965.2,Not Gazetted,,,,,,0,40 Binyeri Tala Mayo Belwa Adamawa 2965.2 Not Gazetted
+Adamawa,41,Njagu-Suru,Ganye,Ganye,3459.4,3459.4,Not Gazetted,,,,,,0,41 Njagu-Suru Ganye Adamawa 3459.4 Not Gazetted
+Adamawa,42,Debora-Leko,Ganye,Ganye,889.56,889.56,Not Gazetted,,,,,,0,42 Debora-Leko Ganye Adamawa 889.56 Not Gazetted
+Adamawa,43,Nyin Bogo,Ganye,Ganye,619.88,619.88,Not Gazetted,,,,,,0,43 Nyin Bogo Ganye Adamawa 619.88 Not Gazetted
+Adamawa,44,Gamu Sugu,Ganye,Ganye,593.04,593.04,Not Gazetted,,,,,,0,44 Gamu Sugu Ganye Adamawa 593.04 Not Gazetted
+Adamawa,45,Garu,Ganye,Ganye,1482.6,1482.6,Not Gazetted,,,,,,0,45 Garu Ganye Adamawa 1482.6 Not Gazetted
+Adamawa,46,Binyeri Tola,Mayo Belwa,Mayo-Belwa,790.72,790.72,Not Gazetted,,,,,,0,46 Binyeri Tola Mayo Belwa Adamawa 790.72 Not Gazetted
+Adamawa,47,Mayo Kilonge,Mayo Belwa,Mayo-Belwa,2965.2,2965.2,Not Gazetted,,,,,,0,47 Mayo Kilonge Mayo Belwa Adamawa 2965.2 Not Gazetted
+Adamawa,48,Zumo,Gombi,Gombi,5930.4,5930.4,Not Gazetted,AT Local Govt. level,,,,,0,48 Zumo Gombi Adamawa 5930.4 Not Gazetted AT Local Govt. level
+Adamawa,49,Dumene,Song,Song,2965.28,2965.28,Not Gazetted,"""",,,,,0,"49 Dumene Song Adamawa 2965.28 Not Gazetted """
+Adamawa,50,Girei,Song,Song,988.4,988.4,Not Gazetted,"""",9.3628,12.5451,state_unique,Girei,1,"50 Girei Song Adamawa 988.4 Not Gazetted """
+Adamawa,51,Kwana Uka,Ganye,Ganye,1186.02,1186.02,Not Gazetted,"""",,,,,0,"51 Kwana Uka Ganye Adamawa 1186.02 Not Gazetted """
+Adamawa,52,Toungo,Ganye,Ganye,4942,4942.0,Not Gazetted,"""",8.1175,12.047,state_unique,Toungo,1,"52 Toungo Ganye Adamawa 4942 Not Gazetted """
+Adamawa,53,Samlo,Ganye,Ganye,4447.8,4447.8,Not Gazetted,"""",,,,,0,"53 Samlo Ganye Adamawa 4447.8 Not Gazetted """
+Adamawa,54,Sugu Jada,Ganye,Ganye,3953.6,3953.6,Not Gazetted,"""",,,,,0,"54 Sugu Jada Ganye Adamawa 3953.6 Not Gazetted """
+Adamawa,55,Market Sayojo,Ganye,Ganye,2965.2,2965.2,Not Gazetted,"""",,,,,0,"55 Market Sayojo Ganye Adamawa 2965.2 Not Gazetted """
+Adamawa,56,"Saurau, Wuro Lade",Maiha,Maiha,29948.5,29948.5,Gazetted,Verify its current existence,,,,,0,"56 Saurau, Wuro Lade Maiha Adamawa 29948.5 Gazetted Verify its current existence"
+Adamawa,57,Bitiku,Madagali,Madagali,593.04,593.04,Not Gazetted,,,,,,0,57 Bitiku Madagali Adamawa 593.04 Not Gazetted
+Adamawa,58,Mborowo,Michika,Michika,392.04,392.04,Not Gazetted,,,,,,0,58 Mborowo Michika Adamawa 392.04 Not Gazetted
+Adamawa,59,Mungulvu,Mubi,,1976.8,1976.8,Not Gazetted,,,,,,0,59 Mungulvu Mubi Adamawa 1976.8 Not Gazetted
+Adamawa,60,Digil,Mubi,,691.88,691.88,Not Gazetted,,,,,,0,60 Digil Mubi Adamawa 691.88 Not Gazetted
+Adamawa,61,Malabu,Fufore,Fufore,4942,4942.0,Not Gazetted,,9.56,12.7808,lga_match,Malabu,1,61 Malabu Fufore Adamawa 4942 Not Gazetted
+Adamawa,62,Mayo Inne,Yola South,YolaSouth,2569.84,2569.84,Not Gazetted,,,,,,0,62 Mayo Inne Yola South Adamawa 2569.84 Not Gazetted
+Adamawa,63,Jauro Manu,Demsa,Demsa,1581.44,1581.44,Not Gazetted,,,,,,0,63 Jauro Manu Demsa Adamawa 1581.44 Not Gazetted
+Adamawa,64,Bali Baali,Demsa,Demsa,889.59,889.59,Not Gazetted,,,,,,0,64 Bali Baali Demsa Adamawa 889.59 Not Gazetted
+Adamawa,65,Dong,Numan,Numan,2965.2,2965.2,Not Gazetted,,,,,,0,65 Dong Numan Adamawa 2965.2 Not Gazetted
+Adamawa,66,Mbaba,Yola Sout,YolaSouth,2965.2,2965.2,Not Gazetted,,,,,,0,66 Mbaba Yola Sout Adamawa 2965.2 Not Gazetted
+Adamawa,67,Hosel Bebe,Nguroreh,,988.4,988.4,Not Gazetted,,,,,,0,67 Hosel Bebe Nguroreh Adamawa 988.4 Not Gazetted
+Adamawa,68,Dang Sang,Mayo Belwa,Mayo-Belwa,988.4,988.4,Not Gazetted,,,,,,0,68 Dang Sang Mayo Belwa Adamawa 988.4 Not Gazetted
+Adamawa,69,Guyaku,Gombi,Gombi,"18,100",18100.0,Gazetted,Fully developed under SLDP,10.336,12.6579,state_unique,Guyaku,1,"69 Guyaku Gombi Adamawa 18,100 Gazetted Fully developed under SLDP"
+Bauchi,1,Rambaya,Bauchi,Bauchi,1775,1775.0,Not Gazetted,,,,,,0,1 Rambaya Bauchi Bauchi 1775 Not Gazetted
+Bauchi,2,Bura Tamba,Ninge,Ningi,,,Not Gazetted,,,,,,0,2 Bura Tamba Ninge Bauchi Not Gazetted
+Bauchi,3,Mudda Babba,Warji,Warji,,,Not Gazetted,,,,,,0,3 Mudda Babba Warji Bauchi Not Gazetted
+Bauchi,4,Durr,Toro,Toro,6840,6840.0,Not Gazetted,,,,,,0,4 Durr Toro Bauchi 6840 Not Gazetted
+Bauchi,5,Madara,Katagum,Katagum,560,560.0,Not Gazetted,,,,,,0,5 Madara Katagum Bauchi 560 Not Gazetted
+Bauchi,6,Chinade,Katagum,Katagum,2340,2340.0,Not Gazetted,,,,,,0,6 Chinade Katagum Bauchi 2340 Not Gazetted
+Bauchi,7,Duguwde,Katagum,Katagum,1638,1638.0,Not Gazetted,,,,,,0,7 Duguwde Katagum Bauchi 1638 Not Gazetted
+Bauchi,8,Eldewo,Shira,Shira,1040,1040.0,Not Gazetted,,,,,,0,8 Eldewo Shira Bauchi 1040 Not Gazetted
+Bauchi,9,Kufa,Alkaleri,Alkaleri,13750,13750.0,Gazetted,,,,,,0,9 Kufa Alkaleri Bauchi 13750 Gazetted
+Bauchi,10,Tashar Maje,Ningi,Ningi,1036,1036.0,Gazetted,,,,,,0,10 Tashar Maje Ningi Bauchi 1036 Gazetted
+Bauchi,11,Jimi,Ningi,Ningi,808,808.0,Gazetted,,,,,,0,11 Jimi Ningi Bauchi 808 Gazetted
+Bauchi,12,Balma,Ningi,Ningi,14400,14400.0,Gazetted,,,,,,0,12 Balma Ningi Bauchi 14400 Gazetted
+Bauchi,13,Yautare,Darazo,Darazo,27117.3,27117.3,Gazetted,,,,,,0,13 Yautare Darazo Bauchi 27117.3 Gazetted
+Bauchi,14,Aliya,Darazo,Darazo,41203,41203.0,Gazetted,,,,,,0,14 Aliya Darazo Bauchi 41203 Gazetted
+Bauchi,15,Buri-Buri,Darazo,Darazo,42065,42065.0,Gazetted,,,,,,4,15 Buri-Buri Darazo Bauchi 42065 Gazetted
+Bauchi,16,Dare/Zala,Ganjuwa,Ganjuwa,3807,3807.0,Gazetted,,10.7793,10.1881,lga_match,Dare,2,16 Dare/Zala Ganjuwa Bauchi 3807 Gazetted
+Bauchi,17,Tulai,Ganjuwa,Ganjuwa,9911,9911.0,Gazetted,,,,,,0,17 Tulai Ganjuwa Bauchi 9911 Gazetted
+Bauchi,18,Gulli,Toro,Toro,135,135.0,Gazetted,,,,,,0,18 Gulli Toro Bauchi 135 Gazetted
+Bauchi,19,Guggau,Toro,Toro,2600,2600.0,Gazetted,,,,,,0,19 Guggau Toro Bauchi 2600 Gazetted
+Bauchi,20,Bamgim,Dass,Dass,2800,2800.0,Gazetted,,,,,,0,20 Bamgim Dass Bauchi 2800 Gazetted
+Bauchi,21,Sakare,Dass,Dass,2730,2730.0,Gazetted,,,,,,0,21 Sakare Dass Bauchi 2730 Gazetted
+Bauchi,22,D/Dajin (Jirr),Tafawa Balewa,Tafawa-Balewa,326,326.0,Gazetted,,,,,,0,22 D/Dajin (Jirr) Tafawa Balewa Bauchi 326 Gazetted
+Bauchi,23,Burgel,Tafawa Balewa,Tafawa-Balewa,2437,2437.0,Gazetted,,,,,,0,23 Burgel Tafawa Balewa Bauchi 2437 Gazetted
+Bauchi,24,Udubo,Gamawa,Gamawa,21200,21200.0,Gazetted,Fully developed under SLDP,,,,,0,24 Udubo Gamawa Bauchi 21200 Gazetted Fully developed under SLDP
+Bauchi,25,Dajin Lizai,Katagum,Katagum,,,Gazetted,,,,,,0,25 Dajin Lizai Katagum Bauchi Gazetted
+Bauchi,26,Janyao,Janyaro-Misau,,,,Gazetted,,,,,,0,26 Janyao Janyaro-Misau Bauchi Gazetted
+Bauchi,27,Bayawo,Misau,Misau,523,523.0,Gazetted,,,,,,0,27 Bayawo Misau Bauchi 523 Gazetted
+Bauchi,28,Jarmari,Misau,Misau,2477,2477.0,Gazetted,,,,,,0,28 Jarmari Misau Bauchi 2477 Gazetted
+Bauchi,29,Dagauda,Dambam,Damban,,,Gazetted,,,,,,0,29 Dagauda Dambam Bauchi Gazetted
+Bauchi,30,Jurara,Jamaare,Jama'are,2600,2600.0,Gazetted,,,,,,0,30 Jurara Jamaare Bauchi 2600 Gazetted
+Bauchi,31,Gundumi,Jamaare,Jama'are,2600,2600.0,Gazetted,,,,,,0,31 Gundumi Jamaare Bauchi 2600 Gazetted
+Bauchi,32,Chiyi Yayi,Jamaare,Jama'are,15080,15080.0,Gazetted,,,,,,0,32 Chiyi Yayi Jamaare Bauchi 15080 Gazetted
+Bauchi,33,Chibi yayi - Sansan,Zaki,Zaki,16000,16000.0,Gazetted,,12.0087,10.2218,lga_match,Chibiyayi,1,33 Chibi yayi - Sansan Zaki Bauchi 16000 Gazetted
+Bauchi,34,Sansan,Zaki,Zaki,2340,2340.0,Gazetted,,,,,,0,34 Sansan Zaki Bauchi 2340 Gazetted
+Bauchi,35,Kir Bori-Dalli,Shira,Shira,2340,2340.0,Gazetted,,,,,,0,35 Kir Bori-Dalli Shira Bauchi 2340 Gazetted
+Bauchi,36,Sawi - Adamami,Shira,Shira,,,,,,,,,0,36 Sawi - Adamami Shira Bauchi
+Bauchi,37,Buzuzu,Shira,Shira,1040,1040.0,,,,,,,0,37 Buzuzu Shira Bauchi 1040
+Bauchi,38,Katabarwa,Shira,Shira,1229,1229.0,,,,,,,0,38 Katabarwa Shira Bauchi 1229
+Bauchi,39,Kurba,Shira,Shira,325,325.0,,,,,,,0,39 Kurba Shira Bauchi 325
+Bauchi,40,Chikani Gwarai,Shira,Shira,3750,3750.0,,,,,,,0,40 Chikani Gwarai Shira Bauchi 3750
+Bauchi,41,Gwarai Dagashi,Itas Gadau,Itas/Gadau,,,,,,,,,0,41 Gwarai Dagashi Itas Gadau
+Bauchi,42,Gadau,Itas Gadau,Itas/Gadau,,,,,,,,,0,42 Gadau Itas Gadau
+Benue,1,Ushango,Ushango,Ushongo,2500,2500.0,Not Gazetted,,,,,,0,1 Ushango Ushango Benue 2500 Not Gazetted
+Benue,2,Oturpa/Odonto,Oturpa,,4000,4000.0,Not Gazetted,,,,,,0,2 Oturpa/Odonto Oturpa Benue 4000 Not Gazetted
+Benue,3,Otukpa,Otukpa,Otukpo,4000,4000.0,Not Gazetted,,,,,,0,3 Otukpa Otukpa Benue 4000 Not Gazetted
+Benue,4,Naka,Naka,,4000,4000.0,Not Gazetted,,,,,,0,4 Naka Naka Benue 4000 Not Gazetted
+Benue,5,Ukum,Ukum,Ukum,5000,5000.0,Not Gazetted,,,,,,0,5 Ukum Ukum Benue 5000 Not Gazetted
+Benue,6,Torda Donga,Katsina-Ala,Katsina-Ala,6000,6000.0,Not Gazetted,,,,,,0,6 Torda Donga Katsina-Ala Benue 6000 Not Gazetted
+Benue,7,Gwer,Gwer,,4000,4000.0,Not Gazetted,,,,,,0,7 Gwer Gwer Benue 4000 Not Gazetted
+Benue,8,Oju,Oju,Oju,3000,3000.0,Not Gazetted,,6.8709,8.4219,lga_match,Oju,1,8 Oju Oju Benue 3000 Not Gazetted
+Benue,9,Agila,,,5000,5000.0,,,,,,,0,9 Agila Benue 5000
+Benue,10,Kpata,,,5000,5000.0,,,,,,,0,10 Kpata Benue 5000
+Borno,1,Bashari,Bama,Bama,528,528.0,Gazetted,,12.5125,13.1616,state_unique,Bashari,1,1 Bashari Bama Borno 528 Gazetted
+Borno,2,Abbaram,Bama,Bama,862,862.0,Gazetted,,,,,,0,2 Abbaram Bama Borno 862 Gazetted
+Borno,3,Tabanawa,Bama,Bama,862,862.0,Gazetted,,,,,,0,3 Tabanawa Bama Borno 862 Gazetted
+Borno,4,Gulumba,Bama,Bama,3175,3175.0,Gazetted,,,,,,0,4 Gulumba Bama Borno 3175 Gazetted
+Borno,5,Tamsungu,Bama,Bama,1321,1321.0,Gazetted,,,,,,0,5 Tamsungu Bama Borno 1321 Gazetted
+Borno,6,Degje,Bama,Bama,777,777.0,Gazetted,,,,,,0,6 Degje Bama Borno 777 Gazetted
+Borno,7,Kajibore,Bama,Bama,8545,8545.0,Not Gazetted,,,,,,0,7 Kajibore Bama Borno 8545 Not Gazetted
+Borno,8,Doguma Mboru,Bama,Bama,2253,2253.0,Not Gazetted,,,,,,0,8 Doguma Mboru Bama Borno 2253 Not Gazetted
+Borno,9,Dareljamal,Bama,Bama,7306,7306.0,Not Gazetted,,,,,,0,9 Dareljamal Bama Borno 7306 Not Gazetted
+Borno,10,Kotombe S. Lawanti,Bama,Bama,1608,1608.0,Not Gazetted,,,,,,0,10 Kotombe S. Lawanti Bama Borno 1608 Not Gazetted
+Borno,11,Kassannari,Konduga,Konduga,2590,2590.0,Gazetted,,,,,,0,11 Kassannari Konduga Borno 2590 Gazetted
+Borno,12,Dongo,Mafa,Mafa,1036,1036.0,Gazetted,,12.0808,13.4979,lga_match,Dongo,2,12 Dongo Mafa Borno 1036 Gazetted
+Borno,13,Ngarannam,Mafa,Mafa,2330,2330.0,Gazetted,,11.2201,13.085,state_unique,Ngarannam,1,13 Ngarannam Mafa Borno 2330 Gazetted
+Borno,14,Ngollam,Monguno,Monguno,2330,2330.0,Not Gazetted,,,,,,0,14 Ngollam Monguno Borno 2330 Not Gazetted
+Borno,15,Diksawa,Monguno,Monguno,2331,2331.0,Not Gazetted,,,,,,0,15 Diksawa Monguno Borno 2331 Not Gazetted
+Borno,16,Gajiram,Nganzai,Nganzai,41440,41440.0,Gazetted,,12.4911,13.2122,lga_match,Gajiram,1,16 Gajiram Nganzai Borno 41440 Gazetted
+Borno,17,Badu,Nganzai,Nganzai,5853,5853.0,Gazetted,,12.7033,13.2182,lga_match,Badu,1,17 Badu Nganzai Borno 5853 Gazetted
+Borno,18,Sedagu,Nganzai,Nganzai,4220,4220.0,Gazetted,,,,,,0,18 Sedagu Nganzai Borno 4220 Gazetted
+Borno,19,Mittiram,Magumeri,Magumeri,3120,3120.0,Gazetted,,,,,,0,19 Mittiram Magumeri Borno 3120 Gazetted
+Borno,20,Jauro Yaya,Magumeri,Magumeri,12235,12235.0,Gazetted,,10.4345,11.7008,state_unique,Jauro Yaya,1,20 Jauro Yaya Magumeri Borno 12235 Gazetted
+Borno,21,Kwana Kura,Askira,Askira/Uba,12550,12550.0,Not Gazetted,,,,,,0,21 Kwana Kura Askira Borno 12550 Not Gazetted
+Borno,22,Kushe Kushe,Gwoza,Gwoza,870,870.0,Not Gazetted,,,,,,0,22 Kushe Kushe Gwoza Borno 870 Not Gazetted
+Borno,23,Askira,Askira,Askira/Uba,9324,9324.0,Not Gazetted,,10.6517,12.9132,lga_match,Askira,1,23 Askira Askira Borno 9324 Not Gazetted
+Borno,24,Ngulde,Askira,Askira/Uba,23310,23310.0,Not Gazetted,,,,,,0,24 Ngulde Askira Borno 23310 Not Gazetted
+Borno,25,Ngohi,Askira,Askira/Uba,25900,25900.0,Not Gazetted,,10.6723,12.6905,lga_match,Ngohi,1,25 Ngohi Askira Borno 25900 Not Gazetted
+Borno,26,Kimba Ritawa,Biu,Biu,28450,28450.0,Gazetted,,,,,,0,26 Kimba Ritawa Biu Borno 28450 Gazetted
+Borno,27,Buratai,Biu,Biu,5724,5724.0,Not Gazetted,,10.9063,12.0891,lga_match,Buratai,2,27 Buratai Biu Borno 5724 Not Gazetted
+Borno,28,Kitha-Kalgo,Biu,Biu,11655,11655.0,Not Gazetted,,,,,,0,28 Kitha-Kalgo Biu Borno 11655 Not Gazetted
+Borno,29,Bam,Biu,Biu,2849,2849.0,Not Gazetted,,10.9725,12.0353,lga_match,Bam,4,29 Bam Biu Borno 2849 Not Gazetted
+Borno,30,Miringa,Biu,Biu,4797,4797.0,Not Gazetted,,10.7321,12.1448,lga_match,Miringa,1,30 Miringa Biu Borno 4797 Not Gazetted
+Borno,31,Auno,Auno,,360,360.0,Not Gazetted,,,,,,2,31 Auno Auno Borno 360 Not Gazetted
+Borno,32,Magadan,Kaga,Kaga,73700,73700.0,Not Gazetted,,,,,,0,32 Magadan Kaga Borno 73700 Not Gazetted
+Borno,33,Durgo,Ngala,Ngala,1036,1036.0,Not Gazetted,,,,,,0,33 Durgo Ngala Borno 1036 Not Gazetted
+Borno,34,Kodowu,,,5746,5746.0,Not Gazetted,,,,,,0,34 Kodowu Borno 5746 Not Gazetted
+Borno,35,Gazaful,Dikwa,Dikwa,21519,21519.0,Not Gazetted,,,,,,0,35 Gazaful Dikwa Borno 21519 Not Gazetted
+Borno,36,Mana Waji,Konduga,Konduga,3525,3525.0,Not Gazetted,,,,,,3,36 Mana Waji Konduga Borno 3525 Not Gazetted
+Borno,37,Dambiye,Bama,Bama,600,600.0,Not Gazetted,,,,,,0,37 Dambiye Bama Borno 600 Not Gazetted
+Borno,38,Alagarno,Bama,Bama,978,978.0,Not Gazetted,,,,,,5,38 Alagarno Bama Borno 978 Not Gazetted
+Borno,39,Wala Biri,Bama,Bama,,,Not Gazetted,,,,,,0,39 Wala Biri Bama Borno Not Gazetted
+Borno,40,Alajiri,Bama,Bama,,,Not Gazetted,,,,,,3,40 Alajiri Bama Borno Not Gazetted
+Borno,41,Alata,Bama,Bama,,,Not Gazetted,,,,,,0,41 Alata Bama Borno Not Gazetted
+Borno,42,Naba,Bama,Bama,,,Not Gazetted,,,,,,0,42 Naba Bama Borno Not Gazetted
+Borno,43,Kajibore,Bama,Bama,,,Not Gazetted,,,,,,0,43 Kajibore Bama Borno Not Gazetted
+Borno,44,Bila Yaga,Gwoza,Gwoza,15540,15540.0,Not Gazetted,,,,,,0,44 Bila Yaga Gwoza Borno 15540 Not Gazetted
+Borno,45,Sambisa,Gwoza,Gwoza,4800,4800.0,Not Gazetted,,,,,,0,45 Sambisa Gwoza Borno 4800 Not Gazetted
+Borno,46,Dale,Gwoza,Gwoza,2590,2590.0,Not Gazetted,,,,,,0,46 Dale Gwoza Borno 2590 Not Gazetted
+Borno,47,Locodasa,Gwoza,Gwoza,6480,6480.0,Not Gazetted,,,,,,0,47 Locodasa Gwoza Borno 6480 Not Gazetted
+Borno,48,Yamtaje,Gwoza,Gwoza,4800,4800.0,Not Gazetted,,,,,,0,48 Yamtaje Gwoza Borno 4800 Not Gazetted
+Borno,49,Tige,Gwoza,Gwoza,2480,2480.0,Not Gazetted,,,,,,0,49 Tige Gwoza Borno 2480 Not Gazetted
+Borno,50,Dulka,Gwoza,Gwoza,1120,1120.0,Not Gazetted,,,,,,0,50 Dulka Gwoza Borno 1120 Not Gazetted
+Borno,51,Gur Lawanbe,Gwoza,Gwoza,16926,16926.0,Not Gazetted,,,,,,0,51 Gur Lawanbe Gwoza Borno 16926 Not Gazetted
+Borno,52,Ratawa,Gwoza,Gwoza,46632,46632.0,Not Gazetted,,,,,,0,52 Ratawa Gwoza Borno 46632 Not Gazetted
+Borno,53,Kanamma,Damboa,Damboa,,,Not Gazetted,,,,,,0,53 Kanamma Damboa Borno Not Gazetted
+Borno,54,Yerwa,Damboa,Damboa,,,Not Gazetted,,11.21,12.8739,lga_match,Yerwa,1,54 Yerwa Damboa Borno Not Gazetted
+Borno,55,Bolori,Kukawa,Kukawa,,,Not Gazetted,,,,,,0,55 Bolori Kukawa Borno Not Gazetted
+Borno,56,Wuyaram,Monguno,Monguno,7600,7600.0,Not Gazetted,,,,,,0,56 Wuyaram Monguno Borno 7600 Not Gazetted
+Gombe,1,Wawa/Zange,Dukku,Dukku,"145,000",145000.0,Gazetted,Fully developed by FAO,10.5733,10.7641,lga_match,Zange,2,"1 Wawa/Zange Dukku Gombe 145,000 Gazetted Fully developed by FAO"
+Gombe,2,Jore-Bojude,Kwami,Kwami,6120,6120.0,Gazetted,,,,,,0,2 Jore-Bojude Kwami Gombe 6120 Gazetted
+Gombe,3,Kolale,Kwami,Kwami,1520,1520.0,Gazetted,,,,,,0,3 Kolale Kwami Gombe 1520 Gazetted
+Gombe,4,Nono-Deba,Y/Deba,,217,217.0,Gazetted,,,,,,0,4 Nono-Deba Y/Deba Gombe 217 Gazetted
+Gombe,5,Ahmadu,Akko,Akko,2891,2891.0,Not Gazetted,,,,,,0,5 Ahmadu Akko Gombe 2891 Not Gazetted
+Gombe,6,Tukulma/Pindiga,Akko,Akko,18700,18700.0,Not Gazetted,,9.9843,10.9526,lga_match,Pindiga,2,6 Tukulma/Pindiga Akko Gombe 18700 Not Gazetted
+Gombe,7,Koburga Shela,Billiri,Billiri,1250,1250.0,Not Gazetted,,,,,,0,7 Koburga Shela Billiri Gombe 1250 Not Gazetted
+Gombe,8,Kobulo,Dukku,Dukku,2553,2553.0,Not Gazetted,,,,,,0,8 Kobulo Dukku Gombe 2553 Not Gazetted
+Gombe,9,Jamari,Dukku,Dukku,6400,6400.0,Not Gazetted,,11.0486,10.9368,lga_match,Jamari,1,9 Jamari Dukku Gombe 6400 Not Gazetted
+Gombe,10,Talasse/Rafele,Balanga,Balanga,17400,17400.0,Not Gazetted,,9.9689,11.6795,lga_match,Talasse,1,10 Talasse/Rafele Balanga Gombe 17400 Not Gazetted
+Gombe,11,Cham,Balanga,Balanga,1560,1560.0,Not Gazetted,,,,,,0,11 Cham Balanga Gombe 1560 Not Gazetted
+Gombe,12,Nyuwar,Balanga,Balanga,,,Not Gazetted,,,,,,0,12 Nyuwar Balanga Gombe Not surveyed Not Gazetted
+Gombe,13,Wendu Jabe,Kwami,Kwami,2400,2400.0,Not Gazetted,,,,,,0,13 Wendu Jabe Kwami Gombe 2400 Not Gazetted
+Gombe,14,Dohu,Kwami,Kwami,271,271.0,Not Gazetted,,,,,,0,14 Dohu Kwami Gombe 271 Not Gazetted
+Gombe,15,Gafara/Dukku,Kwami,Kwami,,,Not Gazetted,,10.6147,11.4215,lga_match,Gafara,2,15 Gafara/Dukku Kwami Gombe Not surveyed Not Gazetted
+Gombe,16,Liji,Y/Deba,,630,630.0,Not Gazetted,,,,,,0,16 Liji Y/Deba Gombe 630 Not Gazetted
+Gombe,17,Kurjele,Y/Deba,,1560,1560.0,Not Gazetted,,,,,,0,17 Kurjele Y/Deba Gombe 1560 Not Gazetted
+Gombe,18,Wuro Arsi,F/Kaye,Funakaye,5280,5280.0,Not Gazetted,,,,,,0,18 Wuro Arsi F/Kaye Gombe 5280 Not Gazetted
+Gombe,19,Kubto Daniski,F/Kaye,Funakaye,1205,1205.0,Not Gazetted,,,,,,0,19 Kubto Daniski F/Kaye Gombe 1205 Not Gazetted
+Gombe,20,Filiya,Shongom,Shomgom,1300,1300.0,Not Gazetted,,9.5814,11.1006,lga_match,Filiya,1,20 Filiya Shongom Gombe 1300 Not Gazetted
+Gombe,21,Gamko,Nafada,Nafada,1400,1400.0,Not Gazetted,,,,,,0,21 Gamko Nafada Gombe 1400 Not Gazetted
+Gombe,22,Tsawan/Kureje,Y/Deba,,,,Not Gazetted,,,,,,0,22 Tsawan/Kureje Y/Deba Gombe Not Surveyed Not Gazetted
+Gombe,23,Wala-Waja,Balange,Balanga,3721,3721.0,Not Gazetted,,9.9867,11.6599,lga_match,Wala Waja,1,23 Wala-Waja Balange Gombe 3721 Not Gazetted
+Jigawa,1,Gabargal,,,8000,8000.0,Gazetted,,,,,,0,1 Gabargal Jigawa 8000 Gazetted
+Jigawa,2,Sankara,,,5555,5555.0,Gazetted,,,,,,0,2 Sankara Jigawa 5555 Gazetted
+Kaduna,1,Kachia,Kachia,Kachia,73000,73000.0,Gazetted,Fully developed under SLDP,9.8714,7.9565,lga_match,Kachia,1,1 Kachia Kachia Kaduna 73000 Gazetted Fully developed under SLDP
+Kaduna,2,Gayam,B/Gwari,,11612,11612.0,Gazetted,,,,,,0,2 Gayam B/Gwari Kaduna 11612 Gazetted
+Kaduna,3,Kagarko,Kagarko,Kagarko,2800,2800.0,Not Gazetted,,9.4937,7.6978,lga_match,Kagarko,1,3 Kagarko Kagarko Kaduna 2800 Not Gazetted
+Kaduna,4,Gwanju,Gwantu,,20200,20200.0,Not Gazetted,,,,,,0,4 Gwanju Gwantu Kaduna 20200 Not Gazetted
+Kaduna,5,Damau,Kubau,Kubau,5200,5200.0,Gazetted,,10.9003,8.4351,lga_match,Damau,1,5 Damau Kubau Kaduna 5200 Gazetted
+Kaduna,6,Gamagira,Soba,Soba,6400,6400.0,Not Gazetted,,,,,,0,6 Gamagira Soba Kaduna 6400 Not Gazetted
+Kaduna,7,Dogon Dawa,B/Gwari,,9900,9900.0,Not Gazetted,,,,,,0,7 Dogon Dawa B/Gwari Kaduna 9900 Not Gazetted
+Kebbi,1,Bagiza,Arewa,,"19,000",19000.0,Not Gazetted,,,,,,0,"1 Bagiza Arewa Kebbi 19,000 Not Gazetted"
+Kebbi,2,Bui,Arewa,,21000,21000.0,Not Gazetted,,,,,,0,2 Bui Arewa Kebbi 21000 Not Gazetted
+Kebbi,3,Kangiwa,Arewa,,14000,14000.0,Not Gazetted,,,,,,2,3 Kangiwa Arewa Kebbi 14000 Not Gazetted
+Kebbi,4,Augie,Augei,Augie,24000,24000.0,Gazetted,,,,,,0,4 Augie Augei Kebbi 24000 Gazetted
+Kebbi,5,Lailaba,Argungu,Argungu,14000,14000.0,Not Gazetted,,,,,,0,5 Lailaba Argungu Kebbi 14000 Not Gazetted
+Kebbi,6,Sabla/Damari,Augie,Augie,24000,24000.0,Not Gazetted,,,,,,0,6 Sabla/Damari Augie Kebbi 24000 Not Gazetted
+Kebbi,7,Farin Ruwa,Bagudu,Bagudo,148000,148000.0,Not Gazetted,,,,,,2,7 Farin Ruwa Bagudu Kebbi 148000 Not Gazetted
+Kebbi,8,Tsamiya,Bagudu,Bagudo,25000,25000.0,Not Gazetted,,,,,,4,8 Tsamiya Bagudu Kebbi 25000 Not Gazetted
+Kebbi,9,Sambe,Bagudu,Bagudo,60000,60000.0,Not Gazetted,,,,,,0,9 Sambe Bagudu Kebbi 60000 Not Gazetted
+Kebbi,10,Gayawa,Birnin Kebbi,BirninKebbi,3000,3000.0,Not Gazetted,,,,,,0,10 Gayawa Birnin Kebbi Kebbi 3000 Not Gazetted
+Kebbi,11,Hilema,Bunza,Bunza,14000,14000.0,Not Gazetted,,12.3455,3.9032,state_unique,Hilema,1,11 Hilema Bunza Kebbi 14000 Not Gazetted
+Kebbi,12,Shiko,Dandi,Dandi,21000,21000.0,Not Gazetted,,12.4111,3.6679,state_unique,Shiko,1,12 Shiko Dandi Kebbi 21000 Not Gazetted
+Kebbi,13,Maga,Danko-Wasagu,DankoWasagu,21000,21000.0,Not Gazetted,,,,,,0,13 Maga Danko-Wasagu Kebbi 21000 Not Gazetted
+Kebbi,14,Ribah,Danko-Wasagu,DankoWasagu,4000,4000.0,Not Gazetted,,11.3974,5.4865,lga_match,Ribah,1,14 Ribah Danko-Wasagu Kebbi 4000 Not Gazetted
+Kebbi,15,Unashi,Danko-Wasagu,DankoWasagu,24000,24000.0,Not Gazetted,,,,,,0,15 Unashi Danko-Wasagu Kebbi 24000 Not Gazetted
+Kebbi,16,Dalijan/Falali,Gwandu,Gwandu,16000,16000.0,Not Gazetted,,,,,,0,16 Dalijan/Falali Gwandu Kebbi 16000 Not Gazetted
+Kebbi,17,Andarai,Maiyama,Maiyama,7000,7000.0,Not Gazetted,,,,,,0,17 Andarai Maiyama Kebbi 7000 Not Gazetted
+Kebbi,18,Janbirni,Sakaba,Sakaba,23000,23000.0,Not Gazetted,,,,,,0,18 Janbirni Sakaba Kebbi 23000 Not Gazetted
+Kebbi,19,Birnin Yauri,Yauri,Yauri,16000,16000.0,Not Gazetted,,,,,,0,19 Birnin Yauri Yauri Kebbi 16000 Not Gazetted
+Kebbi,20,Giron Masa,Shanga,Shanga,12000,12000.0,Not Gazetted,,,,,,0,20 Giron Masa Shanga Kebbi 12000 Not Gazetted
+Kebbi,21,Tungar Giwa,Shanga,Shanga,17000,17000.0,Not Gazetted,,,,,,0,21 Tungar Giwa Shanga Kebbi 17000 Not Gazetted
+Kebbi,22,Tadurga,Zuru,Zuru,16000,16000.0,Not Gazetted,,11.5425,5.3656,lga_match,Tadurga,1,22 Tadurga Zuru Kebbi 16000 Not Gazetted
+Kebbi,23,Maikende,Fakai,Fakai,28000,28000.0,,,,,,,0,23 Maikende Fakai Kebbi 28000
+Kebbi,24,Zuguru,B/Kebbi,,10000,10000.0,Not Gazetted,,12.4079,4.0755,state_unique,Zuguru,1,24 Zuguru B/Kebbi Kebbi 10000 Not Gazetted
+Kogi,1,AbejuKolo,Omala,Omala,7620,7620.0,Gazetted,,7.8681,7.5091,lga_match,Abejukolo,1,1 AbejuKolo Omala Kogi 7620 Gazetted
+Kogi,2,Ayangan,Kabba/Bunu,Kabba/Bunu,1440,1440.0,Not Gazetted,,,,,,0,2 Ayangan Kabba/Bunu Kogi 1440 Not Gazetted
+Kogi,3,Achekeroku,,,3685,3685.0,Not Gazetted,,,,,,0,3 Achekeroku Kogi 3685 Not Gazetted
+Kogi,4,Adavi Osara,Adavi,Adavi,3500,3500.0,Not Gazetted,,,,,,0,4 Adavi Osara Adavi Kogi 3500 Not Gazetted
+Kogi,5,Ebba,,,4530,4530.0,Not Gazetted,,,,,,0,5 Ebba Kogi 4530 Not Gazetted
+Kwara,1,Gidan Magajiya,Baruten,Baruten,21156,21156.0,Gazetted,Fully Develop under SLDP,,,,,0,1 Gidan Magajiya Baruten Kwara 21156 Gazetted Fully Develop under SLDP
+Kwara,2,Lata,Patigi/Edu/Ifelodun,,20232,20232.0,Not Gazetted,,,,,,0,2 Lata Patigi/Edu/Ifelodun Kwara 20232 Not Gazetted
+Kwara,3,Nweni,Nweri,,9065,9065.0,Not Gazetted,,,,,,0,3 Nweni Nweri Kwara 9065 Not Gazetted
+Kwara,4,Kinikini,Kaiama,Kaiama,16449,16449.0,Not Gazetted,,,,,,0,4 Kinikini Kaiama Kwara 16449 Not Gazetted
+Kwara,5,Woru,Baruten,Baruten,18583,18583.0,Not Gazetted,,8.7167,4.9,state_unique,Woru,1,5 Woru Baruten Kwara 18583 Not Gazetted
+Kwara,6,Moli,Baruten,Baruten,19353.7,19353.7,Not Gazetted,,,,,,0,6 Moli Baruten Kwara 19353.7 Not Gazetted
+Kwara,7,Olodan,Ifelodon,Ifelodun,3626,3626.0,Not Gazetted,,8.4896,5.0801,lga_match,Olodan,1,7 Olodan Ifelodon Kwara 3626 Not Gazetted
+Kwara,8,Ukuta,Baruten,Baruten,6451.6,6451.6,Not Gazetted,,,,,,0,8 Ukuta Baruten Kwara 6451.6 Not Gazetted
+Kwara,9,Alapa,Asa,Asa,3626,3626.0,Not Gazetted,,,,,,0,9 Alapa Asa Kwara 3626 Not Gazetted
+Kwara,10,Babanla,Ifelodon,Ifelodun,4420,4420.0,Not Gazetted,,,,,,0,10 Babanla Ifelodon Kwara 4420 Not Gazetted
+Kwara,11,Chita,Edu,Edu,4403,4403.0,Not Gazetted,,8.9167,5.15,lga_match,Chita,1,11 Chita Edu Kwara 4403 Not Gazetted
+Kwara,12,Igbaja,Ifelodon,Ifelodun,3626,3626.0,Not Gazetted,,8.3833,4.8833,lga_match,Igbaja,1,12 Igbaja Ifelodon Kwara 3626 Not Gazetted
+Kwara,13,Oro,Edu,Edu,1300,1300.0,Not Gazetted,,8.2338,4.8847,state_unique,Oro,1,13 Oro Edu Kwara 1300 Not Gazetted
+Kwara,14,Sharagi,Edu,Edu,6800,6800.0,Not Gazetted,,,,,,0,14 Sharagi Edu Kwara 6800 Not Gazetted
+Kwara,15,Kaiama,Kaiama,Kaiama,3620,3620.0,Not Gazetted,,9.6099,3.9414,lga_match,Kaiama,2,15 Kaiama Kaiama Kwara 3620 Not Gazetted
+Kwara,16,Shao,Moro,Moro,3629,3629.0,Not Gazetted,,,,,,0,16 Shao Moro Kwara 3629 Not Gazetted
+Kwara,17,Omi Aran,Isin,Isin,1000,1000.0,Not Gazetted,,,,,,0,17 Omi Aran Isin Kwara 1000 Not Gazetted
+Nasarawa,1,Awe,Awe,Awe,26000,26000.0,Gazetted,,8.1,9.1337,lga_match,Awe,2,1 Awe Awe Nasarawa 26000 Gazetted
+Nasarawa,2,Keana,Keana,Keana,17000,17000.0,Gazetted,,,,,,0,2 Keana Keana Nasarawa 17000 Gazetted
+Nasarawa,3,Doma,Doma,Doma,17000,17000.0,Gazetted,,8.3923,8.3565,lga_match,Doma,1,3 Doma Doma Nasarawa 17000 Gazetted
+Nasarawa,4,Wamba-Ukaya,Wamba,Wamba,17000,17000.0,Gazetted,,,,,,0,4 Wamba-Ukaya Wamba Nasarawa 17000 Gazetted
+Nasarawa,5,Kurudu,Nasarawa,Nasarawa,17000,17000.0,Gazetted,,,,,,0,5 Kurudu Nasarawa Nasarawa 17000 Gazetted
+Nasarawa,6,Assakio,Lafia,Lafia,17000,17000.0,Gazetted,,,,,,0,6 Assakio Lafia Nasarawa 17000 Gazetted
+Nasarawa,7,Gitata,Karu,Karu,17000,17000.0,Gazetted,,,,,,0,7 Gitata Karu Nasarawa 17000 Gazetted
+Niger,1,Isohon Lapai (B/Aza,Lapai,Lapai,2611,2611.0,Not Gazetted,,,,,,0,1 Isohon Lapai (B/Aza Lapai Niger 2611 Not Gazetted
+Niger,2,Dada Be Kpesuyu,Lapai,Lapai,1536,1536.0,Not Gazetted,,,,,,0,2 Dada Be Kpesuyu Lapai Niger 1536 Not Gazetted
+Niger,3,Ekogi,Agaie,Agaie,2099,2099.0,Not Gazetted,,,,,,0,3 Ekogi Agaie Niger 2099 Not Gazetted
+Niger,4,Nda Dakun,Agaie,Agaie,4609,4609.0,Not Gazetted,,,,,,0,4 Nda Dakun Agaie Niger 4609 Not Gazetted
+Niger,5,Nankokan,Agaie,Agaie,2560,2560.0,Not Gazetted,,,,,,0,5 Nankokan Agaie Niger 2560 Not Gazetted
+Niger,6,Audu Kenchi,Lavun,Lavun,,,Not Gazetted,,,,,,0,6 Audu Kenchi Lavun Niger Not Gazetted
+Niger,7,Irri,Magama,Magama,14080,14080.0,Gazetted,,,,,,0,7 Irri Magama Niger 14080 Gazetted
+Niger,8,Libbelle,Magama,Magama,2304,2304.0,Not Gazetted,,,,,,0,8 Libbelle Magama Niger 2304 Not Gazetted
+Niger,9,Allawa,Rafi,Rafi,3072,3072.0,Not Gazetted,,,,,,0,9 Allawa Rafi Niger 3072 Not Gazetted
+Niger,10,Garun Gabas,Rafi,Rafi,2920,2920.0,Not Gazetted,,,,,,0,10 Garun Gabas Rafi Niger 2920 Not Gazetted
+Niger,11,Tunga Bako,Rafi,Rafi,3840,3840.0,Not Gazetted,,,,,,0,11 Tunga Bako Rafi Niger 3840 Not Gazetted
+Niger,12,Ugu,Rafi,Rafi,3640,3640.0,Not Gazetted,,,,,,0,12 Ugu Rafi Niger 3640 Not Gazetted
+Niger,13,Funa Funa,Mariga,Mariga,12700,12700.0,Not Gazetted,,,,,,0,13 Funa Funa Mariga Niger 12700 Not Gazetted
+Niger,14,Masuga,Mariga,Mariga,2304,2304.0,Not Gazetted,,,,,,0,14 Masuga Mariga Niger 2304 Not Gazetted
+Niger,15,Bobi,Mariga,Mariga,30222,30222.0,Gazetted,Fully developed under SNDP,10.2852,5.909,lga_match,Bobi,1,15 Bobi Mariga Niger 30222 Gazetted Fully developed under SNDP
+Niger,16,Kateregi,Gbako,Gbako,4906,4906.0,Not Gazetted,,,,,,0,16 Kateregi Gbako Niger 4906 Not Gazetted
+Niger,17,Edotsu,Gbako,Gbako,4906,4906.0,Not Gazetted,,9.049,6.4026,state_unique,Edotsu,1,17 Edotsu Gbako Niger 4906 Not Gazetted
+Niger,18,Sheyi,Shiroro,Shiroro,6000,6000.0,Not Gazetted,,,,,,0,18 Sheyi Shiroro Niger 6000 Not Gazetted
+Plateau,1,Wase - Lamba Bashar,Wase,Wase,74000,74000.0,Gazetted,Developed by FAO,9.0953,9.9581,lga_match,Wase,1,1 Wase - Lamba Bashar Wase Plateau 74000 Gazetted Developed by FAO
+Plateau,2,Garga Ja'ar,Kanem,Kanam,8000,8000.0,Not Gazetted,,,,,,0,2 Garga Ja'ar Kanem Plateau 8000 Not Gazetted
+Plateau,3,Geopang-Ya-anyi,Shedam,Shendam,10000,10000.0,Not Gazetted,,,,,,0,3 Geopang-Ya-anyi Shedam Plateau 10000 Not Gazetted
+Plateau,4,Gomo Daji,Kanke,Kanke,10000,10000.0,Not Gazetted,,,,,,0,4 Gomo Daji Kanke Plateau 10000 Not Gazetted
+Plateau,5,Magama,Langtang,LangtangNorth,5000,5000.0,Not Gazetted,,,,,,0,5 Magama Langtang Plateau 5000 Not Gazetted
+Plateau,6,Nangu,Mangu,Mangu,10000,10000.0,Not Gazetted,,,,,,0,6 Nangu Mangu Plateau 10000 Not Gazetted
+Plateau,7,Dawaki,Pankshin,Pankshin,10000,10000.0,Not Gazetted,,,,,,0,7 Dawaki Pankshin Plateau 10000 Not Gazetted
+Plateau,8,Mbar,Mangu,Mangu,5000,5000.0,Not Gazetted,,9.2683,8.9432,state_unique,Mbar,1,8 Mbar Mangu Plateau 5000 Not Gazetted
+Sokoto,1,Girkau,Kebbe,Kebbe,,,Not Gazetted,,12.1393,4.8188,lga_match,Girkau,1,1 Girkau Kebbe Sokoto Not Gazetted
+Sokoto,2,Danbatu,Kebbe,Kebbe,,,Not Gazetted,,,,,,0,2 Danbatu Kebbe Sokoto Not Gazetted
+Sokoto,3,Masu,Tambuwal,Tambuwal,12400,12400.0,Gazetted,,12.2753,4.6769,lga_match,Masu,1,3 Masu Tambuwal Sokoto 12400 Gazetted
+Sokoto,4,Dogo Daji,Tambuwal,Tambuwal,6400,6400.0,Not Gazetted,,,,,,0,4 Dogo Daji Tambuwal Sokoto 6400 Not Gazetted
+Sokoto,5,Shagari,Yabo,Yabo,4800,4800.0,Not Gazetted,,12.6276,4.9927,lga_match,Shagari,1,5 Shagari Yabo Sokoto 4800 Not Gazetted
+Sokoto,6,Magwanho,Tangaza,Tangaza,4800,4800.0,Gazetted,,,,,,0,6 Magwanho Tangaza Sokoto 4800 Gazetted
+Sokoto,7,Birnin Wari,Tangaza,Tangaza,4500,4500.0,,,13.1075,4.7324,state_unique,Birnin Wari,1,7 Birnin Wari Tangaza Sokoto 4500
+Sokoto,8,Tullum Gwanku,Silame,Silame,7200,7200.0,Gazetted,,,,,,0,8 Tullum Gwanku Silame Sokoto 7200 Gazetted
+Sokoto,9,Dantasako,Wurno,Wurno,6000,6000.0,Gazetted,,,,,,0,9 Dantasako Wurno Sokoto 6000 Gazetted
+Sokoto,10,Benindo,Wurno,Wurno,9000,9000.0,Gazetted,,,,,,0,10 Benindo Wurno Sokoto 9000 Gazetted
+Sokoto,11,Zara,Dange,,6800,6800.0,Gazetted,,,,,,0,11 Zara Dange Sokoto 6800 Gazetted
+Sokoto,12,Tsarike,Kware,Kware,8200,8200.0,Gazetted,,,,,,0,12 Tsarike Kware Sokoto 8200 Gazetted
+Sokoto,13,Wamakko,Sokoto,,7200,7200.0,Not Gazetted,,,,,,0,13 Wamakko Sokoto Sokoto 7200 Not Gazetted
+Sokoto,14,Tsatsumbe,Kebbe,Kebbe,,,Not Gazetted,,,,,,0,14 Tsatsumbe Kebbe Sokoto Not Gazetted
+Sokoto,15,Tsauna,Sokoto,,11483,11483.0,Gazetted,,,,,,0,15 Tsauna Sokoto Sokoto 11483 Gazetted
+Taraba,1,Kirim,Karim Lamido,KarimLamido,1800,1800.0,Gazetted,,,,,,0,1 Kirim Karim Lamido Taraba 1800 Gazetted
+Taraba,2,Didango,Karim Lamido,KarimLamido,1500,1500.0,Gazetted,,9.159,11.0407,lga_match,Didango,2,2 Didango Karim Lamido Taraba 1500 Gazetted
+Taraba,3,Jibu,Wukari,Wukari,1500,1500.0,Gazetted,,,,,,0,3 Jibu Wukari Taraba 1500 Gazetted
+Taraba,4,Dingding,Zing,Zing,2400,2400.0,Gazetted,,,,,,0,4 Dingding Zing Taraba 2400 Gazetted
+Taraba,5,Yanko,Zing,Zing,2000,2000.0,Gazetted,,,,,,0,5 Yanko Zing Taraba 2000 Gazetted
+Taraba,6,Sunkani,Ardo Kola,Ardo-Kola,2100,2100.0,Gazetted,,8.704,11.2583,lga_match,Sunkani,1,6 Sunkani Ardo Kola Taraba 2100 Gazetted
+Taraba,7,Genkwe Assen,Donga,Donga,11500,11500.0,Gazetted,,,,,,0,7 Genkwe Assen Donga Taraba 11500 Gazetted
+Taraba,8,Wure Mallum,Ardo Kola,Ardo-Kola,2600,2600.0,Gazetted,,,,,,0,8 Wure Mallum Ardo Kola Taraba 2600 Gazetted
+Taraba,9,Jeb-Jeb (Muri),K/Lamido,KarimLamido,2000,2000.0,Not Gazetted,,9.1882,10.8839,lga_match,Muri,1,9 Jeb-Jeb (Muri) K/Lamido Taraba 2000 Not Gazetted
+Taraba,10,Mioko-Muri,K/Lamido,KarimLamido,1800,1800.0,Not Gazetted,,9.1882,10.8839,lga_match,Muri,1,10 Mioko-Muri K/Lamido Taraba 1800 Not Gazetted
+Taraba,11,Binnari,K/Lamido,KarimLamido,2200,2200.0,Not Gazetted,,,,,,0,11 Binnari K/Lamido Taraba 2200 Not Gazetted
+Taraba,12,Abbare,Lau,Lau,1600,1600.0,Not Gazetted,,9.25,11.6167,lga_match,Abbare,1,12 Abbare Lau Taraba 1600 Not Gazetted
+Taraba,13,Mannag,Yprro,Yorro,2000,2000.0,Not Gazetted,,,,,,0,13 Mannag Yprro Taraba 2000 Not Gazetted
+Taraba,14,Mahanga,Wukari,Wukari,9000,9000.0,Not Gazetted,,,,,,0,14 Mahanga Wukari Taraba 9000 Not Gazetted
+Taraba,15,Ritti,Wukari,Wukari,3000,3000.0,Not Gazetted,,,,,,0,15 Ritti Wukari Taraba 3000 Not Gazetted
+Taraba,16,Gidan Idi,Wukari,Wukari,2800,2800.0,Not Gazetted,,,,,,0,16 Gidan Idi Wukari Taraba 2800 Not Gazetted
+Taraba,17,Sandi,Wukari,Wukari,3000,3000.0,Not Gazetted,,,,,,0,17 Sandi Wukari Taraba 3000 Not Gazetted
+Taraba,18,Ibi,Ibi,Ibi,1500,1500.0,Not Gazetted,,8.1822,9.7473,lga_match,Ibi,1,18 Ibi Ibi Taraba 1500 Not Gazetted
+Taraba,19,Arufu,Wukari,Wukari,2000,2000.0,Not Gazetted,,,,,,0,19 Arufu Wukari Taraba 2000 Not Gazetted
+Taraba,20,Tuwari,Wukari,Wukari,2300,2300.0,Not Gazetted,,,,,,0,20 Tuwari Wukari Taraba 2300 Not Gazetted
+Taraba,22,Laguma,Zing,Zing,1500,1500.0,Not Gazetted,,,,,,0,22 Laguma Zing Taraba 1500 Not Gazetted
+Taraba,23,Mbiya,Takum,Takum,11500,11500.0,Not Gazetted,,,,,,0,23 Mbiya Takum Taraba 11500 Not Gazetted
+Taraba,24,Chanchangi,Takum,Takum,6000,6000.0,Not Gazetted,,,,,,0,24 Chanchangi Takum Taraba 6000 Not Gazetted
+Taraba,25,Mallam Ali,Ardo Kola,Ardo-Kola,1800,1800.0,Not Gazetted,,,,,,0,25 Mallam Ali Ardo Kola Taraba 1800 Not Gazetted
+Taraba,26,Wuro Bakka,Ardo Kola,Ardo-Kola,1500,1500.0,Not Gazetted,,,,,,0,26 Wuro Bakka Ardo Kola Taraba 1500 Not Gazetted
+Taraba,27,Jaro Gidado,Ardo Kola,Ardo-Kola,1900,1900.0,Not Gazetted,,,,,,0,27 Jaro Gidado Ardo Kola Taraba 1900 Not Gazetted
+Taraba,28,Panti Napu,Yorro,Yorro,1500,1500.0,Not Gazetted,,,,,,0,28 Panti Napu Yorro Taraba 1500 Not Gazetted
+Taraba,29,Iware,Adro Kola,Ardo-Kola,1200,1200.0,Not Gazetted,,8.8258,11.1061,lga_match,Iware,1,29 Iware Adro Kola Taraba 1200 Not Gazetted
+Taraba,30,Tau,Adro Kola,Ardo-Kola,2000,2000.0,Not Gazetted,,,,,,0,30 Tau Adro Kola Taraba 2000 Not Gazetted
+Taraba,31,Mayokam,Bali,Bali,42000,42000.0,Gazetted,,,,,,0,31 Mayokam Bali Taraba 42000 Gazetted
+Taraba,32,Jauro Manu,Bali,Bali,4100,4100.0,Not Gazetted,,,,,,0,32 Jauro Manu Bali Taraba 4100 Not Gazetted
+Taraba,33,Rigi,Lau,Lau,,,Not Gazetted,,,,,,0,33 Rigi Lau Taraba Not surveyed Not Gazetted
+Taraba,34,Bachama,K/Lamido,KarimLamido,2200,2200.0,Not Gazetted,,,,,,0,34 Bachama K/Lamido Taraba 2200 Not Gazetted
+Taraba,35,Rafin Kada,Wukari,Wukari,2000,2000.0,Not Gazetted,,7.7103,9.8903,state_unique,Rafin Kada,1,35 Rafin Kada Wukari Taraba 2000 Not Gazetted
+Taraba,36,Maihula,Bali,Bali,,,Not Gazetted,,,,,,0,36 Maihula Bali Taraba Not surveyed Not Gazetted
+Taraba,37,Suntai,Bali,Bali,,,Not Gazetted,,,,,,0,37 Suntai Bali Taraba Not surveyed Not Gazetted
+Taraba,38,Naman Babba,Kurmi,Kurmi,,,Not Gazetted,,,,,,0,38 Naman Babba Kurmi Taraba Not surveyed Not Gazetted
+Taraba,39,Sabon Gida Takai,Gassol,Gassol,,,Not Gazetted,,,,,,0,39 Sabon Gida Takai Gassol Taraba Not surveyed Not Gazetted
+Taraba,40,Wuro Abba,Gam,,,,Not Gazetted,,,,,,0,40 Wuro Abba Gam Taraba Not surveyed Not Gazetted
+Yobe,1,Tikau,Fika,Fika,214,214.0,Gazetted,,,,,,0,1 Tikau Fika Yobe 214 Gazetted
+Yobe,2,Damshuwa,Fika,Fika,500,500.0,Gazetted,,,,,,0,2 Damshuwa Fika Yobe 500 Gazetted
+Yobe,3,Pakarau,Nangere,Nangere,640,640.0,Gazetted,,,,,,0,3 Pakarau Nangere Yobe 640 Gazetted
+Yobe,4,Tarajim,Nangere,Nangere,272,272.0,Not Gazetted,,12.0239,10.9567,state_unique,Tarajim,1,4 Tarajim Nangere Yobe 272 Not Gazetted
+Yobe,5,Kukuri,Nangere,Nangere,53,53.0,Gazetted,,,,,,0,5 Kukuri Nangere Yobe 53 Gazetted
+Yobe,6,Darin,Nangere,Nangere,640,640.0,Gazetted,,,,,,0,6 Darin Nangere Yobe 640 Gazetted
+Yobe,7,Chana,Nangere,Nangere,5000,5000.0,Gazetted,,11.4603,11.0249,state_unique,Chana,1,7 Chana Nangere Yobe 5000 Gazetted
+Yobe,8,Kamp,Fika,Fika,88,88.0,Gazetted,,,,,,0,8 Kamp Fika Yobe 88 Gazetted
+Yobe,9,Ngeje,Fika,Fika,4976,4976.0,Gazetted,,,,,,0,9 Ngeje Fika Yobe 4976 Gazetted
+Yobe,10,Janga,Fika,Fika,1280,1280.0,Gazetted,,,,,,0,10 Janga Fika Yobe 1280 Gazetted
+Yobe,11,Ngelzarma,Fune,Fune,3050,3050.0,Not Gazetted,,11.6853,11.6213,lga_match,Ngelzarma,1,11 Ngelzarma Fune Yobe 3050 Not Gazetted
+Yobe,12,Gurjaje,Fika,Fika,9300,9300.0,Gazetted,,,,,,0,12 Gurjaje Fika Yobe 9300 Gazetted
+Yobe,13,Allagarwo,Fune,Fune,4600,4600.0,Not Gazetted,,,,,,0,13 Allagarwo Fune Yobe 4600 Not Gazetted
+Yobe,14,Bade Gana,Bursari,Borsari,5700,5700.0,Gazetted,,,,,,0,14 Bade Gana Bursari Yobe 5700 Gazetted
+Yobe,15,Konkoma,Machina,Machina,170,170.0,Gazetted,,,,,,0,15 Konkoma Machina Yobe 170 Gazetted
+Yobe,16,Gozogoro,Machina,Machina,744,744.0,Not Gazetted,,,,,,0,16 Gozogoro Machina Yobe 744 Not Gazetted
+Yobe,17,Goji,Machina,Machina,1008,1008.0,Not Gazetted,,,,,,0,17 Goji Machina Yobe 1008 Not Gazetted
+Yobe,18,Gumsi,Machina,Machina,7100,7100.0,Gazetted,,13.1722,10.2561,state_unique,Gumsi,1,18 Gumsi Machina Yobe 7100 Gazetted
+Yobe,19,Jakusko-Nasari,Jakusko,Jakusko,49600,49600.0,Gazetted,Developed by EEC,12.3691,10.7745,lga_match,Jakusko,1,19 Jakusko-Nasari Jakusko Yobe 49600 Gazetted Developed by EEC
+Yobe,20,Kandarma,Nguru,Nguru,4000,4000.0,Not Gazetted,,,,,,0,20 Kandarma Nguru Yobe 4000 Not Gazetted
+Yobe,21,Garkoneje,Jakusko,Jakusko,"150,000",150000.0,Not Gazetted,,,,,,0,"21 Garkoneje Jakusko Yobe 150,000 Not Gazetted"
+Yobe,22,Kasuwa,Yunusari,Yunusari,2400,2400.0,Not Gazetted,,,,,,0,22 Kasuwa Yunusari Yobe 2400 Not Gazetted
+Yobe,23,Kennaram,Bursari,Borsari,200,200.0,Not Gazetted,,,,,,0,23 Kennaram Bursari Yobe 200 Not Gazetted
+Yobe,24,Gumsa,Bursari,Borsari,6000,6000.0,Gazetted,,,,,,0,24 Gumsa Bursari Yobe 6000 Gazetted
+Yobe,25,Dilawa,Geidam,Geidam,300,300.0,Gazetted,,12.766,12.0847,lga_match,Dilawa,1,25 Dilawa Geidam Yobe 300 Gazetted
+Yobe,26,Lantaiwa,Tarmuwa,Tarmuwa,573.6,573.6,Gazetted,,,,,,0,26 Lantaiwa Tarmuwa Yobe 573.6 Gazetted
+Yobe,27,Damaturu,Damaturu,Damaturu,1300,1300.0,Not Gazetted,,11.747,11.9608,lga_match,Damaturu,2,27 Damaturu Damaturu Yobe 1300 Not Gazetted
+Yobe,28,Anzai,Fika,Fika,3500,3500.0,Not Gazetted,,11.2448,11.3326,lga_match,Anzai,1,28 Anzai Fika Yobe 3500 Not Gazetted
+Zamfara,1,Arsulla,Gummni,Gummi,4129,4129.0,Gazetted,,,,,,0,1 Arsulla Gummni Zamfara 4129 Gazetted
+Zamfara,2,Bakin Dutsi,Gummni,Gummi,5422,5422.0,Gazetted,,,,,,0,2 Bakin Dutsi Gummni Zamfara 5422 Gazetted
+Zamfara,3,Pas,Gummni,Gummi,3355,3355.0,Gazetted,,,,,,0,3 Pas Gummni Zamfara 3355 Gazetted
+Zamfara,4,Sakida,Maradu,Maradun,2138,2138.0,Gazetted,,,,,,0,4 Sakida Maradu Zamfara 2138 Gazetted
+Zamfara,5,Gidan Jaja Zurmi,Tsefen,,365000,365000.0,Gazetted,Developed by EEC,,,,,0,5 Gidan Jaja Zurmi Tsefen Zamfara 365000 Gazetted Developed by EEC
+Zamfara,6,Gulbinka,Bukuyam,Bukkuyum,150000,150000.0,Gazetted,,11.6601,5.5452,lga_match,Gulbin Ka,1,6 Gulbinka Bukuyam Zamfara 150000 Gazetted
+Zamfara,7,Dangurufa,Bukuyam,Bukkuyum,13500,13500.0,Not Gazetted,,,,,,0,7 Dangurufa Bukuyam Zamfara 13500 Not Gazetted
+Zamfara,8,Rayau,Bukuyam,Bukkuyum,4900,4900.0,Not Gazetted,,,,,,0,8 Rayau Bukuyam Zamfara 4900 Not Gazetted
+Zamfara,9,Barikinm Daji,T/Mafara,,8000,8000.0,Not Gazetted,,,,,,0,9 Barikinm Daji T/Mafara Zamfara 8000 Not Gazetted
+Zamfara,10,Gwaram,T/Mafara,,5850,5850.0,Not Gazetted,,12.1719,6.1281,state_unique,Gwaram,1,10 Gwaram T/Mafara Zamfara 5850 Not Gazetted
+Zamfara,11,Indibula,Anka/Maru,,857,857.0,Not Gazetted,,,,,,0,11 Indibula Anka/Maru Zamfara 857 Not Gazetted
+Zamfara,12,Bingi,Maru,Maru,7220,7220.0,Not Gazetted,,12.0487,6.3686,lga_match,Bingi,1,12 Bingi Maru Zamfara 7220 Not Gazetted
+Zamfara,13,Zuzzurafa,Anka,Anka,5567,5567.0,Not Gazetted,,,,,,0,13 Zuzzurafa Anka Zamfara 5567 Not Gazetted
+Zamfara,14,Ruwan Bado,T/Marafa,,6400,6400.0,Not Gazetted,,,,,,0,14 Ruwan Bado T/Marafa Zamfara 6400 Not Gazetted
+Zamfara,15,Gazirawa,T/Marafa,,1283,1283.0,Not Gazetted,,,,,,0,15 Gazirawa T/Marafa Zamfara 1283 Not Gazetted
+Zamfara,16,Gidan Kano,Maradun,Maradun,1114,1114.0,Not Gazetted,,,,,,0,16 Gidan Kano Maradun Zamfara 1114 Not Gazetted
+Zamfara,17,Manasa/Gora,Maradun,Maradun,4600,4600.0,Not Gazetted,,,,,,0,17 Manasa/Gora Maradun Zamfara 4600 Not Gazetted
+Zamfara,18,Dutsin Kwatanfiri,Tsafe,Tsafe,5786,5786.0,Not Gazetted,,,,,,0,18 Dutsin Kwatanfiri Tsafe Zamfara 5786 Not Gazetted
+Zamfara,19,Gidan Dumayu,Tsafe,Tsafe,6076,6076.0,Not Gazetted,,,,,,0,19 Gidan Dumayu Tsafe Zamfara 6076 Not Gazetted
+Zamfara,20,Dan Aman,Tsafe,Tsafe,720,720.0,Not Gazetted,,,,,,0,20 Dan Aman Tsafe Zamfara 720 Not Gazetted
+Zamfara,21,Gidan Giye,Tsafe,Tsafe,2720,2720.0,Not Gazetted,,,,,,0,21 Gidan Giye Tsafe Zamfara 2720 Not Gazetted
+Zamfara,22,Gidan Magaji,Gummi,Gummi,1495,1495.0,Not Gazetted,,,,,,0,22 Gidan Magaji Gummi Zamfara 1495 Not Gazetted
+Zamfara,23,Danbichi,Gummi,Gummi,2040,2040.0,Not Gazetted,,,,,,0,23 Danbichi Gummi Zamfara 2040 Not Gazetted
+Zamfara,24,Shange/Wanaka,Gusau,Gusau,5496,5496.0,Not Gazetted,,,,,,0,24 Shange/Wanaka Gusau Zamfara 5496 Not Gazetted
+Zamfara,25,Yarikusa,Gusau,Gusau,1225,1225.0,Not Gazetted,,,,,,0,25 Yarikusa Gusau Zamfara 1225 Not Gazetted
+Zamfara,26,Ajja Mada,Gusau,Gusau,5650,5650.0,Not Gazetted,,,,,,0,26 Ajja Mada Gusau Zamfara 5650 Not Gazetted
+Zamfara,27,Mutunji,Maru,Maru,4960,4960.0,Not Gazetted,,,,,,0,27 Mutunji Maru Zamfara 4960 Not Gazetted
+Zamfara,28,Daza,Bungudu,Bungudu,1650,1650.0,Not Gazetted,,,,,,0,28 Daza Bungudu Zamfara 1650 Not Gazetted
+Zamfara,29,Damri,Bakura,Bakura,5760,5760.0,Not Gazetted,,,,,,0,29 Damri Bakura Zamfara 5760 Not Gazetted
+Zamfara,30,Sakajiki/Yankaba,K/Namoda,KauraNamoda,8768,8768.0,Not Gazetted,,,,,,0,30 Sakajiki/Yankaba K/Namoda Zamfara 8768 Not Gazetted
+Zamfara,31,Kwafa,Bungudu,Bungudu,568,568.0,Not Gazetted,,,,,,0,31 Kwafa Bungudu Zamfara 568 Not Gazetted
+Zamfara,32,Gulluba,Bungudu,Bungudu,1220,1220.0,Not Gazetted,,,,,,0,32 Gulluba Bungudu Zamfara 1220 Not Gazetted
+Zamfara,33,Adapka,Bungudu,Bungudu,13000,13000.0,Not Gazetted,,,,,,0,33 Adapka Bungudu Zamfara 13000 Not Gazetted
+Zamfara,34,Shanawa/Bingabak,Shinkafi,Shinkafi,7250,7250.0,Not Gazetted,,,,,,0,34 Shanawa/Bingabak Shinkafi Zamfara 7250 Not Gazetted
+Zamfara,35,Maniya,Shinkafi,Shinkafi,876,876.0,Not Gazetted,,,,,,0,35 Maniya Shinkafi Zamfara 876 Not Gazetted
+Zamfara,36,Bagaga/Tungar Kuru,Anka,Anka,2149,2149.0,Not Gazetted,,,,,,0,36 Bagaga/Tungar Kuru Anka Zamfara 2149 Not Gazetted
+Zamfara,37,Gijema Kware,Shinkafi,Shinkafi,2450,2450.0,,,,,,,0,37 Gijema Kware Shinkafi Zamfara 2450
+FCT,1,Wari-Kau,Bwari,Bwari,"9,000",9000.0,Gazetted,,,,,,0,"1 Wari-Kau Bwari FCT 9,000 Gazetted"
+FCT,2,Karshi,Katshi,,"6,000",6000.0,Gazetted,,,,,,0,"2 Karshi Katshi FCT 6,000 Gazetted"
+FCT,3,Rubochi,Rubochi,,"8,985",8985.0,Gazetted,,8.5336,7.0332,state_unique,Rubochi,1,"3 Rubochi Rubochi FCT 8,985 Gazetted"
+FCT,4,Paikon-Kore (Gwagwalada),Gwagwalada,Gwagwalada,"9,500",9500.0,Gazetted,,8.936,7.0859,state_unique,Gwagwalada,1,"4 Paikon-Kore (Gwagwalada) Gwagwalada FCT 9,500 Gazetted"
+Oyo,1,Igangan,Ibarapa North,IbarapaNorth,,,Gazetted,,7.6833,3.1833,lga_match,Igangan,1,1 Igangan Ibarapa North Oyo Gazetted
+Ogun,1,Wasimi,Ewekoro,Ewekoro,,,Gazetted,Total: 412 in 20 states Source: National Livestock Projects Division (NLPD) of the Federal Ministry of Agriculture and Rural Development. The information was gathered piece meal from the state governments which established the grazing reserves some over 60 years ago (some pre independence). Some of the m were created under the then Northern Regional Governments in the 1960s. NLPD started as a World Bank Project in 1982 and exist to date.,,,,,0,1 Wasimi Ewekoro Ogun Gazetted Total: 412 in 20 states Source: National Livestock Projects Division (NLPD) of the Federal Ministry of Agriculture and Rural Development. The information was gathered piece meal from the state governments which established the grazing reserves some over 60 years ago (some pre independence). Some of the m were created under the then Northern Regional Governments in the 1960s. NLPD started as a World Bank Project in 1982 and exist to date.
