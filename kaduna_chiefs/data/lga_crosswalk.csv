@@ -1,24 +1,24 @@
-lga,senatorial_zone,southern_kaduna_narrow,southern_kaduna_broad,chiefdoms_sourced,districts_2016,districts_2017,dose_status,note
-Birnin-Gwari,Central,0,0,Birnin Gwari Emirate,,,missing,
-Chikun,Central,0,1,,,,missing,JUDGEMENT: often counted in Southern Kaduna; chiefdom not sourced
-Giwa,Central,0,0,Zazzau Emirate (assumed),,,missing,
-Igabi,Central,0,0,Zazzau Emirate (assumed),,,missing,
-Kaduna North,Central,0,0,Zazzau Emirate (assumed),,,missing,
-Kaduna South,Central,0,0,Zazzau Emirate (assumed),,,missing,
-Kajuru,Central,0,1,Adara or Kajuru,12,1,from ministry figures via Daily Trust,JUDGEMENT: often counted in Southern Kaduna
-Ikara,North,0,0,Zazzau Emirate (assumed),,,missing,
-Kubau,North,0,0,Zazzau Emirate (assumed),,,missing,
-Kudan,North,0,0,Zazzau Emirate (assumed),,,missing,
-Lere,North,0,0,Lere; others not sourced,,,missing,JUDGEMENT: southern Lere is sometimes counted in Southern Kaduna
-Markafi,North,0,0,Zazzau Emirate (assumed),,,missing,
-Sabon-Gari,North,0,0,Zazzau Emirate (assumed),,,missing,
-Soba,North,0,0,Zazzau Emirate (assumed),,,missing,
-Zaria,North,0,0,Zazzau Emirate,,,missing,
-Jaba,South,1,1,Jaba,,,missing,
-Jema'a,South,1,1,Jema'a Emirate; others not sourced,,,missing,
-Kachia,South,1,1,Adara,14,2,from ministry figures via Daily Trust,
-Kagarko,South,1,1,Kagarko; Koro; Jere,,,missing,
-Kaura,South,1,1,Kagoro; Moro'a; others not sourced,,,missing,
-Kauru,South,1,1,Kauru; Kumana; Tsam,,,missing,
-Sanga,South,1,1,,,,missing,chiefdoms not sourced
-Zango-Kataf,South,1,1,Atyap; Bajju; Ikulu; Anghan,52,12,Atyap from Wikipedia; other three from an aggregator table,
+lga,senatorial_zone,southern_kaduna_narrow,southern_kaduna_broad,chiefdoms,districts_2017_listed,districts_2016,dose_unit,dose_status,note
+Birnin-Gwari,Central,0,0,Birnin Gwari Emirate,3,16.0,Birnin-Gwari,complete,
+Chikun,Central,0,1,Gbagyi Chiefdom,2,,Chikun,2016 count missing,JUDGEMENT: broad Southern Kaduna
+Giwa,Central,0,0,Zazzau Emirate,3,,Zazzau block (11 LGAs),block only: Zazzau 86 -> 23 over 11 LGAs,
+Igabi,Central,0,0,Zazzau Emirate,3,,Zazzau block (11 LGAs),block only: Zazzau 86 -> 23 over 11 LGAs,
+Kaduna North,Central,0,0,Zazzau Emirate,3,,Zazzau block (11 LGAs),block only: Zazzau 86 -> 23 over 11 LGAs,
+Kaduna South,Central,0,0,Zazzau Emirate,2,,Zazzau block (11 LGAs),block only: Zazzau 86 -> 23 over 11 LGAs,
+Kajuru,Central,0,1,Adara Chiefdom; Kajuru Chiefdom,2,,Kajuru,2016 count missing,Adara part known (12 -> 1); Kajuru Chiefdom missing. JUDGEMENT: broad Southern Kaduna
+Ikara,North,0,0,Zazzau Emirate,2,,Zazzau block (11 LGAs),block only: Zazzau 86 -> 23 over 11 LGAs,
+Kubau,North,0,0,Zazzau Emirate,2,,Zazzau block (11 LGAs),block only: Zazzau 86 -> 23 over 11 LGAs,
+Kudan,North,0,0,Zazzau Emirate,1,,Zazzau block (11 LGAs),block only: Zazzau 86 -> 23 over 11 LGAs,
+Lere,North,0,0,Lere Chiefdom; Saminaka Chiefdom; Kurama Chiefdom; Piriga Chiefdom,4,,Lere,2016 count missing,JUDGEMENT: southern Lere is sometimes counted in Southern Kaduna
+Markafi,North,0,0,Zazzau Emirate,1,,Zazzau block (11 LGAs),block only: Zazzau 86 -> 23 over 11 LGAs,
+Sabon-Gari,North,0,0,Zazzau Emirate,2,,Zazzau block (11 LGAs),block only: Zazzau 86 -> 23 over 11 LGAs,
+Soba,North,0,0,Zazzau Emirate,2,,Zazzau block (11 LGAs),block only: Zazzau 86 -> 23 over 11 LGAs,
+Zaria,North,0,0,Zazzau Emirate,2,,Zazzau block (11 LGAs),block only: Zazzau 86 -> 23 over 11 LGAs,
+Jaba,South,1,1,Jaba Chiefdom,5,24.0,Jaba,complete,
+Jema'a,South,1,1,Jema'a Emirate; Gwong Chiefdom; Godogodo Chiefdom; Kaninkon Chiefdom; Fantswam Chiefdom; Nyankpa Chiefdom,8,,Jema'a,2016 count missing,only Jema'a Emirate known (5 -> 1)
+Kachia,South,1,1,Adara Chiefdom,2,14.0,Kachia,complete,
+Kagarko,South,1,1,Kagarko Chiefdom; Koro Chiefdom; Jere Chiefdom,3,,Kagarko,2016 count missing,
+Kaura,South,1,1,Kagoro Chiefdom; Moro'a Chiefdom,6,,Kaura,2016 count missing,Kagoro and Moro'a known (21 -> 6); Takad missing
+Kauru,South,1,1,Kauru Chiefdom; Kumana Chiefdom; Tsam Chiefdom,3,,Kauru,2016 count missing,
+Sanga,South,1,1,Numana Chiefdom,2,,Sanga,2016 count missing,Ninzo and Ayu absent from the 2018 list
+Zango-Kataf,South,1,1,Atyap Chiefdom; Bajju Chiefdom; Ikulu Chiefdom; Anghan Chiefdom,11,52.0,Zango-Kataf,complete,"three of four 2016 counts from a weak source; 2017 count 11 in the list, 12 in the ministry figures"

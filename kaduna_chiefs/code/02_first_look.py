@@ -27,14 +27,36 @@ OUTC = ["violent", "fatalities_v", "abduction", "communal", "bandit"]
 
 # ---------- A. dose coverage
 say("A. DOSE COVERAGE")
+dl = pd.read_csv(os.path.join(HERE, "data", "districts_2018.csv"))
 f = ch[ch.districts_2016.notna()]
-say(f"  chiefdoms named with a source: {len(ch)} of 32; with district counts before and after: {len(f)}")
-say(f"  districts covered by those rows: {int(f.districts_2016.sum())} of 390 before, {int(f.districts_2017.sum())} of 77 after")
+say(f"  chiefdoms: {len(ch)}; retained districts listed: {len(dl)} of 77, in {ch.districts_2017.notna().sum()} chiefdoms; "
+    f"district counts before the removal: {len(f)} chiefdoms, {int(f.districts_2016.sum())} of 390 districts")
 for _, r in f.iterrows():
-    say(f"    {r['name'][:46]:46s} {int(r.districts_2016):3d} -> {int(r.districts_2017):2d}   share lost {1-r.districts_2017/r.districts_2016:.2f}")
-say("  six oldest first-class units together: 152 -> 37, share lost 0.76; the other 26: 238 -> 40, share lost 0.83")
-say("  state: 390 -> 77, share lost 0.80")
-say(f"  LGAs with a dose: {int(cw.districts_2016.notna().sum())} of 23 ({', '.join(cw[cw.districts_2016.notna()].adm2_name)})")
+    weak = "  (weak source for the before count)" if "aggregator" in str(r.source_2016) else ""
+    say(f"    {r['name'][:22]:22s} {r['class']:6s} {int(r.districts_2016):3d} -> {int(r.districts_2017):2d}   lost {int(r.districts_2016-r.districts_2017):2d}   share lost {1-r.districts_2017/r.districts_2016:.2f}{weak}")
+g_ = f[f.existed_before_2001 == "yes"]
+say(f"  six oldest: {int(g_.districts_2016.sum())} -> {int(g_.districts_2017.sum())}; the other 26 by subtraction: {390-int(g_.districts_2016.sum())} -> {77-int(g_.districts_2017.sum())}")
+say("  dose units that can be placed on the map, with ACLED violent events per LGA per year")
+pp = p.merge(cw[["adm2_name", "dose_unit", "districts_2016", "districts_2017_listed", "southern_kaduna_narrow"]])
+pp = pp[pp.group == "Kaduna"]
+units = {"Zazzau block (11 LGAs)": (86, 23)}
+for _, r in cw[cw.districts_2016.notna()].iterrows(): units[r.adm2_name] = (int(r.districts_2016), int(r.districts_2017_listed))
+say("    unit                     LGAs  before after  share lost  lost per LGA  zone   events 2013-16  2018-22")
+tab = []
+for u, (b, a) in units.items():
+    d = pp[pp.dose_unit == u]; n = d.adm2_pcode.nunique()
+    e1 = d[d.year.between(2013, 2016)].violent.sum() / n / 4; e2 = d[d.year.between(2018, 2022)].violent.sum() / n / 5
+    sk = int(d.southern_kaduna_narrow.max())
+    tab.append((1 - a / b, (b - a) / n, sk, e1, e2, n))
+    say(f"    {u[:24]:24s} {n:3d}   {b:4d}  {a:4d}     {1-a/b:.2f}        {(b-a)/n:5.1f}      {'South' if sk else 'other'}       {e1:5.1f}       {e2:5.1f}")
+t = np.array(tab)
+w = t[:, 5]
+def wcorr(x, y): 
+    mx, my = np.average(x, weights=w), np.average(y, weights=w)
+    return np.average((x-mx)*(y-my), weights=w) / np.sqrt(np.average((x-mx)**2, weights=w) * np.average((y-my)**2, weights=w))
+say(f"  across these 15 LGAs (Zazzau's 11 share one value): correlation of districts lost per LGA with the Southern zone "
+    f"{wcorr(t[:,1], t[:,2]):+.2f}; of share lost with the Southern zone {wcorr(t[:,0], t[:,2]):+.2f}")
+say("  LGAs with no before count: Chikun, Kajuru (part), Lere, Jema'a (part), Kagarko, Kaura (part), Kauru, Sanga")
 
 # ---------- B. Kaduna and the border LGAs, events per LGA per year
 say(); say("B. VIOLENT EVENTS PER LGA PER YEAR (ACLED, geo-precision 1-2)")

@@ -1,33 +1,49 @@
 # Facts checked, 13 December 2026
 
-**How these were checked.** dailytrust.com, premiumtimesng.com, thecable.ng and kdsg.gov.ng are not on
-this environment's allowed-host list, and the Wayback Machine dropped every connection. No article was
-opened. Each entry below rests on search-engine result summaries and page titles, accessed 13 Dec 2026.
-Treat "supported" as "several outlets' headlines and snippets agree", not as "read in the source".
-Wikipedia's API was rate-limited; the Atyap Chiefdom page could not be fetched directly either.
+**How these were checked.** Daily Trust and Premium Times articles were read in full on 13 Dec 2026
+(the hosts were added to the environment's allowlist partway through). TheCable returned 403 to this
+client. kdsg.gov.ng fails certificate verification and localgov.kdsg.gov.ng did not connect, so the
+ministry's own schedule was not read. The Wayback Machine dropped every connection. Wikipedia's Atyap
+Chiefdom page could not be fetched (API rate limit); its figures are known only from a search summary.
 
-| # | Claim | Status | What the search results show | URLs returned |
+| # | Claim | Status | What the sources say | Source read |
 |---|---|---|---|---|
-| 1 | Announced 11–13 June 2017; 313 district heads and 4,453 village heads removed | Supported, with a flag | 313 and 4,453 in TheCable, Blueprint, The Nigeria Lawyer headlines. Daily Trust print and African Liberty are dated 12 June 2017. The exact day of the announcement was not confirmed. **Flag:** the total is 4,766 in most outlets (313 + 4,453) but 4,776 in Realnews, okay.ng, News Express and a later Premium Times piece on allAfrica. | thecable.ng/kaduna-sacks-313-district-heads-4453-village-chiefs ; blueprint.ng/el-rufai-sacks-313-district-4453-village-heads/ ; pressreader.com/nigeria/daily-trust/20170612/281573765675015 ; africanliberty.org/2017/06/12/small-government-kaduna-state-restructures-districts-and-village-units-eases-burden-on-local-councils/ ; realnewsmagazine.net/kaduna-sacks-4776-traditional-rulers ; allafrica.com/stories/201903050579.html |
-| 2 | Reverted to 77 districts and 1,429 village units; was 390 and 5,882 | Supported, with a flag | 77 / 1,429 and 390 / 5,882 in several outlets; the arithmetic closes (77 + 313 = 390; 1,429 + 4,453 = 5,882). **Flag:** Daily Trust, 21 May 2017, gives 5,854 village heads in post, not 5,882. | as above ; dailytrust.com/3000-district-village-heads-to-go-in-kaduna-report/ |
-| 3 | Committee report: 76 districts and 1,407 village units before 2001; first recommended cutting only 194 district heads | Partly supported | 76 and 1,407 appear in the summary of the Daily Trust report of the committee's findings. The 194 figure did not appear in any result. | dailytrust.com/3000-district-village-heads-to-go-in-kaduna-report/ |
-| 4 | Six oldest first-class emirates and chiefdoms: 152 districts cut to 37 | Supported (one outlet) | The Defender: 37 before 2001, 152 after. Daily Trust names the six: Zazzau, Birnin Gwari, Jema'a, Kagoro, Moro'a, Jaba. | thedefenderngr.com/why-4766-traditional-rulers-were-sacked-in-kaduna/ |
-| 5 | 32 emirates and chiefdoms across 23 LGAs (10 first class, 9 second, 13 third) | Supported, with a flag | Daily Trust gives 10 / 9 / 13 and names the ten first-class units (the six above plus Atyap, Bajju, Gwong, Adara). **Flag:** soluap.com says 22 third-class chiefdoms were created, which does not fit 13; a 2026 Leadership report speaks of 35 emirates and chiefdoms today. | dailytrust.com/3000-district-village-heads-to-go-in-kaduna-report/ ; soluap.com/kaduna-chiefdoms-traditional-institutions/ ; leadership.ng/kaduna-governor-reviews-traditional-rulers-salaries-approves-security-allowances/ |
-| 6 | Heads for the 77 districts appointed 19–20 May 2018 | Supported | Announced on a Saturday (19 May 2018); Daily Trust on Sunday 20 May and PM News 20 May. 230 nominees from the 32 councils. No result reproduced the list of 77 districts. | pressreader.com/nigeria/daily-trust-sunday/20180520/282673277979915 ; pmnewsnigeria.com/2018/05/20/kaduna-govt-appoints-77-district-heads/ ; theeagleonline.com.ng/kaduna-appoints-heads-for-77-restructured-districts/ |
-| 7 | Zaria High Court ordered reinstatement pending suit | Supported; later history unclear | Daily Trust headline, and a second order on 6 July 2017 ("Zaria court again stops el-Rufa'i"). Later: a High Court is reported to have nullified the 2018 appointments (November 2018), and the Court of Appeal is reported to have dismissed the removed heads' appeal. These accounts were not reconciled. A fact-check page discusses a claim that the next governor reinstated the removed heads; its verdict was not visible. | dailytrust.com/court-orders-re-instatement-of-district-heads-removed-by-gov-el-rufai ; pressreader.com/nigeria/daily-trust/20170706/282368334672755 ; thenigerialawyer.com/just-in-court-nullifies-el-rufais-appointment-of-new-district-heads/ ; tribuneonlineng.com/kaduna-district-heads-court-dismisses-appeal/ ; newsverifierafrica.com/?p=31342 |
-| 8 | Ministry schedule gives existing / approved districts / approved village units per chiefdom (Atyap 16 / 5 / 61) | Supported | Wikipedia's Atyap page quotes 16 / 5 / 61 from an archived Ministry of Local Government Affairs page. Daily Trust ("Kaduna monarchs whose stools are vacant") quotes the same schedule from the ministry website: 14 / 2 / 52 under Kachia and 12 / 1 / 30 under Kajuru. So the schedule exists online and is laid out by LGA. | en.wikipedia.org/wiki/Atyap_Chiefdom ; dailytrust.com/kaduna-monarchs-whose-stools-are-vacant/ |
-| 9 | Same year: about 21,000 teachers and 4,000+ local government workers laid off | Partly supported | ThisDay, 29 Nov 2017: "Kaduna Sacks 4,042 Council Workers". The teacher number did not appear in any result (only a January 2018 Vanguard headline on sacked teachers reapplying). | pressreader.com/nigeria/thisday/20171129/282080572154459 ; vanguardngr.com/2018/01/sacked-kaduna-teachers-must-reapply-nut-commissioner-2/ |
+| 1 | Announced 11–13 June 2017; 313 district heads and 4,453 village heads removed | Confirmed; date is Sunday 11 June | The commissioner for local government announced it at a press briefing in Kaduna on Sunday 11 June 2017; 313 and 4,453 are in the next day's report. **Flag:** later NAN copy says "on June 13, 2017 ... sacked 4776"; 313 + 4,453 is 4,766. | premiumtimesng.com/regional/nwest/233728-in-major-restructuring-el-rufai-slashes-kaduna-districts-to-pre-2001-numbers.html ; premiumtimesng.com/regional/nwest/233786-shock-as-kaduna-govt-sacks-4-766-district-village-heads.html |
+| 2 | Reverted to 77 districts and 1,429 village units; was 390 and 5,882 | Confirmed, with a flag | All four numbers are in the briefing text. **Flag:** the committee report, as quoted three weeks earlier, has 5,854 village heads, not 5,882. | same 233728 ; dailytrust.com/3000-district-village-heads-to-go-in-kaduna-report/ |
+| 3 | Committee report: 76 districts and 1,407 village units before 2001; recommended cutting 194 district heads | Confirmed | The committee recommended scrapping 194 district heads, 2,927 village heads and 643 council members and staff. It found 76 districts and 1,407 village heads before 2001. It reported in January 2017; terms of reference and the membership are in the article. | dailytrust.com/3000-district-village-heads-to-go-in-kaduna-report/ (21 May 2017) |
+| 4 | Six oldest first-class emirates and chiefdoms: 152 districts cut to 37 | Confirmed, with the breakdown | Before 2001 / added / total: Zazzau 22 / 64 / 86; Kagoro 3 / 8 / 11; Birnin Gwari 3 / 13 / 16; Moro'a 3 / 7 / 10; Jaba 5 / 19 / 24; Jema'a 1 / 4 / 5; total 37 / 115 / 152. | 233728 (briefing text) |
+| 5 | 32 emirates and chiefdoms across 23 LGAs (10 first class, 9 second, 13 third) | Confirmed, with all names | First: Zazzau, Birnin Gwari, Jema'a, Kagoro, Moro'a, Jaba, Atyap, Bajju, Gwong, Adara. Second: Numana, Lere, Gbagyi, Kauru, Kajuru, Kagarko, Koro, Jere, Ninzo. Third: Saminaka, Kumana, Godogodo, Kaninkon, Fantswam, Nyankpa, Ikulu, Tsam, Kurama, Piriga, Ayu, Takad, Anghan. The same article says 22 chiefdoms were created after the 2000–01 clashes, with a staffing circular dated 16 February 2001. | dailytrust.com/3000-district-village-heads-to-go-in-kaduna-report/ |
+| 6 | Heads for the 77 districts appointed 19–20 May 2018 | Confirmed | Announced Saturday 19 May 2018, from 230 nominees. Premium Times prints the list by LGA and chiefdom: 74 districts in 29 chiefdoms can be read from it; Ninzo, Ayu and Takad do not appear. | premiumtimesng.com/regional/nwest/269020-kaduna-appoints-traditional-heads-for-77-restructured-districts.html ; dailytrust.com/kaduna-appoints-77-new-district-heads-4/ |
+| 7 | Zaria High Court ordered reinstatement pending suit | Confirmed, but the date matters | The order is of 7 November 2018, after the new appointments: the court set those appointments aside because they were made while the 2017 suit was pending, ordered the removed heads back pending the case, and adjourned to 16 January 2019. What happened after that was not read. A search result points to an earlier restraining order reported on 6 July 2017 (not read). | dailytrust.com/court-orders-re-instatement-of-district-heads-removed-by-gov-el-rufai ; premiumtimesng.com/regional/nwest/294576-court-orders-reinstatement-of-77-district-heads-sacked-by-kaduna-govt.html ; dailytrust.com/court-nullifies-el-rufais-appointment-of-new-district-heads/ |
+| 8 | Ministry schedule gives existing / approved districts / approved village units per chiefdom (Atyap 16 / 5 / 61) | Schedule confirmed; Atyap figure not read directly | Daily Trust quotes the ministry website for Adara: 14 / 2 / 52 under Kachia and 12 / 1 / 30 under Kajuru. The Atyap figure is from a search summary of the Wikipedia page. The 2018 list shows 4 Atyap districts, not 5. | dailytrust.com/kaduna-monarchs-whose-stools-are-vacant/ |
+| 9 | Same year: about 21,000 teachers and 4,000+ local government workers laid off | Not checked beyond headlines | ThisDay headline, 29 Nov 2017: "Kaduna Sacks 4,042 Council Workers". A Premium Times headline has the governor speaking of replacing 22,000 unqualified teachers. Neither was read. | pressreader.com/nigeria/thisday/20171129/282080572154459 |
 
 ## 76 versus 77 and 1,407 versus 1,429
 
-Not resolved. What can be said: 76 / 1,407 is the committee's finding as reported in May 2017, before the
-decision; 77 / 1,429 is the government's figure at the June announcement, and it is the one that closes
-arithmetically against 390 − 313 and 5,882 − 4,453. The 5,854 in the May report against 5,882 in June is
-a second gap of the same kind. Whether one district and 22 village units were added between the report
-and the decision, or the two documents count differently, needs the report or the schedule itself.
+Partly resolved. The committee found 76 districts before 2001 and recommended going back to them. The
+same Daily Trust article reports that the State Council of Chiefs, consulted afterwards, was "suggesting
+that 77 districts be retained". The government adopted 77. So the extra district most likely comes from
+the chiefs' counter-proposal of 4–8 May 2017, not from a different count of the same thing.
 
-## Failed or not reachable
+Where it sits: the briefing gives Zazzau 22 districts before 2001, but a Zazzau palace source in May 2017
+speaks of going back to 23, and 23 Zazzau districts were filled in May 2018. Zazzau is the likely place.
+The briefing's own table still sums to 37 for the six oldest inside a total of 77, so this is not proven.
 
-- The 194 figure (claim 3) and the teacher count (claim 9): not found.
-- The Premium Times piece cited by Wikipedia for the Atyap figures: not found by search, host blocked.
-- Any list of the 77 retained districts: not found.
+The village-unit gap (1,407 against 1,429, and 5,854 against 5,882) has no explanation in what was read.
+The committee recommended removing 2,927 village heads; the government removed 4,453.
+
+## Other things the sources show
+
+- The committee recommended removing 194 district heads; the government removed 313. The decision went
+  further than the report.
+- Zazzau covered 17 LGAs before 2001; six (Kauru, Kajuru, Zangon Kataf, Chikun, Lere, Kagarko) were taken
+  out when the new chiefdoms were made, leaving 11.
+- About 4,447 of the 5,854 village heads were not on council payrolls, and district and village heads in
+  many councils had gone unpaid for two years before June 2017. Removal changed pay for few village heads.
+- Removed heads were to be called unpaid community leaders in the chiefs' proposal. That bears on compliance.
+
+## Not reachable or not found
+
+- The ministry schedule itself (kdsg.gov.ng certificate error; localgov.kdsg.gov.ng no connection).
+- TheCable article (403).
+- Wikipedia's Atyap Chiefdom page and the Premium Times piece it cites.

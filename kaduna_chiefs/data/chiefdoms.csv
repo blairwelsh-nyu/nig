@@ -1,21 +1,33 @@
-name,class,lgas_covered,districts_2016,districts_2017,village_units_2016,village_units_2017,year_chiefdom_created,counts_source,list_source,note
-Zazzau Emirate,first,10 or 11 LGAs (sources disagree),,,,,,,DT 21 May 2017 (search summary),one of the six oldest; no count found
-Birnin Gwari Emirate,first,Birnin Gwari,,,,,,,DT 21 May 2017 (search summary),one of the six oldest; no count found
-Jema'a Emirate,first,Jema'a,,,,,,,DT 21 May 2017 (search summary),one of the six oldest; no count found
-Kagoro Chiefdom,first,Kaura,,,,,,,DT 21 May 2017 (search summary),one of the six oldest; no count found
-Moro'a Chiefdom,first,Kaura,,,,,,,DT 21 May 2017 (search summary),one of the six oldest; no count found
-Jaba Chiefdom,first,Jaba,,,,,,,DT 21 May 2017 (search summary),one of the six oldest; no count found
-Atyap Chiefdom,first,Zangon Kataf,16,5,,61,,Ministry schedule as quoted on Wikipedia 'Atyap Chiefdom' (search summary),DT 21 May 2017 (search summary),
-Bajju Chiefdom,first,Zangon Kataf,18,5,,,,Table on an aggregator page of unclear origin (search summary); LGA subtotal 52 and 12 agrees with Atyap + Bajju + Ikulu + Anghan,DT 21 May 2017 (search summary),weak provenance
-Gwong Chiefdom,first,Jema'a (unverified),,,,,,,DT 21 May 2017 (search summary),
-Adara Chiefdom (Kachia part),first,Kachia,14,2,,52,,Ministry website as quoted in Daily Trust 'Kaduna monarchs whose stools are vacant' (search summary),DT 21 May 2017 (search summary),JUDGEMENT: the schedule lists these counts under Kachia LGA; treated here as the Adara chiefdom's Kachia part
-Adara Chiefdom (Kajuru part) or Kajuru Chiefdom,,Kajuru,12,1,,30,,same Daily Trust piece (search summary),Guardian 'El-Rufai endorses new emirs' (search summary),JUDGEMENT: listed under Kajuru LGA; unclear whether Adara or Kajuru chiefdom
-Ikulu Chiefdom,,Zangon Kataf,10,1,,,,Aggregator table (search summary),same,weak provenance
-Anghan Chiefdom,,Zangon Kataf,8,1,,,,Aggregator table (search summary),same,weak provenance
-Kauru Chiefdom,,Kauru,,,,,,,Guardian (search summary),
-Kumana Chiefdom,,Kauru,,,,,,,Guardian (search summary),
-Tsam Chiefdom,,Kauru,,,,,,,Guardian (search summary),
-Lere Chiefdom,,Lere,,,,,,,Guardian (search summary),
-Kagarko Chiefdom,,Kagarko,,,,,,,Guardian; Scribd Koro document (search summary),
-Koro Chiefdom,,Kagarko,,,,,2000,,Scribd Koro document (search summary),a 2011 document gives eight districts; not a 2016 count so left blank
-Jere Chiefdom,,Kagarko,,,,,,,Scribd Koro document (search summary),
+name,class,lgas_covered,districts_2016,districts_2017,village_units_2016,village_units_2017,year_chiefdom_created,existed_before_2001,source_2016,source_2017,source_class,note
+Zazzau Emirate,first,Zaria; Sabon Gari; Giwa; Kudan; Makarfi; Ikara; Kubau; Soba; Igabi; Kaduna North; Kaduna South,86,23,,,,yes,KDSG briefing in Premium Times 11 Jun 2017,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,briefing gives 22 before 2001; 23 appointed in 2018
+Birnin Gwari Emirate,first,Birnin Gwari,16,3,,,,yes,KDSG briefing in Premium Times 11 Jun 2017,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Jema'a Emirate,first,Jema'a,5,1,,,,yes,KDSG briefing in Premium Times 11 Jun 2017,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Kagoro Chiefdom,first,Kaura,11,3,,,,yes,KDSG briefing in Premium Times 11 Jun 2017,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Moro'a Chiefdom,first,Kaura,10,3,,,,yes,KDSG briefing in Premium Times 11 Jun 2017,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Jaba Chiefdom,first,Jaba,24,5,,,,yes,KDSG briefing in Premium Times 11 Jun 2017,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,list heads this block 'Jaba & Kachia'; all five put in Jaba LGA (JUDGEMENT)
+Atyap Chiefdom,first,Zangon Kataf,16,4,,61,,unknown,Ministry schedule as quoted on Wikipedia 'Atyap Chiefdom' (search summary only),Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,ministry figure is 5 approved districts; the 2018 list shows 4
+Bajju Chiefdom,first,Zangon Kataf,18,5,,,,unknown,aggregator table of unknown origin (search summary only),Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,weak source for the 2016 count
+Gwong Chiefdom,first,Jema'a,,3,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Adara Chiefdom,first,Kachia; Kajuru,26,3,,82,,unknown,Ministry website as quoted in Daily Trust 'Kaduna monarchs whose stools are vacant' (2020),Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,14 existing and 2 approved under Kachia; 12 and 1 under Kajuru; village units 52 + 30. Kufana put in Kajuru LGA (JUDGEMENT)
+Numana Chiefdom,second,Sanga,,2,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Lere Chiefdom,second,Lere,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Gbagyi Chiefdom,second,Chikun,,2,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Kauru Chiefdom,second,Kauru,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Kajuru Chiefdom,second,Kajuru,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Kagarko Chiefdom,second,Kagarko,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Koro Chiefdom,second,Kagarko,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,"created 2000 (Scribd document, search summary only)"
+Jere Chiefdom,second,Kagarko,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Ninzo Chiefdom,second,Sanga (unverified),,,,,,unknown,,,Daily Trust 21 May 2017,not in the published 2018 list
+Saminaka Chiefdom,third,Lere,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Kumana Chiefdom,third,Kauru,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Godogodo Chiefdom,third,Jema'a,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Kaninkon Chiefdom,third,Jema'a,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Fantswam Chiefdom,third,Jema'a,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Nyankpa Chiefdom,third,Jema'a,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,listed under Jema'a in the 2018 list
+Ikulu Chiefdom,third,Zangon Kataf,10,1,,,,unknown,aggregator table of unknown origin (search summary only),Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,weak source for the 2016 count
+Tsam Chiefdom,third,Kauru,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Kurama Chiefdom,third,Lere,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Piriga Chiefdom,third,Lere,,1,,,,unknown,,Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,
+Ayu Chiefdom,third,Sanga (unverified),,,,,,unknown,,,Daily Trust 21 May 2017,not in the published 2018 list
+Takad Chiefdom,third,Kaura (unverified),,,,,,unknown,,,Daily Trust 21 May 2017,not in the published 2018 list
+Anghan Chiefdom,third,Zangon Kataf,8,1,,,,unknown,aggregator table of unknown origin (search summary only),Premium Times 20 May 2018 (list of appointments; my tally),Daily Trust 21 May 2017,weak source for the 2016 count

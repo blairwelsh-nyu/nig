@@ -1,15 +1,26 @@
 A. DOSE COVERAGE
-  chiefdoms named with a source: 20 of 32; with district counts before and after: 6
-  districts covered by those rows: 78 of 390 before, 15 of 77 after
-    Atyap Chiefdom                                  16 ->  5   share lost 0.69
-    Bajju Chiefdom                                  18 ->  5   share lost 0.72
-    Adara Chiefdom (Kachia part)                    14 ->  2   share lost 0.86
-    Adara Chiefdom (Kajuru part) or Kajuru Chiefdo  12 ->  1   share lost 0.92
-    Ikulu Chiefdom                                  10 ->  1   share lost 0.90
-    Anghan Chiefdom                                  8 ->  1   share lost 0.88
-  six oldest first-class units together: 152 -> 37, share lost 0.76; the other 26: 238 -> 40, share lost 0.83
-  state: 390 -> 77, share lost 0.80
-  LGAs with a dose: 3 of 23 (Kajuru, Kachia, Zango-Kataf)
+  chiefdoms: 32; retained districts listed: 74 of 77, in 29 chiefdoms; district counts before the removal: 11 chiefdoms, 230 of 390 districts
+    Zazzau Emirate         first   86 -> 23   lost 63   share lost 0.73
+    Birnin Gwari Emirate   first   16 ->  3   lost 13   share lost 0.81
+    Jema'a Emirate         first    5 ->  1   lost  4   share lost 0.80
+    Kagoro Chiefdom        first   11 ->  3   lost  8   share lost 0.73
+    Moro'a Chiefdom        first   10 ->  3   lost  7   share lost 0.70
+    Jaba Chiefdom          first   24 ->  5   lost 19   share lost 0.79
+    Atyap Chiefdom         first   16 ->  4   lost 12   share lost 0.75
+    Bajju Chiefdom         first   18 ->  5   lost 13   share lost 0.72  (weak source for the before count)
+    Adara Chiefdom         first   26 ->  3   lost 23   share lost 0.88
+    Ikulu Chiefdom         third   10 ->  1   lost  9   share lost 0.90  (weak source for the before count)
+    Anghan Chiefdom        third    8 ->  1   lost  7   share lost 0.88  (weak source for the before count)
+  six oldest: 152 -> 38; the other 26 by subtraction: 238 -> 39
+  dose units that can be placed on the map, with ACLED violent events per LGA per year
+    unit                     LGAs  before after  share lost  lost per LGA  zone   events 2013-16  2018-22
+    Zazzau block (11 LGAs)    11     86    23     0.73          5.7      other         1.1         6.6
+    Birnin-Gwari               1     16     3     0.81         13.0      other         1.2        37.0
+    Jaba                       1     24     5     0.79         19.0      South         0.0         0.4
+    Kachia                     1     14     2     0.86         12.0      South         1.0        10.6
+    Zango-Kataf                1     52    11     0.79         41.0      South         1.5        17.8
+  across these 15 LGAs (Zazzau's 11 share one value): correlation of districts lost per LGA with the Southern zone +0.77; of share lost with the Southern zone +0.77
+  LGAs with no before count: Chikun, Kajuru (part), Lere, Jema'a (part), Kagarko, Kaura (part), Kauru, Sanga
 
 B. VIOLENT EVENTS PER LGA PER YEAR (ACLED, geo-precision 1-2)
   group                   n   2012  2013  2014  2015  2016  2017  2018  2019  2020  2021  2022  2023  2024
